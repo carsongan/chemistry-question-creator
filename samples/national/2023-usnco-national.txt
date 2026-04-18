@@ -1,0 +1,181 @@
+2023 USNCO NATIONAL EXAM
+
+1. An amino acid (M = 174) with a formula of CaHbNxO2 contains 8.1% by mass of H and 41.3% by mass of C. What is the value of x in its formula?
+(A) 1 (B) 2 (C) 3 (D) 4*
+
+2. Potassium tris(oxalato)ferrate(III) trihydrate is prepared by precipitation from aqueous solution according to the following equation: 3 K2C2O4(aq) + FeCl3(aq) + 3 H2O(l) ® K3Fe(C2O4)3 • 3H2O(s) + 3 KCl(aq) A student mixes 10.00 g K2C2O4 (M = 166.2) and 5.00 g FeCl3 (M = 162.2) in 20.0 mL water and isolates 5.74 g K3Fe(C2O4)3 • 3H2O by filtration.  What is the percent yield of this reaction?
+(A) 19.4% (B) 37.9% (C) 58.3%* (D) 65.5%
+
+3. Carbon tetrachloride (CCl4, M = 153.8, density = 1.59 g mL-1) and heptane (C7H16, M = 100.2, density = 0.68 g mL-1) are miscible liquids.  Which solution has the highest concentration of CCl4?
+(A) 5% v/v CCl4 in heptane* (B) 5% w/w CCl4 in heptane (C) 5 mol% CCl4 in heptane (D) All three solutions have the same concentration of CCl4.
+
+4. A solution of 5.00 g of which substance dissolved in 100.0 g water has the highest boiling point?
+(A) H3PO4 (B) H2SO4* (C) H3AsO4 (D) H2SeO4 Page 4 Property of ACS USNCO – Not for use as USNCO National Exam after April 23, 2023
+
+5. A 1.802-g sample of a hydrated double salt containing two different metal ions with the formula of MA(MB)2(SO4)4 • 22H2O is heated strongly to drive off all the water, leaving a residue of 1.000 g.  What is the identity of MA?
+(A) Ca (B) Ti (C) Fe* (D) Ba
+
+6. Hypochlorite ion reacts with hydrogen peroxide to produce oxygen gas. OCl–(aq) + H2O2(aq) ® H2O(l) + Cl–(aq) + O2(g) A series of experiments is carried out where 10.0 mL of a 0.30 M solution of hydrogen peroxide is mixed with a varying volume of 0.40 M sodium hypochlorite solution, and the oxygen gas evolved is collected over water. Which graph best represents how the volume of O2 varies with the volume of NaOCl solution used?
+(A)  (B)  (C)  (D) *
+
+7. A weighed sample of iron ore is dissolved in 10 mL of 1.0 M hydrochloric acid and then titrated with 0.100 M KMnO4 to determine the percent iron by mass in the sample.  Which glassware is the best choice for measuring the hydrochloric acid?
+(A) 50 mL buret (B) 10 mL volumetric pipet (C) 10 mL graduated pipet (D) 10 mL graduated cylinder*
+
+8. A 0.1 M aqueous solution containing which metal ion is least intensely colored?
+(A) Cr2+ (B) Mn2+* (C) Co2+ (D) Ni2+
+
+9. When equal volumes of a 1.0 M ammonium sulfate solution and a saturated solution of barium hydroxide are mixed, what is observed? I. Gas is evolved II. A white precipitate forms.
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II
+
+10. A weighed sample of a copper-nickel alloy is dissolved in a known volume of nitric acid.  Which method is most suitable for determining the mass percent of copper in the alloy?
+(A) Treatment of an aliquot of the solution with excess* iodide, followed by titration of the iodine produced with sodium thiosulfate. (B) Measurement of the absorbance of the solution at a wavelength of light at which both Cu2+ and Ni2+ absorb, and comparison with the absorbances of known standards of the two ions. (C) Addition of excess sodium hydroxide to the solution, isolation of the metal hydroxides by filtration, and measurement of the mass of the precipitate. (D) Bubbling hydrogen gas through the solution and measuring the mass of the metal that precipitates from the solution.
+
+11. Which metal ion forms the least soluble perchlorate salt?
+(A) Li+ (B) Mg2+ (C) K+* (D) Ca2+
+
+12. A sample of malachite, Cu2CO3(OH)2, is heated over a Bunsen burner to form CuO.  The mass percent copper in the sample is calculated based on the mass before and after heating.  Which could explain the experimentally determined percent copper being lower than that expected for malachite?
+(A) The sample is not heated as strongly as recommended in the procedure (not long or hot enough). (B) The sample is heated more strongly than recommended in the procedure (too long or too hot). (C) Azurite (Cu3(CO3)2(OH)2) is present in the sample.* (D) Goethite (FeO(OH)) is present in the sample.
+
+13. A bicycle tire is filled with air to a pressure of 72 psi at a temperature of 25.0 °C.  If the air temperature inside the tire increases to 55.0 °C, and the volume of the tire increases by 5.0%, what is the pressure inside the tire?
+(A) 69 psi (B) 75 psi* (C) 83 psi (D) 166 psi
+
+14. Which C5H10O isomer has the highest normal boiling point?
+(A)  (B)  (C) * (D) 
+
+15. Two substances Q and R have the same normal boiling point.  Substance Q has a larger enthalpy of vaporization than substance R.  Which is true about the relative boiling points of the substances at 2.0 atm pressure?
+(A) The boiling point of Q is lower than the boiling* point of R at 2.0 atm. (B) The boiling points of Q and R are the same at 2.0 atm. (C) The boiling point of Q is higher than the boiling point of R at 2.0 atm. (D) The relative boiling points cannot be predicted from the information given.
+
+16. The density of white tin is 7.28 g cm-3 and the density of gray tin is 4.75 g cm-3.  The conversion of white tin to gray tin, Sn(s, white) ® Sn(s, gray), has a standard enthalpy of reaction of –2.1 kJ mol-1 at 298 K.  At 1 atm pressure, white tin and gray tin are in equilibrium at 13 °C.  Which best represents the phase diagram of tin near 13 °C and 1 atm?
+(A)  (B)  (C)  (D) *
+
+17. Nickel crystallizes in a face-centered cubic structure. The edge of a unit cell has a length of 352 pm.  What is the distance between the nuclei of two adjacent nickel atoms in this lattice?
+(A) 117 pm (B) 176 pm (C) 249 pm* (D) 305 pm O OH OH O 13 °C T P 1 atm White Sn Gray Sn 13 °C T P 1 atm White Sn Gray Sn 13 °C T P 1 atm White Sn Gray Sn 13 °C T P 1 atm Gray Sn White Sn Property of ACS USNCO – Not for use as USNCO National Exam after April 23, 2023 Page 5
+
+18. A 10-gram sample of a substance is added to a rigid evacuated 1 L vessel.  The pressure in the vessel is measured as a function of temperature and the following graph is obtained: Which graph is obtained if a 10-gram sample of the substance is heated in a 2 L vessel?
+(A)  (B)  (C)  (D) *
+
+19. The phase change X(s) ® X(l) has ∆G° > 0 at 300 K.  Which statement about this reaction must be correct?
+(A) Keq < 1 at 300 K (B) ∆S° < 0 at 300 K (C) Liquid X cannot exist at 300 K (D) The melting point of X is greater than 300 K*
+
+20. For which reaction is ∆H°rxn closest to ∆G°rxn?
+(A) 2 CO2(g) ® 2 CO(g) + O2(g) (B) 2 HCl(g) ® H2(g) + Cl2(g)* (C) 2 H2O(l) ® 2 H2(g) + O2(g) (D) 2 NaCl(s) ® 2 Na(s) + Cl2(g)
+
+21. 2.00 g solid iodine, initially at 300 K, is heated in a sealed vessel maintained at 1.00 atm pressure.  The temperature of the sample as a function of the amount of heat added to it is shown below. What is the entropy of vaporization of I2, ∆S°vap, at its normal boiling point?
+(A) 40.1 J mol-1 K-1 (B) 52.6 J mol-1 K-1 (C) 56.8 J mol-1 K-1 (D) 92.8 J mol-1 K-1*
+
+22. 20.0 mL of NaOH(aq) is titrated against 1.00 M HCl(aq) in a well-insulated vessel with constant stirring. Each solution is initially at 22.0° C, and the temperature of the reaction mixture is monitored after each 2.0 mL of hydrochloric acid is added.  What is ∆H° for the reaction that takes place?  Assume that all solutions’ densities and heat capacities are the same as that of pure water, and that solution volumes are additive.
+(A) –15 kJ mol-1 (B) –31 kJ mol-1 (C) –39 kJ mol-1 (D) –54 kJ mol-1*
+
+23. Silver ion reacts with ammonia to form a complex ion: Ag+(aq) + 2 NH3(aq) ® Ag(NH3)2 +(aq) In a certain solution at equilibrium at 298 K, [Ag+] = [NH3] = [Ag(NH3)2 +] = C.  What is ∆Grxn at 298 K if [Ag+] = [NH3] = [Ag(NH3)2 +] = 0.1C?
+(A) –5.7 kJ mol-1 (B) 0 kJ mol-1 (C) 5.7 kJ mol-1 (D) 11.4 kJ mol-1* Page 6 Property of ACS USNCO – Not for use as USNCO National Exam after April 23, 2023
+
+24. Equal volumes of 1.00 M HSO4 –(aq) and 1.00 M SO4 2– (aq) are mixed.  The pH of this solution varies with the reciprocal of the absolute temperature as shown. What is the standard enthalpy change for the acid dissociation of HSO4 –(aq)? HSO4 –(aq) ® H+(aq) + SO4 2-(aq) ∆H°rxn = ???
+(A) –24.0 kJ mol-1* (B) –10.4 kJ mol-1 (C) 10.4 kJ mol-1 (D) 24.0 kJ mol-1
+
+25. Hydroxide ion reacts with methyl iodide to give methanol in an irreversible second-order reaction with a rate constant k = 6.5 ´ 10-5 L mol-1 s-1. OH–(aq) + CH3I(aq) ® CH3OH(aq) + I–(aq) Rate = k[OH–][CH3I] How long will it take the concentration of CH3I to decrease from 0.010 M to 0.0020 M in a 1.00 M solution of sodium hydroxide?
+(A) 120 s (B) 2.5 ´ 104 s* (C) 4.1 ´ 106 s (D) 6.2 ´ 106 s
+
+26. The temperature-dependence of the rate constant of a chemical reaction can be described by the Arrhenius equation, k = Ae–Ea/RT.  Which elementary chemical reaction has the largest Arrhenius pre-factor A?
+(A) (CH3)3CBr(aq) ® (CH3)3C+(aq) + Br–(aq) (B) N2O4(g) ® 2 NO2(g)* (C) CH3NC(g) ® CH3CN(g) (D) (CH3O)2SO2(aq) + OH–(aq) ® CH3OH(aq) + CH3OSO3 –(aq)
+
+27. The iodination of acetone is irreversible and has a rate law of Rate = k[CH3COCH3][H+]. CH3COCH3(aq) + I3 –(aq) ® CH3COCH2I(aq) + H+(aq) + 2 I–(aq) When the reaction is carried out with an initial concentration of I3 – much smaller than those of either acetone or H+, it is observed that the yellow color due to I3 – fades over time, finally disappearing abruptly at a time t.  How does t depend on the initial concentrations? Dependence on: [CH3COCH3] [H+] [I3 –]
+(A)  Direct Direct None (B)  Inverse Inverse None (C)  Direct Direct Inverse (D) * Inverse Inverse Direct
+
+28. The reaction between A and B is carried out twice, with [A]0 = 0.50 M in each run but with two different initial concentrations of B, and the results are shown below. What can be concluded about the rate law?
+(A) Rate = (0.0069 s-1)[B] (B) Rate = (0.0069 M-1 s-1)[A][B] (C) Rate = (0.014 M-1 s-1)[A][B] (D) The reaction is first order in B, but the order in A* cannot be determined from the available data.
+
+29. Nitrogen dioxide reacts with carbon monoxide with the rate law shown NO2(g) + CO(g) ® NO(g) + CO2(g) Rate = k[NO2]2 Which mechanisms are consistent with this rate law? I. 2 NO2 ⇄ N2O4 fast, unfavorable N2O4 + CO ® N2O3 + CO2 slow N2O3 ® NO + NO2 fast II. 2 NO2 ® NO + NO3 slow NO3 + CO ® NO2 + CO2 fast
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II Property of ACS USNCO – Not for use as USNCO National Exam after April 23, 2023 Page 7
+
+30. The reaction coordinate diagram of a reaction that takes place at 300 K is shown below. Which best represents the reaction coordinate diagram for the same reaction at 340 K?
+(A) * (B)  (C)  (D) 
+
+31. Pure PCl5 is placed in a rigid flask so that its pressure at 250 °C is 2.000 bar. The gas slowly decomposes to PCl3 and Cl2 at this temperature, and the partial pressure of Cl2 is eventually 0.814 bar. What is the value of Kp for the reaction? PCl5(g) ⇄ PCl3(g) + Cl2(g) Kp = ???
+(A) 0.559* (B) 0.686 (C) 0.814 (D) 1.78
+
+32. What is the maximum concentration of lead(II) ions at equilibrium in a solution with pH = 10.50?  The Ksp of Pb(OH)2 is 1.4 ´ 10-15.
+(A) 7.1 ´ 10-6 M (B) 1.4 ´ 10-8 M* (C) 3.5 ´ 10-9 M (D) 4.4 ´ 10-12 M
+
+33. The pKa of methylammonium ion, CH3NH3 +, is 10.64. What is the percent ionization of a 0.20 M solution of methylamine, CH3NH2?
+(A) 0.0011% (B) 0.071% (C) 1.1% (D) 4.7%*
+
+34. Which statement best describes the differences between a 0.1 M solution of ammonium bicarbonate, NH4(HCO3), and a 0.1 M solution of ammonium carbonate, (NH4)2CO3?
+(A) The pH of the ammonium bicarbonate solution is* lower because bicarbonate is a weaker base than carbonate. (B) The pH of the ammonium bicarbonate solution is lower because both ammonium ion and bicarbonate ion can act as Brønsted acids. (C) The pH of the ammonium bicarbonate solution is higher because it has only half the ammonium ion concentration of the ammonium carbonate solution. (D) The pH of the ammonium bicarbonate solution is higher because it contains only two-thirds as many total ions as the ammonium carbonate solution.
+
+35. A mixture of N2O4(g) and NO2(g) is contained in a vessel whose total volume can change but where the total pressure is maintained at 1.00 atm.  The initial temperature is 298 K, and the two gases are in equilibrium.  Which changes will result in an increase in the number of moles of NO2 present at equilibrium? N2O4(g) ⇄ 2 NO2(g) ∆H° = 57.6 kJ mol-1 I. Adding Ne(g) II. Increasing the temperature to 310 K
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+36. Silver iodide is a sparingly soluble salt.  Silver also forms a soluble complex ion, AgI2 –, with iodide ion.  A series of solutions saturated with solid AgI and containing various concentrations of dissolved iodide ion are prepared, and the total concentration of silver dissolved in each solution is measured.  Which graph of the logarithm of the total silver concentration as a function of the logarithm of the iodide concentration best represents the results of this experiment?
+(A)  (B)  (C)  (D) * reaction coordinate Enthalpy (H) reactants products reaction coordinate Enthalpy (H) reactants products reaction coordinate Enthalpy (H) reactants products reaction coordinate Enthalpy (H) reactants products reaction coordinate Enthalpy (H) reactants products Page 8 Property of ACS USNCO – Not for use as USNCO National Exam after April 23, 2023
+
+37. Which species has the largest coefficient when the chemical equation for the disproportionation of white phosphorus in basic solution is balanced? __ P4(s) + __ OH–(aq) + __ H2O(l) ® __ PH3(g) + __ PO4 3-(aq)
+(A) P4(s) (B) OH–(aq)* (C) H2O(l) (D) PH3(g)
+
+38. Which reagent would spontaneously reduce Fe2+(aq) to Fe(s) under standard conditions?
+(A) H2(g) (B) Ni(s) (C) Sn2+(aq) (D) Zn(s)*
+
+39. In a test of the selectivity of an electrocatalyst for the reduction of carbon dioxide to methanol, electrolysis is carried out with a constant current of 0.370 A for 155 minutes.  Afterwards, the cathodic compartment of the cell is analyzed and is found to contain 5.30 ´ 10-3 mol CH3OH.  What is the faradaic yield (the percent yield based on the current passed through the cell)?
+(A) 14.8% (B) 29.7% (C) 59.4% (D) 89.2%*
+
+40. The cathodic compartment of an electrolytic cell is 0.100 M in the ions Fe(CN)6 3- and Cu2+ and has a chemically inert electrode.  As current is passed through the cell, which best describes how Cu(s) is deposited on the electrode? Half-reaction E°, V Cu2+(aq) + 2e– ® Cu(s) +0.337 Fe(CN)6 3- + e–  ® Fe(CN)6 4- +0.370
+(A) Copper is deposited immediately, but at a rate much lower than 1 mol per 193000 C.  As the electrolysis proceeds, the rate of copper deposition increases. (B) Copper is deposited immediately, at a rate close to 1 mol per 193000 C.  As the electrolysis proceeds, the rate of copper deposition decreases. (C) No copper is deposited for a certain length of time,* then copper deposition begins. (D) Copper is deposited at a rate of 1 mol per 193000 C for a certain length of time, then the rate of copper deposition decreases.
+
+41. What is E° for the disproportionation of hydrogen manganate ion in acidic solution? 5 HMnO4 –(aq) + 3 H+(aq) ® 4 MnO4 –(aq) + Mn2+(aq) + 4 H2O(l) Half-reaction E°, V MnO4 –(aq) + H+(aq) + e– ® HMnO4 –(aq) +0.90 MnO4 –(aq) + 8 H+(aq) + 5 e– ® Mn2+(aq) + 4 H2O(l) +1.51
+(A) 0.61 V (B) 0.76 V* (C) 0.99 V (D) 1.21 V
+
+42. In the galvanic cell shown, the silver electrode is oxidized to Ag+ while AuCl4 – is reduced to elemental Au, and the measured cell potential is 0.13 V. Which change will result in the largest value of the measured cell potential?
+(A) The concentration of AuCl4 – is decreased to 0.10 M. (B) The concentration of Cl– is decreased to 0.10 M.* (C) The concentration of Ag+ is decreased to 0.10 M. (D) The surface area of the Ag electrode is decreased by a factor of 10.
+
+43. One electron in a ground-state gas-phase Ge atom has quantum numbers (n, l, ml, ms) of (4, 1, 1, –½).  Which of the following cannot be a valid set of quantum numbers for another electron in this atom?
+(A) (3, 2, 1, ½) (B) (4, 0, 0, –½) (C) (4, 1, 0, ½)* (D) (4, 1, –1, –½)
+
+44. How many nodes does the radial wave function of a 3s orbital have?
+(A) 0 (B) 1 (C) 2* (D) 3
+
+45. Which transition in a gas-phase hydrogen atom would absorb the most energy?
+(A) n = 1 ® n = 3* (B) n = 2 ® n = 4 (C) n = 3 ® n = 1 (D) n = 4 ® n = 2 salt bridge V Au Ag 1.0 M AuCl4– 1.0 M Cl– 1.0 M Ag+ anode cathode Property of ACS USNCO – Not for use as USNCO National Exam after April 23, 2023 Page 9
+
+46. Which element has a gas-phase electron affinity closest to that of sulfur (S)?
+(A) O (B) P (C) Cl (D) Se*
+
+47. The first ionization energy of gallium (Ga, 578.8 kJ mol-1) is greater than that of aluminum (Al, 577.5 kJ mol-1). Which is the best explanation for this?
+(A) The 3d electrons in gallium imperfectly screen the* nuclear charge from the outermost electrons. (B) The 4p orbitals in gallium have an additional radial node compared to the 3p orbitals in aluminum and thus have more electron density very close to the nucleus. (C) Gallium has a half-filled subshell, which is unusually stable. (D) Because electron energy is proportional to 1/n2, electrons with higher principal quantum numbers have lower energies and hence are more difficult to ionize.
+
+48. By what mode does the isotope 31S undergo radioactive decay?
+(A) Alpha decay (B) Beta decay (C) Gamma decay (D) Positron emission*
+
+49. Which species has the longest carbon-oxygen bond?
+(A) HCO2 – (B) CO3* 2– (C) CO2 (D) COS
+
+50. Which molecule has a dipole moment of zero?
+(A) BCl3* (B) NI3 (C) AsH3 (D) BrF3
+
+51. Which ions are linear? I. NO2 + II. ICl2 –
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+52. Which is the best description of the structure of the substance whose empirical formula is NPF10?
+(A) F5N–PF5 (B) F3N–PF7 (C) [NF4][PF6]* (D) [PF4][NF6]
+
+53. Which is the best representation of the three-dimensional arrangement of the atoms in dimethyl carbodiimide, CH3NCNCH3?
+(A)  (B)  (C) * (D) 
+
+54. Two substances with the formula (en)2CoCl3 (en = ethylenediamine, H2NCH2CH2NH2) have different aqueous solubilities and different UV-visible spectra in aqueous solution.  Which is the most likely explanation for this observation?
+(A) The substances are enantiomers. (B) The substances are geometric isomers.* (C) One substance contains [(en)2CoCl2]Cl with six- coordinate cobalt and the other contains (en)2CoCl3 molecules with seven-coordinate cobalt. (D) One substance contains [(en)2CoCl2]Cl with six- coordinate cobalt and the other contains [(en)2Co]Cl3 with four-coordinate cobalt.
+
+55. Which molecule is achiral in all of its stereoisomeric forms?
+(A)  (B)  (C)  (D) *
+
+56. How many methyl groups are axial in the most stable chair conformation of the trimethylcyclohexane shown below?
+(A) Zero (B) One* (C) Two (D) Three
+
+57. Which series lists the carboxylic acid derivatives in increasing order of reactivity in hydrolysis reactions?
+(A) CH3CH2CONH2 < CH3CH2COOCH3 <* CH3CH2COCl (B) CH3CH2COOCH3 < CH3CH2CONH2 < CH3CH2COCl (C) CH3CH2CONH2 < CH3CH2COCl < CH3CH2COOCH3 (D) CH3CH2COOCH3 < CH3CH2COCl < CH3CH2CONH2 H3C N C N CH3 H3C N C N CH3 H3C N C N CH3 H3C N C N CH3 OH HO OH OH OH OH OH HO CH3 CH3 CH3 Page 10 Property of ACS USNCO – Not for use as USNCO National Exam after April 23, 2023
+
+58. Which C6H10 isomer has the most positive standard enthalpy of formation?
+(A)  (B)  (C) * (D) 
+
+59. Which reagent reacts readily with butanal (CH3CH2CH2CHO), but not with 2-pentanone (CH3CH2CH2COCH3)?
+(A) K2Cr2O7 in aqueous H2SO4* (B) I2 in aqueous NaOH (C) CH3MgBr in Et2O (D) NaBH4 in CH3OH
+
+60. α-D-glucose and β-D-glucose interconvert in aqueous solution at pH 7 (mutarotation).  Which best describes the intermediate in this isomerization?
+(A) A planar oxacyclohexane (B) An acyclic aldohexose* (C) A disaccharide (D) An achiral glycoside END OF TEST PLEASE ANSWER THE FOLLOWING FOUR QUESTIONS THANK YOU! When you have finished answering this examination or time has been called by the Examiner, please provide responses to the following 4 items. Your answers will not affect your score on the exam but will help with a study being conducted by the U.S. National Chemistry Olympiad (USNCO) Subgroup.

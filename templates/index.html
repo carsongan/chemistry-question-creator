@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block title %}New Set{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-8">
+    <h1 class="h3 fw-bold mb-1">Create a Question Set</h1>
+    <p class="text-muted mb-4">Select USNCO topics and difficulty — Claude generates competition-quality multiple choice questions in seconds.</p>
+
+    <form method="post" action="/generate" id="gen-form">
+
+      <!-- Title -->
+      <div class="mb-4">
+        <label class="form-label fw-semibold">Set Title</label>
+        <input type="text" name="title" class="form-control" placeholder="e.g. USNCO Local — Kinetics &amp; Equilibrium" required>
+      </div>
+
+      <!-- Units -->
+      <div class="mb-4">
+        <label class="form-label fw-semibold">Units <span class="text-muted fw-normal">(select one or more)</span></label>
+        <div class="row g-2">
+          {% for key, unit in units.items() %}
+          <div class="col-md-6">
+            <div class="unit-card" onclick="toggleUnit(this, '{{ key }}')">
+              <input type="checkbox" name="units" value="{{ key }}" id="unit{{ key }}" class="d-none">
+              <span class="unit-num">{{ unit.q_range }}</span>
+              <span class="unit-name">{{ unit.short }}</span>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <!-- Difficulty + Count -->
+      <div class="row g-3 mb-4">
+        <div class="col-md-6">
+          <label class="form-label fw-semibold">Difficulty</label>
+          <select name="difficulty" class="form-select">
+            <option value="local" selected>Local (Sectional Exam)</option>
+            <option value="national">National</option>
+          </select>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label fw-semibold">Number of Questions</label>
+          <input type="number" name="num_q" class="form-control" value="10" min="1" max="30">
+          <div class="form-text">Max 30 per set</div>
+        </div>
+      </div>
+
+      <!-- Visual questions toggle -->
+      <div class="form-check form-switch mb-4">
+        <input class="form-check-input" type="checkbox" name="visuals" id="visuals-toggle">
+        <label class="form-check-label fw-semibold" for="visuals-toggle">
+          Include visual questions
+          <span class="text-muted fw-normal small ms-1">— titration curves, PES spectra, energy diagrams, kinetics plots</span>
+        </label>
+      </div>
+
+      <button type="submit" class="btn btn-dark btn-lg w-100" id="gen-btn">
+        <i class="bi bi-lightning-charge me-2"></i>Generate Questions
+      </button>
+      <div id="loading" class="text-center text-muted mt-3 d-none">
+        <div class="spinner-border spinner-border-sm me-2"></div>
+        Generating with Claude — this takes about 10–20 seconds...
+      </div>
+    </form>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function toggleUnit(card, key) {
+  const cb = document.getElementById('unit' + key);
+  cb.checked = !cb.checked;
+  card.classList.toggle('selected', cb.checked);
+}
+
+document.getElementById('gen-form').addEventListener('submit', function(e) {
+  const checked = document.querySelectorAll('input[name="units"]:checked');
+  if (checked.length === 0) {
+    e.preventDefault();
+    alert('Please select at least one unit.');
+    return;
+  }
+  document.getElementById('gen-btn').disabled = true;
+  document.getElementById('loading').classList.remove('d-none');
+});
+</script>
+{% endblock %}

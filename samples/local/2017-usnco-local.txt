@@ -1,0 +1,181 @@
+2017 USNCO LOCAL SECTION EXAM
+
+1. Glyoxal consists of 41.4% C, 3.5% H, and 55.1% O by mass.  What is the empirical formula of glyoxal?
+(A) CHO* (B) CH2O (C) CH2O2 (D) C12HO16
+
+2. How many hydroxide ions are in 2.5 mol Mg(OH)2?
+(A) 3.0  1023 (B) 6.0  1023 (C) 1.5  1024 (D) 3.0  1024*
+
+3. In a sample consisting of 1.00 mol NaBr and 0.300 mol KI, what is the mass percent of iodine?
+(A) 24.9%* (B) 32.6% (C) 47.2% (D) 83.1%
+
+4. What is the concentration of chloride ions in a solution formed by mixing 150. mL of a 1.50 M NaCl solution with 250. mL of a 0.750 M MgCl2 solution?
+(A) 0.563 M (B) 1.03 M (C) 1.50 M* (D) 2.25 M
+
+5. Barium chloride reacts with sodium sulfate according to the following equation: BaCl2(aq) + Na2SO4(aq)  BaSO4(s) + 2 NaCl(aq) A student mixes a solution containing 10.0 g BaCl2 (M = 208.2) with a solution containing 10.0 g Na2SO4 (M = 142.1) and obtains 12.0 g BaSO4 (M = 233.2). What is the percent yield of this reaction?
+(A) 60.0% (B) 73.1% (C) 93.3% (D) The isolated barium sulfate is most likely wet, since* the yield would otherwise be greater than 100%.
+
+6. Which aqueous solution has the highest boiling point?
+(A) 1.0 m acetic acid, CH3COOH (B) 1.0 m sulfuric acid, H2SO4* (C) 1.0 m phosphoric acid, H3PO4 (D) 1.0 m glucose, C6H12O6
+
+7. A white ionic solid is dissolved in water.  Addition of a solution of sodium chloride to this solution results in a white precipitate.  What was the cation in the original ionic solid?
+(A) Na+ (B) Fe3+ (C) Ag+* (D) Sr2+
+
+8. An element is a solid at room temperature but soft enough to be cut with an ordinary knife.  When placed in water, the element reacts violently.  What element is it?
+(A) Na* (B) Mg (C) Cu (D) Hg
+
+9. A 0.1 M solution of which salt is the most basic?
+(A) NaNO3 (B) NaClO4 (C) NaHSO4 (D) NaHCO3*
+
+10. Addition of small amounts of which solids to 4 M HCl will result in gas evolution? I.   Zn II.  Na2SO3
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+11. A student determines the acetic acid concentration of a sample of distilled vinegar by titration of 25.00 mL of the vinegar with standardized sodium hydroxide solution using phenolphthalein as an indicator.  Which error will give an acetic acid content for the vinegar that is too low?
+(A) Some of the vinegar is spilled when being* transferred from the volumetric flask to the titration flask. (B) The NaOH solution is allowed to stand for a prolonged period after standardization and absorbs carbon dioxide from the air. (C) The endpoint is recorded when the solution turns dark red instead of faint pink. (D) The vinegar is diluted with distilled water in the titration flask before the NaOH solution is added.
+
+12. Which piece of equipment would give the most precise delivery of 25.0 mL of a solution?
+(A) 25-mL graduated cylinder (B) 25-mL syringe (C) 25-mL beaker (D) 25-mL volumetric pipet* Page 4 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2017
+
+13. A sample of neon gas is held at 25.0 oC and 1.0 atm in a cylinder with a movable piston.  Under these conditions the gas occupies 5.0 L.  What volume does the gas occupy at 12.5 ºC and 1.0 atm?
+(A) 2.5 L (B) 4.8 L* (C) 5.2 L (D) 10 L
+
+14. The normal boiling points of molecular fluorine, chlorine, bromine, and iodine increase in that order.  Which of the following statements accounts for this increase?
+(A) The chemical reactivity decreases in that order. (B) The London dispersion forces increase in that order.* (C) The dipole-dipole forces increase in that order. (D) The hydrogen bonding increases in that order.
+
+15. Quartz, SiO2, is the most common mineral found on the surface of the earth.  What is the best explanation for the fact that quartz is hard and has a high melting point?
+(A) Quartz crystals are extended structures in which* each atom forms strong covalent bonds with all of its neighboring atoms. (B) Quartz crystals consist of positive and negative ions that are attracted to one another. (C) Quartz crystals are formed under extremes of temperature and pressure. (D) Silicon and oxygen atoms are especially hard because of their electronic structure.
+
+16. The critical point of carbon dioxide is 304 K and 73 atm. Under which conditions is carbon dioxide a liquid? I.  303 K and 73 atm II. 305 K and 74 atm
+(A) I only* (B) II only (C) Both I and II (D) Neither I nor II
+
+17. The lattice energy (energy required to separate the ions in an ionic solid) of MgO is much larger than that of LiF. What contributes the most to this difference?
+(A) Mg2+ is a smaller ion than Li+, and O2– is a smaller ion than F–. (B) F is more electronegative than O, and Li is more electropositive than Mg. (C) MgO contains doubly charged ions, while LiF* contains singly charged ions. (D) MgO contains more electrons than LiF.
+
+18. Which best describes the bonding in Cu(s)?
+(A) The copper atoms are positively charged in a sea of* delocalized electrons. (B) The copper atoms are alternately positively and negatively charged. (C) The copper atoms form covalent bonds to adjacent copper atoms. (D) The copper atoms form hydrogen bonds to adjacent copper atoms.
+
+19. A sample of 54.0 g of methanol is heated from 25.0 °C to 35.0 °C.  How much heat is required?  The specific heat capacity of methanol is 2.48 J g–1 K–1.
+(A) 0.00459 J (B) 0.0747 J (C) 1340 J* (D) 4690 J
+
+20. Given the standard enthalpy changes for the reactions: P4(s) + 3 O2(g)  P4O6(s) ΔHº = –1640 kJ mol–1 P4(s) + 5 O2(g)  P4O10(s)     ΔHº = –2940 kJ mol–1 Calculate the standard enthalpy change ∆Hº for the following reaction: P4O6(s) + 2 O2(g)  P4O10(s)
+(A) –4.58  103 kJ mol–1 (B) –1.30  103 kJ mol–1* (C) 1.79 kJ mol–1 (D)  4.82  106 kJ mol–1
+
+21. At what temperature is the following reaction at equilibrium when all substances are at standard pressure? Assume that entropies and enthalpies of reaction do not vary with temperature. PCl3(g) + Cl2(g) PCl5(g) Substance ∆Hºf, kJ mol–1 Sº, J mol–1 K–1 PCl3(g) –288.7 311.6 Cl2(g) 0 223.1 PCl5(g) –374.9 364.2
+(A) 506 K* (B) 1640 K (C) 1980 K (D) 4260 K
+
+22. Given the bond dissociation enthalpies (BDE) below, what is the approximate ∆Hºf for H2O(g)? Bond BDE, kJ mol–1 Bond BDE, kJ mol–1 H–H 432 O–O 146 O–H 467 O=O 495
+(A) –934 kJ mol–1 (B) –510. kJ mol–1 (C) –429 kJ mol–1 (D) –255 kJ mol–1*
+
+23. Which of the following are true for a spontaneous process in a system at constant temperature and pressure? I.  ∆Ssys + ∆Ssurr > 0 II. ∆Gsys < 0
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2017 Page  5
+
+24. What is ∆Gºf of HOCl(g) at 298 K?. H2O(g) + Cl2O(g) 2 HOCl(g) Keq (298 K) = 0.089
+(A) –6.0 kJ mol–1 (B) –3.0 kJ mol–1 (C) 3.0 kJ mol–1 (D) It cannot be determined from the information given.*
+
+25. If elemental bromine is being formed according to the equation below at a rate of 0.056 M s–1, at what rate is bromide ion being consumed? 5 Br–(aq)  +  BrO3 –(aq)  +  6 H+(aq)   3 Br2(aq)  +  3 H2O(l)
+(A) 0.019 M s–1 (B) 0.034 M s–1 (C) 0.056 M s–1 (D) 0.093 M s–1*
+
+26. Thallium-201, a radioactive isotope used to image the heart, has a half-life of 3.05 d.  How long would it take for a sample of thallium-201 to decay to 18% of its original activity?
+(A) 4.4 d (B) 6.1 d (C) 7.5 d* (D) 17 d
+
+27. For the reaction: Cr(H2O)6 3+(aq)  +  SCN–(aq)  Cr(H2O)5SCN2+(aq)  +  H2O(l) The following data were collected: [Cr(H2O)6 3+], M [SCN–], M Rate, M hr–1 0.028 0.040 8.110–6 0.028 0.055 1.110–5 0.037 0.055 1.510–5 What is the rate law for the reaction?
+(A) Rate = (9.1  10–9 M–1 hr–1)[Cr(H2O)6 3+][SCN–] (B) Rate = (7.2  10–3 M–1 hr-1)[Cr(H2O)6* 3+][SCN–] (C) Rate = (2.9  10–4 hr–1)[Cr(H2O) 6 3+] (D) Rate = (3.9  10–4 hr-1)[Cr(H2O)6 3+]
+
+28. In which of the following ways may a catalyst increase the rate of a reaction? I.  It may alter the rate law. II.  It may decrease the overall activation energy.
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+29. For an exothermic reaction, which of the following best describes the effect of increasing the temperature on the forward and reverse reactions?
+(A) Both the forward and reverse rates increase, but the forward rate increases more than the reverse rate. (B) Both the forward and reverse rates increase, but the* reverse rate increases more than the forward rate. (C) The forward rate increases while the reverse rate decreases. (D) The reverse rate increases while the forward rate decreases.
+
+30. The reaction of tert-butyl bromide with azide ion in aqueous solution is proposed to proceed by the following mechanism: (CH3)3CBr(aq) k1 k–1 (CH3)3C+(aq) + Br–(aq) (CH3)3C+(aq) + N3 –(aq) k2 (CH3)3CN3(aq) Assuming that (CH3)3C+(aq) achieves a steady-state concentration, but making no further assumptions about the relative magnitudes of the three rate constants, what is the rate law for this reaction?
+(A) Rate = k1[(CH3)3CBr] (B) Rate = k2[(CH3)3CBr][N3 –] (C)  k1k2[(CH3)3CBr][N3–] k–1[Br–] Rate = (D) * k1k2[(CH3)3CBr][N3–] k–1[Br–] + k2[N3–] Rate =
+
+31. Which solution has the greatest percent ionization?
+(A) 0.010 M formic acid (Ka = 1.8  10–4)* (B) 0.10 M formic acid (Ka = 1.8  10–4) (C) 0.010 M acetic acid (Ka = 1.8  10–5) (D) 0.10 M acetic acid (Ka = 1.8  10–5)
+
+32. Calcium oxalate, CaC2O4 (M = 128.1), dissolves to the extent of 0.67 mg L–1.  What is its Ksp?
+(A) 6.7  10–4 (B) 4.5  10–7 (C) 2.7  10–11* (D) 5.7  10–16
+
+33. What is the concentration of a solution of K2CO3 that has pH = 11.90? (For H2CO3, Ka1 = 4.2  10–7, Ka2 = 4.8  10–11.)
+(A) 3.0  10–1 M* (B) 2.6  10–2 M (C) 7.9  10–3 M (D) 1.3  10–12 M Page 6 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2017
+
+34. 1.000 g of a weak base is titrated with 1.000 M aqueous HCl to give the data shown.  What is the identity of the base?
+(A) Ammonia, NH3 (pKa of NH4* + = 9.3) (B) Aniline, C6H5NH2 (pKa of C6H5NH3 + = 4.6) (C) Hydroxylamine, NH2OH (pKa of NH3OH+ = 6.0) (D) Trimethylamine, (CH3)3N (pKa of (CH3)3NH+ = 9.8)
+
+35. Sulfuryl chloride is in equilibrium with sulfur dioxide and chlorine gas: SO2Cl2(g) SO2(g) + Cl2(g) A system with a volume of 1.00 L is in equilibrium at a certain temperature with p(SO2Cl2) = 1.00 bar and p(SO2) = p(Cl2) = 0.10 bar.  By how much will the number of moles of SO2Cl2 at equilibrium change if the volume is reduced to 0.50 L?
+(A) Increase 1-10%* (B) Increase 11-50% (C) Decrease 1-10% (D) Decrease 11-50%
+
+36. Which of the following will increase [Cl–] in a saturated solution of AgCl in contact with excess solid silver chloride? I.  Addition of AgCl(s) II.  Addition of NH3(aq)
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II
+
+37. Which is formed at the cathode during the electrolysis of aqueous AgF?
+(A) Ag(s)* (B) H2(g) (C) O2(g) (D) F2(g)
+
+38. In which of the following substances is chlorine in the lowest oxidation state?
+(A) Cl2 (B) KCl* (C) KClO (D) KClO4
+
+39. When the following reaction is balanced, what is the ratio of coefficients of H+(aq) to NO(g)? Cu(s) + H+(aq) + NO3 –(aq)  NO(g) + H2O(l) + Cu2+(aq)
+(A) 1 : 1 (B) 2 : 1 (C) 3 : 1 (D) 4 : 1*
+
+40. What is Eº for the following reaction? 2 Al3+(aq) + 3 Zn(s)  2 Al(s) + 3 Zn2+(aq) Half-Reaction Eº, V Al3+(aq) + 3 e–  Al(s) –1.66 Zn2+(aq) + 2 e–  Zn(s) –0.76
+(A) –1.04 V (B) –0.90 V* (C) 0.90 V (D) 1.04 V
+
+41. Electrolysis of 1.00 g of a copper(II) salt required passage of 0.100 A of current for 123 min for complete deposition of all the copper metal.  What is the copper salt?
+(A) CuCl2, M = 134.5 (B) CuBr2, M = 223.4 (C) Cu(NO3)2, M = 187.6 (D) Cu(ClO4)2, M = 262.5*
+
+42. What is the Ksp of Hg2Cl2 at 298 K? Half-Reaction Eº, V (at 298 K) Hg2 2+ + 2e–  2 Hg(l) +0.80 Hg2Cl2(s) + 2e–  2 Hg(l) + 2 Cl–(aq) +0.31
+(A) 2.6  10–17* (B) 3.3  10–11 (C) 5.1  10–9 (D) 5.7  10–6
+
+43. How many total orbitals are there with principal quantum number n = 4?
+(A) 1 (B) 4 (C) 9 (D) 16*
+
+44. Addition of an electron to a gas-phase Si atom results in the release of more energy than addition of an electron to a gas-phase P atom.  What is the best explanation for their relative electron affinities?
+(A) The electron added to Si experiences less electron-* electron repulsion than the electron added to P. (B) The electron added to Si enters a lower-energy subshell than the electron added to P. (C) Si is more electronegative than P. (D) Si is smaller than P. Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2017 Page  7
+
+45. The wavelength of one of the spectral lines of helium is 492 nm.  What is the energy of a photon with this wavelength?
+(A) 3.26  10–40 J (B) 3.26  10–31 J (C) 4.04  10–28 J (D) 4.04  10–19 J*
+
+46. Which of the following gas-phase ions has the largest number of unpaired electrons in its ground state?
+(A) Cr3+ (B) Co3+* (C) Ni2+ (D) Cu2+
+
+47. 52Mn undergoes radioactive decay to give 52Cr by what decay mode?
+(A) Alpha emission (B) Beta emission (C) Positron emission* (D) Gamma emission
+
+48. An orbital has the radial wavefunction shown below. What orbital is it?
+(A) 1s (B) 2s (C) 3s* (D) 4s
+
+49. Which molecule has a dipole moment of zero?
+(A) CO (B) CO2* (C) CH2O (D) CH3OH
+
+50. What is the geometry of SF4?
+(A) Tetrahedral (B) Square planar (C) See-saw* (D) Trigonal monopyramidal
+
+51. How many  and π bonds are in 1,3-butadiene, H2C=CH–CH=CH2?
+(A) 7  and 2  bonds (B) 2  and 7  bonds (C) 9  and 2  bonds* (D) 2  and 9  bonds
+
+52. What is the formal charge on the central nitrogen in the Lewis structure of N2O?
+(A) 0 (B) +1* (C) –1 (D) 0 in some resonance structures, –1 in other resonance structures
+
+53. Shown below is a Lewis structure of the formamidinium ion. What geometry is exhibited by the two nitrogens in the formamidinium ion? Geometry at A Geometry at B
+(A) trigonal planar                          trigonal planar* (B) trigonal planar                          trigonal pyramidal (C) trigonal pyramidal                    trigonal planar (D) trigonal pyramidal                    trigonal pyramidal
+
+54. How many unpaired electrons are in the superoxide ion, O2 – ?
+(A) Zero (B) One* (C) Two (D) Three
+
+55. What is the relationship between the following two molecules?
+(A) Structural isomers (B) Geometric isomers (C) Enantiomers (D) Identical*
+
+56. What is the role of hydroxide ion in the reaction below? CH3CH2CH2CH2Br + OH–  CH3CH2CH2CH2OH + Br–
+(A) Oxidizing agent (B) Lewis acid (C) Catalyst (D) Nucleophile* Page 8 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2017
+
+57. Which compound reacts readily with Cr(VI) reagents?
+(A) * (B)  (C)  (D) 
+
+58. What is the structure of polypropylene, formed by the polymerization of propene (CH2=CHCH3)?
+(A) . . . . . . (B) . . .* . . . (C) . . . . . . (D) . . . . . .
+
+59. The sequence of amino acids in a protein is known as its
+(A) primary structure.* (B) secondary structure. (C) tertiary structure. (D) quaternary structure.
+
+60. Molecules from which class of biopolymers can react with water, in the presence of suitable enzymes, to form smaller examples of that class of biopolymers? I.  Proteins II.  Polysaccharides
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II END OF TEST

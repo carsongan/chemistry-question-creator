@@ -1,0 +1,181 @@
+2024 USNCO NATIONAL EXAM
+
+1. What is the mole fraction of acetic acid (CH3COOH, M = 60.05) in an aqueous solution that is 11.7% by mass acetic acid?
+(A) 0.00195 (B) 0.0382* (C) 0.0398 (D) 0.195
+
+2. Hydrogen peroxide (M = 34.02) decomposes to give water and oxygen gas.  How much 3.00% by mass aqueous H2O2 must decompose to afford 4.00 L of dry O2 at STP?
+(A) 6.08 g (B) 101 g (C) 203 g (D) 405 g*
+
+3. A diamagnetic compound that contains only carbon, hydrogen, nitrogen, and oxygen is 19.99% C, 3.35% H, and 23.31% N by mass.  Which is its molecular formula?
+(A) CH2N2O (B) CH2NO2 (C) C2H3NO (D) C2H4N2O4*
+
+4. What is the chloride ion concentration in a solution prepared by mixing 35.0 mL of 0.35 M sodium chloride and 65.0 mL of 0.65 M calcium chloride?
+(A) 0.50 M (B) 0.54 M (C) 0.85 M (D) 0.97 M* Page 4 Property of ACS USNCO – Not for use as USNCO National Exam after April 21, 2024
+
+5. 17.0 g Ba(NO3)2 (M = 261.32) is mixed with 11.5 g of an alkali metal sulfate and the precipitated BaSO4 (M = 233.37) is collected by filtration, placed in a tared crucible, and the crucible heated to drive off water.  The mass of BaSO4 obtained is 15.4 g.  Which conclusion is best supported by the data?
+(A) The sulfate salt used was Na2SO4 (M = 142.05). (B)  The sulfate salt used was K2SO4 (M = 174.27). (C) The BaSO4 was not heated long enough to drive off* all the water. (D) Some of the BaSO4 was spilled before it was transferred to the crucible.
+
+6. 10.0 mL of 0.50 M potassium sulfate and 10.0 mL of 0.50 M silver nitrate solutions are mixed and the mixture is allowed to attain equilibrium.  Which ordering of the concentrations of the ions in solution is correct?
+(A) [K+] = [NO3 –] > [Ag+] > [SO4 2-] (B)  [K+] = [NO3 –] > [SO4 2-] > [Ag+] (C) [K+] > [NO3 –] > [Ag+] > [SO4 2-] (D) [K+] > [NO3* –] > [SO4 2-] > [Ag+]
+
+7. A neutral organic compound is to be separated from a basic impurity by washing a solution of the compound in hexane with 5% aqueous HCl.  Which apparatus is best suited to this operation?
+(A) * (B)  (C)  (D) 
+
+8. Which substance may be treated with bleach (sodium hypochlorite) to render it less hazardous?
+(A) Sodium cyanide* (B) Ammonia (C) Hydrochloric acid (D) Ozone
+
+9. Which indicator would be most suitable for a titration to determine the concentration of ammonia in a window cleaning solution using aqueous HCl?
+(A) Eriochrome Black T (B) Ferroin (C) Methyl orange* (D) Phenolphthalein Property of ACS USNCO – Not for use as USNCO National Exam after April 21, 2024 Page 5
+
+10. A test tube contains 4 mL of a solution that is 0.1 M in one or more of the following salts:  AgNO3, Mn(NO3)2, and Al(NO3)3.  1 mL of 6 M HCl is added to the test tube, which causes neither a color change nor formation of a precipitate.  After subsequent addition of 1.5 mL aqueous NaOH and 0.5 mL of 3% aqueous H2O2 and brief heating in a hot water bath, there is a dark precipitate in the test tube.  What may be determined about the cations initially present? Must be May be Must be present present absent
+(A)  Ag+ Al3+ Mn2+ (B)  Al3+ Mn2+ Ag+ (C)  Al3+ Ag+ Mn2+ (D) * Mn2+ Al3+ Ag+
+
+11. Ethane, C2H6, and diborane, B2H6, do not adopt analogous molecular structures.  Which experimental technique would be least useful in establishing this fact?
+(A) Infrared spectroscopy (B) Mass spectrometry* (C) Nuclear magnetic resonance spectroscopy (D) X-ray crystallography
+
+12. The concentration of a solution of potassium permanganate is determined by titrating it into an Erlenmeyer flask with solid ferrous ammonium sulfate hexahydrate (Fe(NH4)2(SO4)2 • 6 H2O) dissolved in dilute sulfuric acid.  Which error would result in a measured concentration of KMnO4 that is lower than the actual concentration?
+(A) The titration was begun before the ferrous ammonium sulfate had fully dissolved in the sulfuric acid. (B) The sides of the Erlenmeyer flask were periodically rinsed down with deionized water during the titration. (C) Some of the Fe(II) ions in the solid ferrous ammonium sulfate had been oxidized to Fe(III) on storage. (D) The buret was rinsed with distilled water and then* filled with KMnO4 solution while still wet.
+
+13. A sample of pentane (bp = 36 °C) is in a rigid closed container at 50 °C and 1 atm.  Which best describes what happens when the container is heated?
+(A) Liquid pentane vaporizes. (B) The intermolecular forces between pentane molecules become stronger. (C) The average kinetic energy of the pentane molecules* increases. (D) The density of the sample decreases.
+
+14. Which compound has the highest normal boiling point?
+(A) * (B)  (C)  (D) 
+
+15. A mole of which gas has the smallest volume at 0 °C and 1 atm pressure?
+(A) He (B) CO2 (C) SO2* (D) Xe
+
+16. Two compounds, A and B, are both solids at 20 °C.  In separate experiments, one mole of each is heated and its temperature measured as a function of the amount of heat added.  Which statement about the compounds is correct?
+(A) The molar heat capacity of solid A is greater than that of solid B. (B) The molar heat capacity of liquid A is greater than that of liquid B. (C) The melting point of A is less than that of B. (D) The heat of fusion of A is less than that of B.* OH OH OH OH
+
+17. A sample of a pure substance is placed in a sealed, rigid container and the pressure is measured as a function of temperature.  Which is the best explanation for the result shown?
+(A) At lower temperatures, the substance is a mixture of solid and vapor, while at 60 °C the solid melts to give a mixture of liquid and vapor. (B) At lower temperatures, the substance is a mixture of* liquid and vapor, while at 60 °C only liquid is present. (C) At lower temperatures, the substance is a mixture of liquid and vapor, while at 60 °C only a supercritical fluid is present. (D) At lower temperatures, the substance consists of vapor only, while at 60 °C only a supercritical fluid is present.
+
+18. Cesium chloride (M = 168.4) crystallizes in a primitive cubic unit cell with each cesium ion surrounded by eight chloride ions arranged in a cube.  The density of solid CsCl is 3.988 g cm-3.  What is the Cs–Cl distance?
+(A) 206.2 pm (B) 291.6 pm (C) 357.1 pm* (D) 412.4 pm
+
+19. Steam turbines convert heat energy into mechanical work.  Which statement best describes the efficiency of this process?
+(A) 100%, because energy is conserved (B) Less than 100%, because the steam decreases in* temperature (C) Greater than 100%, because the turbine increases in kinetic energy (D) Can be greater than, less than, or equal to 100% depending on the design of the turbine.
+
+20. At what temperatures is the decomposition of tungstic acid, H2WO4(s), to tungsten trioxide and water vapor spontaneous under standard conditions? H2WO4(s) ® WO3(s) + H2O(g) Compound ∆H°f, kJ mol-1 S°, J mol-1 K-1 H2WO4(s) –1130 140 WO3(s) –840 80 H2O(g) –240 190
+(A) T > 385 K* (B) T < 385 K (C) The reaction is spontaneous at all temperatures. (D) The reaction is not spontaneous at any temperature.
+
+21. In a well-insulated container, 10.0 g solid octane at its freezing point (–56.9 °C) is added to 300.0 mL liquid octane at 0.0 °C (density = 0.71 g mL-1).  After equilibrium is achieved, the temperature is –6.3 °C. When the experiment is repeated under the same conditions except with 100.0 g solid octane, what is the final temperature?
+(A) –39.7 °C (B) –44.9 °C* (C) –51.7 °C (D) –56.9 °C
+
+22. Amphiphilic species like CH3(CH2)10COO – can aggregate into micelles in water, as depicted schematically below. ΔS for micelle formation is positive.  Which best explains why?
+(A) Amphiphilic compounds are solvated by an ordered* layer of water molecules. (B) Micelle formation involves converting many independent amphiphilic compounds into a single large micelle. (C) Water molecules are trapped in the hydrophobic interior of micelles. (D) Water molecules form ordered structures around the exterior of micelles. Page 6 Property of ACS USNCO – Not for use as USNCO National Exam after April 21, 2024
+
+23. What is ∆G°f of C2H4(g) at 25 °C? Substance ∆H°f, kJ mol-1 S°, J mol-1 K-1 C2H4(g) 52.4 219.3 H2(g) 0 130.7 C(s, graphite) 0 5.7
+(A) –13.0 kJ mol-1 (B) 27.7 kJ mol-1 (C) 46.9 kJ mol-1 (D) 68.3 kJ mol-1*
+
+24. The ∆H°f of CH4(g) is –74.6 kJ mol-1 and the bond dissociation enthalpies (BDEs) of several bonds are given in the table. Bond BDE, kJ mol-1 C–C 347 C–H 413 H–H 432 Based on these data, what is the molar enthalpy of sublimation of C(s,graphite) to form C(g)?
+(A) 713 kJ mol-1* (B) 788 kJ mol-1 (C) 1061 kJ mol-1 (D) 1135 kJ mol-1
+
+25. For a reaction X + Y ® Z, data for three experiments are given. [X]0, M [Y]0, M Initial rate, M-1 min-1 0.10 0.10 2.0 ´ 10-4 0.30 0.10 6.0 ´ 10-4 0.30 0.30 5.4 ´ 10-3 Which mechanism is consistent with the above data? (Reactions shown as reversible are assumed to be rapid and unfavorable.)
+(A)  X + Y ® Z (B)  2 X ⇌ X2 X2 + Y ® Z + X (C) * 2 Y ⇌ Y2 Y2 + X ® Z + Y (D)  X + Y ⇌ XY XY ® Z
+
+26. 208Po undergoes a decay to form stable 204Pb with a half- life of 2.90 years.  A sample of 208Po was measured with a Geiger counter 5.20 years ago as having an activity of 1320 disintegrations per second.  What is its activity today?
+(A) 137 s-1 (B) 381 s-1* (C) 736 s-1 (D) 1320 s-1
+
+27. A reversible reaction occurs as follows: 2 A(g) + B(g) ⇌ C(g) + D(g) Under a certain set of conditions, the rate law for the forward reaction is determined to be Rate = kf[A][B]. Under these conditions, what is the rate law for the reverse reaction?
+(A) Rate = kr[C][D] (B) Rate = =* !r[C][D] [A] (C) Rate = = !r[C][D] [A]#[B] (D) It cannot be determined from the information given.
+
+28. A compound A reacts by two independent irreversible pathways to give two products, B and C.  At 300 K, 35% of the product is B, while at 320 K, 70% of the product is B.  What may be concluded about the activation energy of the pathway to form B compared to the activation energy of the pathway to form C?
+(A) The Ea for the pathway to form B is higher by 28 kJ mol-1. (B) The Ea for the pathway to form B is higher by 59 kJ* mol-1. (C) The Ea for the pathway to form B is lower by 28 kJ mol-1. (D) The Ea for the pathway to form B is lower by 59 kJ mol-1.
+
+29. The irreversible reaction A + B ® C takes place by the following two-step mechanism involving an intermediate X whose concentration is low throughout the reaction: Which statement cannot be correct regardless of the values of k1, k–1, and k2?
+(A) The reaction is 0th order in A.* (B) The reaction is 1st order in A. (C) The reaction is 0th order in B. (D) The reaction is 1st order in B. A X X + B C k1 k–1 k2 Property of ACS USNCO – Not for use as USNCO National Exam after April 21, 2024 Page 7
+
+30. Nitramide decomposes to nitrous oxide in aqueous solution: NH2NO2(aq) ® N2O(g) + H2O(l) In solutions with pH ≥ 12, the rate law for this reaction is: Rate = k [NH#NO#] [H%O&] The reaction is monitored with pH = 12.0 (solid line) and with pH = 12.3 (dashed line).  Which graph best represents the time-dependence of the nitramide concentrations in the two experiments?
+(A)  (B)  (C)  (D) *
+
+31. A sample of 0.320 mol of a weak monoprotic acid in 1.00 L of solution is 10.2% ionized.  What is Ka for this acid?
+(A) 3.3 ´ 10-3 (B) 3.7 ´ 10-3* (C) 3.2 ´ 10-2 (D) 1.1 ´ 10-1
+
+32. Typically, the molar solubility x of an ionic compound in pure water and its Ksp are related by a simple formula. Which formula is not expected for Ksp for an ionic compound?
+(A) Ksp = 4x3 (B) Ksp = 4x4 (C) Ksp = 27x4 (D) Ksp = 81x5*
+
+33. Equal volumes of 0.1 M solutions of NaH2PO4 and Na3PO4 are mixed.  What is the pH of the resulting solution?  For H3PO4, pKa1 = 2.12, pKa2 = 7.21, pKa3 = 12.32.
+(A) 4.66 (B) 6.66 (C) 7.21 (D) 9.76*
+
+34. 5.00 g of nitrogen dioxide is introduced into an evacuated, rigid 1.00 L container.  It is allowed to equilibrate according to the reaction below at 310 K, and the total pressure in the vessel is 1.71 bar.  What is Kp for the reaction at 310 K? N2O4(g) ⇌ 2 NO2(g)
+(A) 0.35* (B) 0.57 (C) 2.28 (D) 2.92
+
+35. A mixture containing CO(g), H2O(g), CO2(g), and H2(g) is allowed to reach equilibrium at 120 °C in a container that maintains a constant total pressure of 1.0 bar. CO(g) + H2O(g) ⇌ CO2(g) + H2(g) 5.0 g of H2O is added to this container, which is allowed to reattain equilibrium (still at 120 °C and 1 bar total pressure).  How does the partial pressure of H2(g) change as a result of the addition of H2O?
+(A) The partial pressure of H2(g) increases. (B) The partial pressure of H2(g) decreases. (C) The partial pressure of H2(g) does not change. (D) The effect on the partial pressure of H2(g) cannot be* determined from the information given.
+
+36. 0.01 mol of AgNO3 is dissolved in 1.00 L of 1.00 M aqueous NH3.  What is the minimum amount of HCl that would need to be added to this solution to induce precipitation of AgCl?  The Ksp of AgCl is 1.8 ´ 10-10; the Kf of Ag(NH3)2 + is 1.6 ´ 107; and the Ka of NH4 + is 5.6 ´ 10-10.
+(A) 1.8 ´ 10-8 mol (B) 1.3 ´ 10-5 mol (C) 0.18 mol* (D) 0.28 mol
+
+37. In which compound does the oxidation number of oxygen differ from –2?
+(A) NaBO3* (B) NaNO3 (C) K3PO4 (D) K2Cr2O7
+
+38. Copper metal reacts with nitric acid to form NO(g) as shown in the unbalanced reaction shown below.  When the reaction is balanced using lowest whole number coefficients, what is the coefficient of H+(aq)? Cu(s) + H+(aq) + NO3 –(aq) ® Cu2+(aq) + NO(g) + H2O(l)
+(A) 2 (B) 4 (C) 6 (D) 8*
+
+39. In the Hall-Héroult process for producing aluminum, aluminum is electrolytically reduced from Al2O3 dissolved in molten cryolite, Na3AlF6, while a graphite anode is oxidized to CO2.  What is the ratio of the mass of Al deposited on the cathode to the mass of C lost from the anode?
+(A) 1.50:1 (B) 2.25:1 (C) 3.00:1* (D) 3.36:1 Page 8 Property of ACS USNCO – Not for use as USNCO National Exam after April 21, 2024
+
+40. The cathode of an electrolytic cell with a copper electrode initially has 100.0 mL of a solution that is 1.00 M in both Cu2+(aq) and Fe(CN)6 3-(aq).  The solution is electrolyzed with a constant current of 0.500 A at a constant temperature of 298 K.  How much time elapses before Cu(s) begins to deposit on the electrode? Half-reaction E°, V Fe(CN)6 3-(aq) + e– ® Fe(CN)6 4-(aq) 0.370 Cu2+(aq) + 2e– ® Cu(s) 0.337
+(A) 0 min (B) 89.4 min (C) 252 min* (D) 322 min
+
+41. A molecule absorbs a photon of light to form an excited state.  How do the redox properties of the excited state compare to those of the ground state?
+(A) The excited state is both a stronger oxidizing agent* and a stronger reducing agent than the ground state. (B) The excited state is both a weaker oxidizing agent and a weaker reducing agent than the ground state. (C) The excited state is a stronger oxidizing agent but a weaker reducing agent than the ground state. (D) The excited state is a weaker oxidizing agent but a stronger reducing agent than the ground state.
+
+42. What is ∆G° at 298 K for the disproportionation of PbO(s)? 2 PbO(s) ® PbO2(s) + Pb(s) ∆G° = ??? Half-reaction E°, V PbO2(s) + 4 H+(aq) + 4e– ® Pb(s) + 2 H2O(l) 0.671 PbO(s) + H2O(l) + 2e– ® Pb(s) + 2 OH–(aq) –0.580
+(A) 163 kJ mol-1* (B) 241 kJ mol-1 (C) 403 kJ mol-1 (D) 483 kJ mol-1
+
+43. For which gas-phase atoms is addition of an electron endothermic? I. Li II. N
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II
+
+44. Which atom has the lowest first ionization energy?
+(A) Be (B) B (C) Mg (D) Al*
+
+45. How many electrons in a ground-state gas-phase atom of arsenic (As) have a quantum number ml = 1?
+(A) 5 (B) 7* (C) 15 (D) 18
+
+46. Which orbital has the same number of radial nodes as a 3s orbital?
+(A) 3p (B) 4s (C) 4f (D) 5d*
+
+47. Which lanthanide has a common oxidation number different from +3?
+(A) Ce* (B) Gd (C) Er (D) Lu
+
+48. Which radioisotope decays by beta (b–) emission?
+(A)  20Na (B) * 52V (C)  54Co (D)  62Cu
+
+49. Which is a valid Lewis structure for nitric acid, HNO3?
+(A)  (B)  (C) * (D) 
+
+50. Which statements about carbon-oxygen bond lengths are correct? I. The carbon-oxygen bond in carbon dioxide, CO2, is shorter than the carbon-oxygen bond in carbonyl sulfide, COS. II. The carbon-oxygen bond in phosgene, COCl2, is shorter than the carbon-oxygen bond in urea, CO(NH2)2.
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II
+
+51. Which statement best describes the relative Lewis acidity of BF3 and BCl3?
+(A) BF3 is a weaker Lewis acid than BCl3 because F is more electronegative than Cl. (B) BF3 is a weaker Lewis acid than BCl3 because F is a* better π donor than Cl. (C) BF3 is a stronger Lewis acid than BCl3 because F is more electronegative than Cl. (D) BF3 is a stronger Lewis acid than BCl3 because F is a better π donor than Cl. H N O O O H N O O O H O N O O H O N O O Property of ACS USNCO – Not for use as USNCO National Exam after April 21, 2024 Page 9
+
+52. Which comparisons of bond angles are correct? I. The bond angle in NH3 is greater than the bond angle in NF3. II. The bond angle in NH3 is greater than the bond angle in PH3.
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+53. The gas-phase molecules B2 and O2 are both paramagnetic.  Which statement about the relative energies of their molecular orbitals explains these observations? I. The s2p MO is higher in energy than the π2p MO’s. II. The s*2p MO is higher in energy than the π*2p MO’s.
+(A) I for B2, II for O2* (B) I for O2, II for B2 (C) I for both B2 and O2 (D) II for both B2 and O2
+
+54. How many stereoisomers are there of the octahedral coordination complex Co(NH2CH2CO2)3?
+(A) 1 (B) 2 (C) 3 (D) 4*
+
+55. How many tertiary alcohols have the formula C5H12O?
+(A) 1* (B) 2 (C) 3 (D) 4
+
+56. Which difluorocyclohexanes are optically active? I. II.
+(A) I only* (B) II only (C) Both I and II (D) Neither I nor II
+
+57. Which best describes the outcome of extracting a dilute solution of benzoic acid in diethyl ether with 5% aqueous NaHCO3?
+(A)  Benzoic acid is present in the bottom layer. (B) * Benzoate ion is present in the bottom layer. (C)  Benzoic acid is present in the top layer. (D)  Benzoate ion is present in the top layer.
+
+58. Which product would be obtained in the greatest quantity from bromination of 4-nitrotoluene using an aluminum bromide catalyst?
+(A)  (B) * (C)  (D) 
+
+59. Which compound is least reactive toward ethylmagnesium bromide, CH3CH2MgBr?
+(A)  (B)  (C) * (D) 
+
+60. Which statements describe significant differences between RNA and DNA? I. The bases used in RNA include three purines and one pyrimidine, while those in DNA include two purines and two pyrimidines. II. Hydrolysis of RNA frequently involves cyclic phosphate intermediates, while hydrolysis of DNA never does.
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II END OF TEST F F F F CH3 NO2 Br2 cat. AlBr3 Br NO2 CH3 NO2 Br CH3 NO2 Br CH3 Br O O O O O H Page 10 Property of ACS USNCO – Not for use as USNCO National Exam after April 21, 2024 THIS PAGE IS LEFT INTENTIONALLY BLANK

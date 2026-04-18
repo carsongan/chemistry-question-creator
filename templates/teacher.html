@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}Teacher View — {{ qs.title }}{% endblock %}
+
+{% block content %}
+<div class="alert alert-warning d-flex align-items-center gap-2 mb-3">
+  <i class="bi bi-shield-lock-fill"></i>
+  <strong>Teacher View</strong> — All answers and explanations are visible. Do not share this URL with students.
+</div>
+
+<div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+  <h1 class="h3 fw-bold mb-0">{{ qs.title }}</h1>
+  <span class="badge bg-secondary">{{ qs.difficulty.title() }}</span>
+  <span class="badge bg-dark">{{ qs.q_type.upper() }}</span>
+</div>
+<p class="text-muted small mb-4">
+  {{ qs.questions | length }} questions &middot;
+  Units: {{ qs.units | join(", ") }} &middot;
+  <a href="/set/{{ qs.id }}/practice" class="text-decoration-none"><i class="bi bi-person me-1"></i>Student view</a> &middot;
+  <a href="/set/{{ qs.id }}/pdf?answers=true" class="btn btn-sm btn-dark ms-2">
+    <i class="bi bi-file-earmark-pdf-fill me-1"></i>Download Answer Key PDF
+  </a>
+  <a href="/set/{{ qs.id }}/pdf" class="btn btn-sm btn-outline-dark ms-1">
+    <i class="bi bi-file-earmark-pdf me-1"></i>Student PDF
+  </a>
+</p>
+
+{% set mc_qs = qs.questions | selectattr("q_type", "equalto", "mc") | list %}
+
+<!-- Quick Answer Key -->
+{% if mc_qs %}
+<div class="answer-key-strip mb-4">
+  <span class="fw-semibold me-2">Answer Key:</span>
+  {% for q in mc_qs %}
+  <span class="ak-item">Q{{ q.number }}: <strong>{{ q.correct }}</strong></span>
+  {% endfor %}
+</div>
+{% endif %}
+
+<!-- MC -->
+{% if mc_qs %}
+<h5 class="section-header">Section I: Multiple Choice</h5>
+{% for q in mc_qs %}
+<div class="question-card mb-3">
+  <div class="q-header">
+    <span class="q-num">Q{{ q.number }}</span>
+    {% if q.unit %}<span class="q-unit">{{ q.unit }}</span>{% endif %}
+    {% if q.difficulty %}<span class="badge diff-{{ q.difficulty }}">{{ q.difficulty }}</span>{% endif %}
+    <span class="ms-auto fw-bold text-success">Answer: {{ q.correct }}</span>
+  </div>
+  {% if q.image_path %}
+  <div class="q-image mb-3">
+    <img src="/{{ q.image_path }}" alt="Question diagram" class="img-fluid">
+  </div>
+  {% endif %}
+  <p class="q-stem">{{ q.stem }}</p>
+  <div class="options">
+    {% for label, text in [('A', q.option_a), ('B', q.option_b), ('C', q.option_c), ('D', q.option_d)] %}
+    {% if text %}
+    <div class="option {% if label == q.correct %}correct{% endif %}">
+      <span class="opt-label">{{ label }}</span>
+      <span class="opt-text">{{ text }}</span>
+      {% if label == q.correct %}<i class="bi bi-check-circle-fill text-success ms-auto"></i>{% endif %}
+    </div>
+    {% endif %}
+    {% endfor %}
+  </div>
+  {% if q.explanation %}
+  <div class="explanation">
+    <i class="bi bi-lightbulb me-1"></i>{{ q.explanation }}
+  </div>
+  {% endif %}
+</div>
+{% endfor %}
+{% endif %}
+
+<div class="text-center mt-4 mb-2">
+  <a href="/" class="btn btn-outline-dark me-2"><i class="bi bi-plus-circle me-1"></i>New Set</a>
+  <a href="/sets" class="btn btn-outline-secondary"><i class="bi bi-collection me-1"></i>All Sets</a>
+</div>
+{% endblock %}

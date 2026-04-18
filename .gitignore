@@ -1,0 +1,25 @@
+# Secrets & environment
+.env
+.secrets/
+
+# Generated files
+static/generated/
+exports/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,181 @@
+2025 USNCO LOCAL SECTION EXAM
+
+1. How many nitrogen atoms are present in 486 g of N2O5?
+(A) 1.35  1024 (B) 2.71  1024 (C) 5.42  1024* (D) 1.90  1025
+
+2. What is the empirical formula of a compound that is 50% S and 50% O by mass?
+(A) SO (B) S2O (C) SO2* (D) S2O3
+
+3. How much chlorine is required to completely consume 13.5 g of aluminum to form aluminum chloride?
+(A) 13.5 g (B) 26.6 g (C) 40.5 g (D) 53.2 g*
+
+4. A solution of 0.500 L of 0.150 M KI is mixed with 0.250 L of 0.200 M CaI2. What is the concentration of iodide in the final solution?
+(A) 0.167 M (B) 0.175 M (C) 0.233 M* (D) 0.275 M
+
+5. The only source of copper in an ore sample is the mineral malachite, Cu2CO3(OH)2 (M = 221.1).  A 1.00 kg sample of this ore is smelted to obtain 47.0 g of metallic copper. Assuming a complete recovery of the copper, what percentage by mass of the ore is malachite?
+(A) 4.70% (B) 8.18%* (C) 16.4% (D) 32.8%
+
+6. Which aqueous solution has the highest boiling point when 10.00 g of the substance is dissolved in 100.0 g of water?
+(A) H2SO4 (B) Li2SO4* (C) Na2SO4 (D) MgSO4
+
+7. Which compound could be used to remove Ca2+ from hard water?
+(A) LiCl (B) Na2CO3* (C) KNO3 (D) K2SO4
+
+8. Addition of silver nitrate solution to 1.0 M solutions of which compounds will result in a yellow precipitate? I. NaCl II. KI
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II
+
+9. A student is cleaning a buret in preparation for a titration in which the buret will be filled with 0.100 M NaOH. What should be used for the final rinse of the buret?
+(A) Ethanol (B) Distilled water (C) 0.100 M HCl (D) 0.100 M NaOH*
+
+10. In which solvent does solid iodine dissolve to give a purple solution?
+(A) Water (B) Ethanol (C) Carbon tetrachloride* (D) 0.1 M aqueous KI
+
+11. Which glassware would be most suitable for preparing a 0.1500 M solution of silver nitrate?
+(A) 50 mL volumetric flask* (B) 50 mL round-bottom flask (C) 50 mL Erlenmeyer flask (D) 50 mL graduated cylinder
+
+12. A 2.00 g sample of NaHCO3(s) is heated in a 10.00 g crucible to drive off H2O and CO2.  The mass data in the table were collected by heating the crucible and then periodically letting it cool to room temperature and reweighing it.  Which is the first measurement after which heating could have been stopped? Measurement Mass of crucible and solid 0 12.00 g 1 11.48 g 2 11.24 g 3 11.25 g 4 11.24 g
+(A) Measurement 1 (B) Measurement 2 (C) Measurement 3* (D) Measurement 4 Page 4 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 23, 2025
+
+13. 1.53 g of a gas occupies a volume of 264 mL at 722 mm Hg and 22 °C.  What is the molecular formula of the gas?
+(A) C2F6 (B) C3HF5 (C) C3HF5O* (D) C3F6O
+
+14. A mole of which gas will have a volume closest to 22.4 L at 0 °C and 1 atm pressure?
+(A) H2* (B) CO2 (C) SF6 (D) Xe
+
+15. Two identical steel cylinders at the same temperature contain equal masses of CO(g) and C2H2(g).  Which quantities will be greater for the cylinder containing C2H2? I. Pressure II. Average molecular velocity
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+16. The critical point of carbon dioxide is 31.0 °C and 72.8 atm.  Which best describes the composition of a sample of pure CO2 at 29.0 °C and 75 atm?
+(A) Only gaseous CO2 is present. (B) Only liquid CO2 is present.* (C) A mixture of gaseous CO2 and liquid CO2 is present. (D) Only supercritical CO2 is present.
+
+17. The normal boiling point of ethane (C2H6) is –88.5 °C, while the normal boiling point of fluoromethane (CH3F) is –78.4 °C.  A difference in which type of intermolecular forces is most responsible for the higher boiling point of fluoromethane?
+(A) London dispersion forces (B) Dipole-dipole interactions* (C) Ion-dipole interactions (D) Hydrogen bonding
+
+18. Cadmium metal crystallizes in a hexagonal closest packed structure.  How many nearest neighbors does a cadmium atom have in this structure?
+(A) 4 (B) 6 (C) 8 (D) 12*
+
+19. The standard enthalpy of fusion of 1,4-dichlorobenzene is 18.2 kJ mol-1 and its standard entropy of fusion is 55.3 J mol-1 K-1.  What is the melting point of 1,4- dichlorobenzene?
+(A) 37.1 °C (B) 56.0 °C* (C) 101 °C (D) 329 °C
+
+20. What is ∆H°rxn for the gas-phase reaction of ethene and fluorine shown below? C2H4(g) + 6 F2(g) → 2 CF4(g) + 4 HF(g) ∆H°rxn = ??? Substance ∆H°f, kJ mol-1 C2H4(g) 52.4 CF4(g) –679.0 HF(g) –273.3
+(A) –2503.6 kJ mol-1* (B) –1004.7 kJ mol-1 (C)  1004.7 kJ mol-1 (D)  2503.6 kJ mol-1
+
+21. Which reactions are spontaneous under standard conditions? I. N2H4(l) → N2(g) + 2 H2(g) Kp = 1.4  1026 II. MgCO3(s) → MgO(s) + CO2(g) Kp = 7.0  10–9
+(A) I only* (B) II only (C) Both I and II (D) Neither I nor II
+
+22. Solid gallium melts at 29.8 °C with an enthalpy of fusion of 5.59 kJ mol-1.  The heat capacity of solid gallium is 26.1 J mol-1 K-1 and the heat capacity of liquid gallium is 28.5 J mol-1 K-1.  If equal masses of solid gallium at 20.0 °C and liquid gallium at 60.0 °C are mixed in a well- insulated container, what is the temperature after the mixture has attained equilibrium?
+(A) 29.8 °C* (B) 40.0 °C (C) 40.4 °C (D) 40.9 °C
+
+23. What is the Ksp of AgBr at 298 K? Species ∆G°f (298 K), kJ mol-1 Ag+(aq) 77.1 Br–(aq) –102.8 AgBr(s) –96.9
+(A) 3.3  10-13* (B) 3.1  10-14 (C) 1.0  10-17 (D) 3.2  10-22
+
+24. For a chemical reaction under conditions where it is at equilibrium, which statements must be true? I. ∆Srxn > 0 II. ∆Grxn = 0
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 23, 2025 Page 5
+
+25. When iodate ion reacts with iodide ion in acidic solution, which statement about how concentrations are changing is correct? IO3–(aq) + 8 I–(aq) + 6 H+(aq) → 3 I3–(aq) + 3 H2O(l)
+(A) 8 ∆[I−] ∆𝑡= 3 ∆[I3 −] ∆𝑡 (B) 8 ∆[I−] ∆𝑡= –3 ∆[I3 −] ∆𝑡 (C) 3 ∆[I−] ∆𝑡= 8 ∆[I3 −] ∆𝑡 (D) 3 ∆[I−]* ∆𝑡= –8 ∆[I3 −] ∆𝑡
+
+26. For the irreversible reaction between CO(g) and Cl2(g) to form COCl2(g), the rate law is Rate = k[CO][Cl2].  In an experiment where equimolar quantities of CO(g) and Cl2(g) are reacted, which of the following would change linearly with reaction time?
+(A) ln([CO]) (B) ln([COCl2]) (C) 1/[CO]* (D) 1/[COCl2]
+
+27. A sample containing radium-226 was measured in 1925 to have an activity of 3.74  106 disintegrations per second.  The same sample, re-measured in 2025, has an activity of 3.58  106 disintegrations per second.  What is the half-life of 226Ra?
+(A) 620 years (B) 1200 years (C) 1600 years* (D) 2300 years
+
+28. The rate constant for the addition of pyridine to an iridium compound is measured at a variety of temperatures, and the variation of ln(k) with 1/T is shown below.  What is the activation energy of this reaction?
+(A) 1.82 kJ mol-1 (B) 4.25 kJ mol-1 (C) 35.4 kJ mol-1* (D) 82.8 kJ mol-1
+
+29. Cyclopropane is proposed to isomerize to propene through an intermediate diradical as shown below.  The overall reaction is observed to follow the rate law Rate = k[cyclo-C3H6]. If k2 is much smaller than k–1, what is the value of k in terms of k1, k–1, and k2? cyclo-C3H6 •CH2CH2CH2• •CH2CH2CH2• CH3CH=CH2
+(A) k1 (B) k1/k–1 (C) k1k2 (D) k1k2/k–1*
+
+30. The reaction of MnO4–(aq) and H2C2O4(aq) in acidic solution is autocatalytic because one of the products, Mn2+(aq), is a reducing agent. Starting from a mixture of reactants, which of the following graphs best shows how the concentration of MnO4–(aq) changes over time?
+(A) * [MnO4–] (B)  [MnO4–] (C)  [MnO4–] (D)  [MnO4–]
+
+31. Which statements must be correct at equilibrium? I. The rate constants for the forward and reverse reactions are equal. II. The rates of the forward and reverse reactions are equal.
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II
+
+32. What is the equilibrium constant expression for the reaction below? AgCl(s) + 2 NH3(aq) ⇌ Ag(NH3)2+(aq) + Cl–(aq)
+(A) Keq = [AgCl][NH3] [Ag(NH3)2 +][Cl−] (B) Keq = [AgCl][NH3]2 [Ag(NH3)2 +][Cl−] (C) Keq = [Ag(NH3)2+][Cl−] [AgCl][NH3]2 (D) Keq =* [Ag(NH3)2+][Cl−] [NH3]2
+
+33. Phosphoric acid has pKa values of pKa1 = 2.15, pKa2 = 7.20, and pKa3 = 12.35.  Which species is most abundant at pH = 11.5?
+(A) H3PO4 (B) H2PO4– (C) HPO42–* (D) PO43– k1 k–1 k2 Page 6 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 23, 2025
+
+34. A buffer is made by mixing 0.900 mol Na[CH3CO2] and 0.500 mol HCl in enough water to make 2.50 L of solution.  What is the pH of this solution?  The pKa of CH3COOH is 4.75.
+(A) 4.49 (B) 4.65* (C) 4.85 (D) 5.01
+
+35. A sealed container with a volume of 1.00 L contains an equilibrium mixture of N2O4(g) and NO2(g) at a given temperature.  Which quantities will increase if the volume of the container is increased to 2.00 L while maintaining the same temperature? I. The number of moles of NO2(g) II. The partial pressure of NO2(g)
+(A) I only* (B) II only (C) Both I and II (D) Neither I nor II
+
+36. A solution is 0.05 M in each of the anions fluoride (F–), carbonate (CO32-), and phosphate (PO43-).  As calcium ion is added slowly to this solution, in what order will the solids precipitate?  The Ksp values are:  CaF2, 3.9  10-11; CaCO3, 3.8  10-9; Ca3(PO4)2, 1.0  10-25.
+(A) First CaF2, then CaCO3, then Ca3(PO4)2 (B) First CaF2, then Ca3(PO4)2, then CaCO3* (C) First Ca3(PO4)2, then CaF2, then CaCO3 (D) First Ca3(PO4)2, then CaCO3, then CaF2
+
+37. What is the average oxidation state of iron in halotrichite, FeAl2(SO4)4 • 22 H2O?
+(A) 0 (B) +2* (C) +2.5 (D) +3
+
+38. Which half-reaction takes place at the anode during electrolysis of aqueous sodium iodide?
+(A) Na+(aq) + e– → Na(s) (B) 2 H2O(l) + 2 e– → H2(g) + 2 OH–(aq) (C) 2 I–(aq) → I2(s) + 2 e–* (D) 2 H2O(l) → O2(g) + 4 H+(aq) + 4 e–
+
+39. In an electrochemical cell, the reaction shown below occurs.  Which changes will decrease the cell potential? Fe2+(aq) + Ag+(aq) → Fe3+(aq) + Ag(s) I. Decreasing the concentration of Fe2+(aq) II. Increasing the size of the silver electrode
+(A) I only* (B) II only (C) Both I and II (D) Neither I nor II
+
+40. 180 mL of a solution that is 0.024 M in both AgNO3 and Cu(NO3)2 is electrolyzed with a current of 0.70 A for 350 s. What deposits on the cathode?
+(A) Ag only* (B) Cu only (C) 2.5  10-3 mol Ag and some Cu (D) 2.5  10-3 mol Cu and some Ag
+
+41. What is the standard potential of a fuel cell where methanol is oxidized to carbon dioxide and oxygen is reduced to water? Half-reaction E°, V CO2(g) + 6 H+(aq) + 6 e– → CH3OH(l) + H2O(l) –0.02 O2(g) + 4 H+(aq) + 4 e– → 2 H2O(l) 1.23
+(A) 0.30 V (B) 0.31 V (C) 1.21 V (D) 1.25 V*
+
+42. The half-cell potential at 298 K for the reduction of an oxoanion becomes more negative by 0.118 V for each increase of 1 pH unit.  How many protons and electrons are involved in this half-reaction?
+(A) 1 proton, 1 electron (B) 1 proton, 2 electrons (C) 2 protons, 1 electron* (D) 3 protons, 2 electrons
+
+43. Which atom has the smallest first ionization energy?
+(A) Mg (B) Al* (C) Si (D) P
+
+44. How many electrons in a ground-state atom of uranium (U) have the principal quantum number n = 4?
+(A) 4 (B) 16 (C) 18 (D) 32*
+
+45. Which property of a photon is directly proportional to its frequency?
+(A) Energy* (B) Momentum– (C) Velocity (D) Wavelength
+
+46. Photoelectron spectroscopy of Ar provides information about which properties of Ar? I. Ionization energy    II. Electronic subshell structure
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 23, 2025 Page 7
+
+47. Which statements about fluorine are correct? I. It has the highest electronegativity of any element. II. Its electron affinity is the largest in magnitude of any element.
+(A) I only* (B) II only (C) Both I and II (D) Neither I nor II
+
+48. Thorium-232 decays by emission first of an alpha particle, then of a beta particle, then of a second beta particle, and then of a second alpha particle.  What is the daughter nucleus after the fourth disintegration?
+(A)  228Th (B)  228Ac (C) * 224Ra (D)  224Rn
+
+49. Which molecule is trigonal planar?
+(A) NH3 (B) NF3 (C) SO3* (D) ClF3
+
+50. Which molecule has the shortest N–O bond?
+(A) NO* (B) NO2 (C) N2O (D) N2O4
+
+51. How many lone pairs are there in the Lewis structure of nitromethane, CH3NO2?
+(A) 3 (B) 4 (C) 5* (D) 7
+
+52. Which is the strongest acid in aqueous solution?
+(A) NH4+ (B) H2O (C) PH4+* (D) H2S
+
+53. Which is the best representation of the three-dimensional arrangement of the atoms in thionyl fluoride, SOF2?
+(A)  (B)  (C)  (D) *
+
+54. Which ion is diamagnetic?
+(A) Fe(CN)64–* (B) CoCl42– (C) Ni(H2O)62+ (D) Cu(NH3)42+
+
+55. What is the relationship between the two alcohols?
+(A) Structural isomers (B) Enantiomers (C) Diastereomers (D) Identical*
+
+56. In ethinylestradiol, shown below, how many sp2- hybridized and sp-hybridized carbons are there?
+(A) 6 sp2, 2 sp* (B) 5 sp2, 8 sp (C) 11 sp2, 8 sp (D) 12 sp2, 8 sp
+
+57. Which statement most accurately describes the most stable conformation of cyclohexane?
+(A) All six carbon atoms are in the same plane. (B) All bond angles are 109.5°.* (C) All hydrogens are eclipsed relative to the hydrogen atoms on adjoining carbons. (D) The carbon-carbon bonds alternate between short and long distances.
+
+58. The tertiary alcohol 2-methyl-2-propanol reacts with concentrated aqueous hydrochloric acid at 0 °C to form 2-chloro-2-methylpropane.  How is the mechanism of this reaction best described?
+(A) SN1* (B) SN2 (C) E1 (D) E2
+
+59. Which statement most accurately describes the properties of ketones and esters?
+(A) Ketones are weak acids; esters are strong acids. (B) Ketones react by nucleophilic addition; esters react* by nucleophilic substitution. (C) Ketones are readily reduced; esters are readily oxidized. (D) The carbonyl group of a ketone is resonance stabilized; the carbonyl group of an ester is not resonance stabilized.
+
+60. Which is not found in a typical nucleic acid?
+(A) Carboxylic acid* (B) Dialkyl phosphate (C) Heterocyclic base (D) Five-carbon sugar END OF TEST

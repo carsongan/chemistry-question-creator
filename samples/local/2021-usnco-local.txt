@@ -1,0 +1,181 @@
+2021 USNCO LOCAL SECTION EXAM
+
+1. At 120 °C and 1 atm pressure, 1.00 L of methane, CH4, reacts completely with excess oxygen to form carbon dioxide and water. What volumes of the two products are produced at this pressure and temperature?
+(A) 1.00 L CO2 and 2.00 L H2O* (B) 1.00 L CO2 and 4.00 L H2O (C) 2.00 L CO2 and 2.00 L H2O (D) 2.00 L CO2 and 4.00 L H2O
+
+2. Polypropylene is made by polymerizing propene, C3H6 (M = 42.1).  How many molecules of propene must be polymerized to make 3.50 g polypropylene?
+(A) 1.43 × 1022 (B) 5.01 × 1022* (C) 6.02 × 1023 (D) 2.11 × 1024
+
+3. An organic compound contains only carbon, hydrogen, nitrogen, and oxygen.  It is 61.71% C, 4.03% H, and 16.00% N by mass.  What is its empirical formula?
+(A) C5H4NO (B) C9H7N2O2* (C) C10H8N2O (D) C11H8NO2
+
+4. 100.0 mL of 0.500 M CaBr2 and 50.0 mL of 1.00 M NaBr are mixed.  What is the concentration of bromide ion in the resulting solution?
+(A) 0.500 M (B)  0.667 M (C) 0.750 M (D) * 1.00 M
+
+5. 1.00 g of hydrated potassium carbonate, K2CO3•nH2O, is heated to 250 °C to give 0.836 g anhydrous K2CO3. What is the value of n?
+(A) 0.16 (B) 1.0 (C) 1.5* (D) 2.0
+
+6. The concentration of an aqueous solution of a nonvolatile, monoprotic acid is measured first by freezing point depression and then by boiling point elevation.  The solution is found to be 0.93 m by freezing point depression and to be 0.82 m by boiling point elevation. Which is the best explanation for this discrepancy?
+(A) Ionization of the acid is markedly exothermic.* (B) The solute associates partially into dimers at lower temperatures. (C) The volume of the solution is greater at higher temperatures. (D) The boiling point elevation constant for water is smaller than its freezing point depression constant.
+
+7. When substances are separated by fractional distillation, which property is least typical of the substance that distills first?
+(A) Highest molar mass* (B) Weakest intermolecular forces (C) Greatest vapor pressure (D) Lowest boiling point
+
+8. Which element is most abundant (by mass) in the Earth’s crust?
+(A) Carbon (B) Oxygen* (C) Magnesium (D) Silicon
+
+9. Which gas has the highest molar solubility in water at 25 °C and 1 atm?
+(A) CO2 (B) NH3* (C) O2 (D) H2S
+
+10. Which compound is colorless?
+(A) NaMnO4 (B) CrAsO4 (C) RbIO4* (D) BaCrO4 Page 4 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2021
+
+11. Chlorine gas is bubbled into a colorless aqueous solution of sodium iodide.  Which is the best description of what takes place?
+(A) A precipitate of white NaCl forms. (B) A precipitate of metallic Na forms. (C) The solution turns pale green as the chlorine dissolves. (D) The solution turns yellow-brown as iodide reacts* with the chlorine.
+
+12. A student determines the number of moles of water in a hydrated metal oxide by weighing a clean, dry crucible and lid while the crucible is empty, then reweighing the crucible and lid with a sample of the hydrate, heating the crucible and lid with a Bunsen burner and then reweighing the crucible and lid with the sample after cooling to room temperature.  Which error will result in too high a value for the amount of water of hydration?
+(A) The heating is conducted only once instead of the three times recommended by the procedure. (B) The lid is left off the crucible when it is weighed with the hydrated oxide. (C) The metal oxide reacts partially with oxygen in the air, forming a compound in a higher oxidation state. (D) Some of the heated oxide is spilled from the crucible* before it can be weighed.
+
+13. The diagram is a microscopic view of a snapshot of a substance at equilibrium, with the circles representing molecules and the arrows the molecules’ velocities. What state of matter is depicted?
+(A) Solid (B) Liquid* (C) Gas (D) Plasma
+
+14. The vapor density of which fluorocarbon is 6.17 g L–1 at 23 °C and 1.00 atm?
+(A) C3F6* (B) C3F8 (C) C4F6 (D) C4F8
+
+15. What is the principal intermolecular force that must be overcome when n-hexane (C6H14, bp = 69 °C) is vaporized?
+(A) Hydrogen bonding (B) Covalent bonding between carbon atoms (C) Dipole-dipole forces (D) London dispersion forces*
+
+16. The melting point of water decreases with increasing pressure.  Which is the best explanation for this observation?
+(A) Liquid water is denser than solid water at 0 °C.* (B) Melting of ice is endothermic at 0 °C. (C) The vapor pressure of liquid water is lower than the vapor pressure of solid water at 0 °C. (D) Solid and liquid water cannot coexist at equilibrium at 0 °C at pressures different from 1 atm.
+
+17. A cylinder containing a mixture of CO and CO2 has a pressure of 2.00 atm at 93 °C (366 K).  The cylinder is then cooled to –90 °C (183 K), where CO is still a gas but CO2 is a solid with a vapor pressure of 0.25 atm.  The pressure in the cylinder at this temperature is 0.90 atm. What is the mole fraction of CO2 in the cylinder?
+(A) 0.10 (B) 0.28 (C) 0.35* (D) It cannot be determined from the information given.
+
+18. A mineral containing only copper and oxygen adopts the cubic unit cell shown below.  What is the formula of this mineral?
+(A) Cu2O* (B) CuO (C) Cu3O2 (D) Cu4O9
+
+19. Burning 48.0 g of graphite in excess oxygen under standard conditions releases 1574.0 kJ of heat.  What is ∆H°f of CO2(g)?
+(A) 1574 kJ mol-1 (B) –1574 kJ mol-1 (C) –394 kJ mol-1* (D) 32.8 kJ mol-1 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2021 Page 5
+
+20. Two metal samples, labeled A and B, absorb the same amount of heat.  Sample A has a mass of 10.0 g, and its temperature increases by 38 °C.  Sample B has a mass of 20.0 g, and its temperature increases by 23 °C.  Which sample has the greater specific heat capacity?
+(A) Sample A* (B) Sample B (C) Both samples have the same specific heat capacity. (D) It is impossible to determine from the information given.
+
+21. A reaction has ∆S° > 0 and ∆H° > 0.  Which statement about this reaction must be correct?
+(A) If carried out in a well-insulated flask, the* temperature of the reaction mixture will decrease. (B) It will occur spontaneously at 298 K and 1 atm pressure. (C) As the temperature is raised, Keq for this reaction decreases. (D) The reaction has more moles of products than it has moles of reactants.
+
+22. What is the boiling point of water in a pressure cooker with a pressure of 2.00 atm?  (The enthalpy of vaporization of water is 40.7 kJ mol–1.)
+(A) 101 °C (B) 121 °C* (C) 141 °C (D) 200 °C
+
+23. The gas-phase bromination of propene has a standard enthalpy of reaction of –122.5 kJ mol-1. C3H6(g) + Br2(g) → C3H6Br2(g) ∆H° = –122.5 kJ mol-1 Substance ∆H°f, kJ mol-1 C3H6(g) 20.4 Br2(g) 30.9 What is the standard enthalpy of formation of C3H6Br2(g)?
+(A) –71.2 kJ mol-1* (B) –102.1 kJ mol-1 (C) –142.9 kJ mol-1 (D) –173.8 kJ mol-1
+
+24. Titanium has a normal melting point of 1668 °C and a molar enthalpy of fusion of 14.15 kJ mol-1.  The standard molar entropy of liquid titanium is 97.53 J mol-1 K-1 at 1668 °C.  What is the standard molar entropy of solid titanium at this temperature?
+(A) 89.05 J mol-1 K-1 (B) 90.24 J mol-1 K-1* (C) 97.52 J mol-1 K-1 (D) 104.82 J mol-1 K-1
+
+25. In the reaction Cl2(g) + 3 F2(g) → 2 ClF3(g) the rate of disappearance of F2(g) is 1.0 M s-1.  What is the rate of appearance of ClF3(g)?
+(A) 0.33 M s-1 (B) 0.67 M s-1* (C) 1.0 M s-1 (D) 1.5 M s-1
+
+26. When the rate of the reversible reaction A + B   C is studied under a certain set of conditions, it is found that the rate of the forward reaction is kf[A].  What can be concluded about the rate law for the reverse reaction under these conditions?
+(A) Rate = kr[C] (B) Rate = kr* [C] [B] (C) The rate law of the reverse reaction cannot be determined from the information given. (D) An error must have been made, since if the reaction is reversible, the forward rate law must be Rate = kf[A][B].
+
+27. A substance A decomposes irreversibly to form B.  A plot of ln([A]) as a function of time from the beginning of the reaction until A is 97% consumed is a straight line with a negative slope.  What is the reaction order in A?
+(A) Zero order (B) First order* (C) Second order (D) Third order
+
+28. Which statement about catalysis is correct?
+(A) If a catalyst increases the forward rate of a reaction* by a factor of two, it must increase the rate of the reverse reaction by a factor of two. (B) If a catalyst increases the rate of formation of a product by a factor of two, it must increase the rate of formation of the mirror image of the product by a factor of two. (C) A catalyst must be in the same phase as the reactants and products of the reaction. (D) A catalyzed reaction must proceed by the same mechanism as the uncatalyzed reaction, but with a lower activation energy.
+
+29. The isotope 226Ra has a half-life for radioactive decay of 1600 y.  How long will it take the amount of 226Ra in a sample of 226RaCl2 to decrease by 25%?
+(A) 660 y* (B) 800 y (C) 1200 y (D) 1600 y Page 6 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2021
+
+30. The oxidation of sulfite ion by triiodide ion is proposed to take place by the following mechanism: I3–   I2 + I– fast, unfavorable SO32-  + I2 → ISO3– + I– slow ISO3– + H2O → HSO4– + I– + H+ fast What rate law is predicted by this mechanism?
+(A) Rate = k[I3–] (B) Rate = k[I3–][SO32-] (C) Rate =* 𝑘𝑘[I3–][SO32−] [I–] (D) Rate = 𝑘𝑘[I3–][SO32−] [H+]
+
+31. What is the correct equilibrium expression for the given reaction? Cu(OH)2(s) + 4 NH3(aq)   Cu(NH3)42+(aq) + 2 OH–(aq)
+(A) Keq = [Cu(NH3)42+][OH–] [NH3] (B) Keq = [Cu(NH3)42+][2 OH–] [4 NH3] (C) Keq =* [Cu(NH3)42+][OH–]2 [NH3]4 (D) Keq = [Cu(NH3)42+][2 OH–]2 [4 NH3]4
+
+32. 0.100 mol of HF (Ka = 6.6 × 10-4) is added to water to make 1.00 L of solution.  Which statement is correct at equilibrium?
+(A) [H3O+] = [HF] (B) [H3O+] = 0.100 M (C) [HF] > [F–]* (D) [H3O+] > [HF]
+
+33. What is the solubility of silver oxalate, Ag2C2O4 (Ksp = 3.5 × 10-11), in a 0.050 M sodium oxalate solution?
+(A) 1.4 × 10-8 M (B) 5.9 × 10-6 M (C) 1.3 × 10-5 M* (D) 2.1 × 10-4 M
+
+34. A pure sample of a monoprotic acid is dissolved in water. The sample is titrated with sodium hydroxide solution. At the point where 20.0 mL of the NaOH solution has been added, the pH is 4.15.  The phenolphthalein endpoint of the titration is observed when 50.0 mL of NaOH have been added.  What is the pKa of the acid?
+(A) 4.15 (B) 4.33* (C) 4.55 (D) 5.19
+
+35. Consider the reaction: H2(g)  +  I2(g)    2 HI(g) Keq = ??? Into a 1.00 L vessel, 1.00 mol H2(g) and 1.00 mol I2(g) are placed at a high temperature.  When the reaction mixture stops changing, it is found that 79.0% of the H2(g) has reacted.  What is the equilibrium constant for this reaction at this temperature?
+(A) 14.2 (B) 17.9 (C) 35.8 (D) 56.6*
+
+36. A triprotic acid is titrated with sodium hydroxide to give the titration curve below.  What are the pKa values of the three acidic hydrogens?
+(A) 2.6, 5.0, 8.2* (B) 3.8, 6.6, 10.6 (C) 3.8, 8.2, 12.7 (D) 5.0, 8.2, 12.7
+
+37. What is the average oxidation state of tin in the mineral abhurite, Sn21Cl16(OH)14O6?
+(A) +1.71 (B) +2.00* (C) +2.76 (D) +3.43
+
+38. If used in an electrochemical cell, which of the following half-reactions would require an inert electrode? I. 2 Cl–(aq) ⇄ Cl2(g) + 2 e– II. Fe(CN)63-(aq) + e– ⇄ Fe(CN)64-(aq)
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+39. Chromium is electroplated industrially by the electrolysis of solutions of K2Cr2O7.  How much time would be required to deposit 1.00 kg of Cr using a current of 200.0 A?
+(A) 2.58 h (B) 7.74 h (C) 15.5 h* (D) 31.0 h Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2021 Page 7
+
+40. What is the standard reduction potential of Cr3+(aq) to form metallic chromium? Half-reaction E°, V Cr3+(aq) + e– → Cr2+(aq) –0.41 Cr2+(aq) + 2e– → Cr(s) –0.91 Cr3+(aq) + 3e– → Cr(s) ???
+(A) –0.74 V* (B) –1.32 V (C) –1.73 V (D) –2.23 V
+
+41. What is the equilibrium constant at 298 K for the disproportionation of uranium(V) in acidic solution as shown below? 2 UO2+(aq) + 4 H+(aq) ⇄ UO22+(aq) + U4+(aq) + 2 H2O(l) Keq = ??? Half-reaction E°, V UO22+(aq) + e– → UO2+(aq) +0.16 UO2+(aq) + 4 H+(aq) + e– → U4+(aq) + 2 H2O(l) +0.27
+(A) 1.9 × 10-4 (B) 73* (C) 5300 (D) 1.9 × 107
+
+42. The standard reduction potential E° for the reduction of permanganate in acidic solution is +1.51 V.  What is the reduction potential for this half-reaction at pH = 5.00? MnO4–(aq) + 8 H+(aq) + 5 e– → Mn2+(aq) + 4 H2O(l) E° = +1.51 V
+(A) +1.50 V (B) +1.42 V (C) +1.04 V* (D) –0.85 V
+
+43. Which is a possible set of quantum numbers n, l, ml, ms for a valence electron of sulfur (S)?
+(A) 3, 2, 2, 1/2 (B) 3, 1, –1, 1/2* (C) 2, 1, 0, 1/2 (D) 3, 2, 0, –1/2
+
+44. Which period 3 element has these successive ionization energies (in kJ mol-1)? IE1 IE2 IE3 IE4 786.5 1577.1 3231.6 4355.5 IE5 IE6 IE7 16091 19805 23780
+(A) Al (B) Si* (C) P (D) S
+
+45. Which is the ground-state electron configuration of gas- phase Co2+?
+(A) 1s22s22p63s23p64s23d7 (B) 1s22s22p63s23p64s23d5 (C) 1s22s22p63s23p64s24d5 (D) 1s22s22p63s23p63d7*
+
+46. A fluorescent dye absorbs a photon of light of 485 nm and emits a photon of light at 540 nm.  How much energy is lost as heat?
+(A) 4.17 × 10-20 J* (B) 3.68 × 10-19 J (C) 4.10 × 10-19 J (D) 3.06 × 10-18 J
+
+47. Which gas-phase atom releases the most energy when an electron is added to it?
+(A) Na (B) Cl* (C) K (D) Br
+
+48. The isotope 44Ti undergoes electron capture.  Which daughter isotope is produced?
+(A) 40K (B) 40Ca (C) 44Sc* (D) 44V
+
+49. Which species has the strongest carbon-oxygen bond?
+(A) CO* (B) CO2 (C) CH2O (D) CH3OH
+
+50. Which molecule has a nonzero dipole moment?
+(A) O2 (B) O3* (C) S8 (D) SO3
+
+51. Which statement best describes the structure and bonding in nitromethane, H3C–NO2?
+(A) Each of the three bonds to nitrogen is a different length. (B) The molecule is Lewis acidic because the nitrogen does not obey the octet rule. (C) The molecule is Lewis basic because the nitrogen has a lone pair. (D) The nitrogen atom has a trigonal planar geometry.*
+
+52. Which statements about the superoxide ion, O2–, are correct? I. It has a bond order of 2.0. II. It has exactly one unpaired electron.
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II Page 8 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2021
+
+53. Which structure best depicts the three-dimensional shape of the P4 molecule?
+(A)  (B)  (C)  (D) *
+
+54. How many isomers are there of the octahedral coordination complex Co(NH3)3Cl3?
+(A) 1 (B) 2* (C) 3 (D) 4
+
+55. Which is NOT a valid representation of 3-methyl-1- butene?
+(A) (CH3)2CHCH=CH2 (B) CH2CHCH(CH3)2 (C) * (D) 
+
+56. What is the relationship between the two compounds shown?
+(A) Identical (B) Structural isomers (C) Geometric isomers* (D) Mirror image isomers
+
+57. An amine with the formula C4H11N will have which of these properties?
+(A) Unpleasant odor* (B) Boiling point greater than 100 °C (C) Absorption of light with λ > 450 nm (D) Water solubility less than 10 g/L
+
+58. Which combination of reactants and catalyst will produce methyl propanoate, CH3CH2COOCH3, upon heating?
+(A) CH3CH2OH and CH3COOH with catalytic NaOH (B) CH3CH2OH and CH3COOH with catalytic H2SO4 (C) CH3OH and CH3CH2COOH with catalytic NaOH (D) CH3OH and CH3CH2COOH with catalytic H2SO4*
+
+59. Which conformation of cyclohexane (C6H12) is most stable?
+(A)  (B) * (C)  (D) 
+
+60. Which element is NOT present in DNA?
+(A) H (B) N (C) P (D) S* END OF TEST

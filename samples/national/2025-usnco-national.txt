@@ -1,0 +1,181 @@
+2025 USNCO NATIONAL EXAM
+
+1. Adipic acid, C6H10O4 (M = 146.15), is prepared by the partial oxidation of cyclohexane, C6H12 (M = 84.16), according to the following balanced reaction: 2 C6H12(l) + 5 O2(g) → 2 C6H10O4(s) + 2 H2O(l) A sample of 25.0 g cyclohexane reacts with excess oxygen to give 33.5 g of adipic acid.  What is the yield of the reaction?
+(A) 38.6% (B) 39.9% (C) 48.9% (D) 77.2%*
+
+2. When a 1.000 g sample of CoCO3 is heated under vacuum, it forms 0.630 g of an oxide of cobalt.  When this sample is exposed to air, it forms a second oxide of cobalt, and attains a mass of 0.675 g.  What are the formulas of the first and second oxide of cobalt, respectively?
+(A) CoO, Co2O3 (B) CoO, Co3O4* (C) Co2O3, Co3O4 (D) Co3O4, Co2O3
+
+3. A white, crystalline solid contains only the elements C, H, N, and O.  Complete combustion of a 1.000 g sample gives 1.831 g CO2 (M = 44.01) and 0.750 g H2O (M = 18.02).  What is its molecular formula?
+(A) C3H6NO (B) C4H4NO2 (C) C6H12N2O2* (D) C8H8N2O4
+
+4. 10.0 mL of 0.100 M CaCl2 is mixed with 10.0 mL of 0.050 M AgNO3.  What is the concentration of chloride ion in the final solution?
+(A) 0.025 M (B) 0.075 M* (C) 0.100 M (D) 0.200 M Page 4 Property of ACS USNCO – Not for use as USNCO National Exam after April 14, 2025
+
+5. A metal sulfate decahydrate contains 31.48% water by mass.  What is the metal?
+(A) Na (B) Cr* (C) Rh (D) Au
+
+6. Which procedures will result in a 1.000 m solution of sodium acetate? I. Adding 1.000 mol sodium acetate trihydrate to a 1.000-liter volumetric flask, adding deionized water to dissolve, and then filling to the mark II. Mixing 1.000 mol sodium hydroxide with 1.000 mol acetic acid and 1.000 kg deionized water
+(A) I only (B) II only (C) Both I and II (D) Neither I nor II*
+
+7. A white solid is either sodium carbonate or sodium sulfate.  Which procedure will best distinguish between the two?
+(A) Adding 1.0 M hydrochloric acid to the two solids* (B) Adding 1.0 M barium nitrate to solutions made from the two solids (C) Adding 1.0 M potassium bromide to solutions made from the two solids (D) Measuring the conductivity of solutions made from the two solids
+
+8. A colorimeter contains four LEDs.  Which one would give the best results in determining the concentration of a substance that forms a blue solution?
+(A) Violet (430 nm) (B) Blue (470 nm) (C) Green (565 nm) (D) Red (635 nm)*
+
+9. A student wishes to determine the number of colored dyes present in the ink of a black felt-tip marker.  Which technique would be most suitable?
+(A) Paper chromatography* (B) Gas chromatography (C) Nuclear magnetic resonance spectroscopy (D) Ultraviolet-visible spectroscopy
+
+10. A solution of a metal chloride gives a red flame test. Which metal is it?
+(A) Na (B) K (C) Cu (D) Sr*
+
+11. Exposure of an aqueous solution of which ion to oxygen gas will cause a color change?
+(A) Cr2+* (B) Cr2O72- (C) Fe(C2O4)33- (D) Fe(CN)63- Property of ACS USNCO – Not for use as USNCO National Exam after April 14, 2025 Page 5 Questions 19 and 20 use the following thermodynamic data: Substance ∆H°f, kJ mol-1 ∆G°f (298 K), kJ mol-1 S°, J mol-1 K-1 Cl2(g) 0 0 223.1 PCl3(g) –287.0 –267.8 311.8 PCl5(g) –374.9 364.4
+
+12. A student determines the rate constant for the reaction of iodide with hydrogen peroxide in strongly acidic solution (Rate = k[H2O2][I–][H+]) by mixing 1.00 mL aliquots of solutions of known concentrations of potassium iodide, ascorbic acid, and hydrochloric acid with four drops of starch solution, then adding 1.00 mL of hydrogen peroxide solution and recording the time required for the solution to turn blue.  A student uses half the stipulated amount of one of the solutions but does not realize it. Underdosing of which solutions will cause the value of the rate constant to be too high? I.  Hydrochloric acid II.  Ascorbic acid
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II
+
+13. 8.82 g of Br2 is placed in an evacuated 1.00 L flask and heated to 58.8 °C, the normal boiling point of bromine. How much liquid bromine remains at equilibrium?
+(A) 0.00 g (B) 2.95 g* (C) 3.63 g (D) 5.87 g
+
+14. The normal boiling point of dichloromethane (CH2Cl2) is 40 °C, while the normal boiling point of chloroform (CHCl3) is 61 °C.  An increase in which type of intermolecular forces is most responsible for this increase in boiling point?
+(A) London dispersion forces* (B) Dipole-dipole interactions (C) Ion-dipole interactions (D) Hydrogen bonding
+
+15. Which has the highest melting point?
+(A) K2O (B) CaO* (C) Cu2O (D) GeO2
+
+16. Platinum crystallizes in a face-centered cubic unit cell. The atomic radius of platinum is 139 pm.  What is the density of solid platinum?
+(A) 5.33 g cm-3 (B) 7.54 g cm-3 (C) 18.6 g cm-3 (D) 21.3 g cm-3*
+
+17. Which statement about elemental sulfur (S8) is correct?
+(A) Monoclinic sulfur sublimes at 1 bar pressure. (B) Monoclinic sulfur is denser than orthorhombic sulfur. (C) Monoclinic sulfur is not thermodynamically stable above 119.6 °C. (D) Monoclinic sulfur transforms exothermically into* orthorhombic sulfur.
+
+18. The unit cell of solid fluorite, CaF2, is shown below. Which statement about fluorite is correct?
+(A) Fluorite has a primitive cubic unit cell. (B) The larger open circles represent the Ca atoms and the smaller filled circles represent the F atoms. (C) The larger open circles’ nearest neighbors consist of six of the other larger open circles arranged in an octahedron. (D) The smaller closed circles’ nearest neighbors consist* of eight of the larger open circles arranged in a cube.
+
+19. What is Kp for the gas-phase reaction of PCl3 with Cl2 at 450 K? PCl3(g) + Cl2(g) → PCl5(g) Kp = ???
+(A) 19.8* (B) 2.02  104 (C) 3.17  106 (D) 1.60  1010
+
+20. What is ∆G°f of PCl5 at 298 K?
+(A) –266.3 kJ mol-1 (B) –304.9 kJ mol-1* (C) –355.7 kJ mol-1 (D) –374.9 kJ mol-1
+
+21. Which quantities are independent of the path taken, given the same initial and final state? I. The work done by the reaction of a mole of gaseous propane with excess gaseous oxygen to form carbon dioxide and water vapor at a constant pressure of 1.0 atm II. The heat absorbed by the expansion of a mole of carbon dioxide from a pressure of 4.0 atm to a pressure of 1.0 atm
+(A) I only* (B) II only (C) Both I and II (D) Neither I nor II
+
+22. The standard enthalpy of combustion of propene, C3H6(g), is –1926 kJ mol-1.  Given the tabulated bond dissociation enthalpies (BDEs), what is the bond dissociation enthalpy of a C=C bond? C3H6(g) + 4.5 O2(g) → 3 CO2(g) + 3 H2O(g) ∆H°rxn = –1926 kJ mol-1 Bond BDE, kJ mol-1 Bond BDE, kJ mol-1 C–H 415 C–O 350 O–H 464 C=O 804 O–O 140 C–C 345 O=O 498 C=C ???
+(A) 476 kJ mol-1 (B) 606 kJ mol-1* (C) 690 kJ mol-1 (D) 715 kJ mol-1
+
+23. Which reaction has ∆S° > 0?
+(A) Ga(l) → Ga(s) (B) C60(s) → 60 C(s, graphite) (C) CaCO3(s) → Ca2+(aq) + CO32-(aq) (D) NH4+(aq) + OH–(aq)  → NH3(aq) + H2O(l)*
+
+24. A sample of 10.0 g ammonium nitrate (M = 80.1) is added to 100.0 g water in a well-insulated container.  The solid and liquid are both initially at 22.0 °C, and the temperature of the solution after the ammonium nitrate has dissolved is 15.1 °C.  What is the enthalpy of solution of ammonium nitrate?  You may assume that the specific heat capacity of the solution is the same as that of pure water, 4.184 J g-1 K-1. NH4NO3(s) → NH4+(aq) + NO3–(aq) ∆H°soln = ???
+(A) –3.2 kJ mol-1 (B) 3.2 kJ mol-1 (C) 5.5 kJ mol-1 (D) 25 kJ mol-1*
+
+25. The rate law for the oxidation of iodide to iodine by hydrogen peroxide in weakly acidic solution is studied by allowing the reaction to proceed in the presence of a fixed amount of sodium thiosulfate (which rapidly reduces iodine to iodide) and measuring the time t to the first appearance of a blue color due to the starch-iodine complex.  The following data are obtained on solutions made with the indicated volumes of reactant solutions and enough water to give a total volume of 10.0 mL. What are the reaction orders in H2O2, I–, and H+? H2O2(aq) + 2 I–(aq) + 2 H+(aq) → I2(aq) + 2 H2O(l) Run CH3COOH, mL NaOH, mL KI, mL H2O2, mL t, s 1 2.0 1.0 2.0 2.0 68.2 2 4.0 1.0 2.0 2.0 68.9 3 2.0 1.0 4.0 2.0 33.2 4 2.0 1.0 2.0 4.0 32.9 Order in H2O2 Order in I– Order in H+
+(A)  0 1 1 (B) * 1 1 0 (C)  1 1 1 (D)  1 2 2
+
+26. The oxidation of cyanide ion to cyanate ion by hypoiodite is proposed to take place by the following mechanism.  If the pH is greater than either the pKa of HOI or of HCN, what is the rate law? OI– + H+  ⇌ HOI fast CN– + HOI ⇌ ICN + OH– fast, unfavorable ICN + OH– → HOCN + I– slow HOCN + OH– → OCN– + H2O fast
+(A) Rate = k[CN–][OI–] (B) Rate = k[CN–][OI–][H+]* (C) Rate = k[CN–][OI–][OH–] (D) Rate = k[CN–][OI–][OH–]2 Page 6 Property of ACS USNCO – Not for use as USNCO National Exam after April 14, 2025
+
+27. 86Se undergoes β– decay to 86Br with a half-life of 14.3 s. 86Br then undergoes β– decay to 86Kr, a stable product. 0.100 g 86Se was placed in a sealed vessel, and the masses of all three species were recorded over time as shown below. What is the half-life of 86Br? 86Se 86Br 86Kr
+(A) 55 s* (B) 70. s (C) 85 s (D) It cannot be determined from the information given.
+
+28. A reactant R undergoes independent, irreversible first- order reactions to form two products, X and Y.  The reaction to form X has an activation energy that is 20.0 kJ mol-1 higher than the activation energy of the reaction to form Y.  At 50.0 °C, the yield of X is 50.0%.  What is the yield of X at 70.0 °C?
+(A) 32.5% (B) 39.4% (C) 60.6%* (D) 77.0%
+
+29. The reaction of tert-butyl chloride, (CH3)3CCl, with azide ion takes place via the carbocation intermediate (CH3)3C+ as shown on the reaction coordinate diagram below.  The reaction proceeds faster in solvents of high polarity (such as water) than in less polar solvents (such as ethanol). The solid line represents the reaction coordinate in 80% water/20% ethanol.  Which dashed line best represents the reaction coordinate in 20% water/80% ethanol?
+(A)  (B)  (C) * (D) 
+
+30. The reaction of hydroxide ion with methyl iodide takes place in a single elementary step.  The reaction is faster when the carbon-12 isotope is present than when carbon- 14 is present (k12C/k14C = 1.088).  What is the principal reason for the difference in rates? CH3I + OH– → CH3OH + I–
+(A) The carbon nucleus is less stable in 14CH3I. (B) The vibrational energies are lower in 14CH3I.* (C) The molecule is less sterically hindered in 14CH3I. (D) The carbon-iodine bond dissociation enthalpy is smaller in 14CH3I.
+
+31. Given the equilibrium constants: Ag+(aq) + Cl–(aq)  ⇌ AgCl(s) K1 2 Ag+(aq) + CrO42-(aq) ⇌ Ag2CrO4(s) K2 What is the equilibrium constant for the following reaction? 2 AgCl(s) + CrO42-(aq) ⇌ Ag2CrO4(s) + 2 Cl–(aq)
+(A) 𝐾1 𝐾2 (B) 𝐾1 𝐾2 2 (C) 𝐾2 2 𝐾1 (D) 𝐾2* 𝐾1 2
+
+32. A solution of allylamine, C3H5NH2, is 3.61% ionized and has a pH = 11.12.  What is the pKa of the allylammonium ion, C3H5NH3+?
+(A) 3.77 (B) 9.69* (C) 10.23 (D) 12.56
+
+33. A solution of formic acid, HCOOH, is titrated with 0.1000 M NaOH and the data below are obtained. At the point where 15.0 mL of NaOH have been added, what are the relative concentrations of HCOOH, HCOO–, and Na+?
+(A) [HCOO–] > [Na+] > [HCOOH]* (B) [Na+] > [HCOO–] > [HCOOH] (C) [HCOOH] > [Na+] > [HCOO–] (D) [HCOOH] > [HCOO–] > [Na+] Property of ACS USNCO – Not for use as USNCO National Exam after April 14, 2025 Page 7
+
+34. At high temperatures, solid calcium carbonate (M = 100.09) is in equilibrium with solid calcium oxide and carbon dioxide gas. CaCO3(s)  ⇌ CaO(s) + CO2(g) Into an evacuated 30.0 L chamber maintained at 1200 K is introduced 3.0 g solid CaCO3.  After the system is allowed sufficient time to equilibrate, the pressure is 0.10 bar.  What will the total pressure be at equilibrium if an additional 3.0 g CaCO3 is added to the chamber?
+(A) 0.10 bar (B) 0.14 bar (C) 0.20 bar (D) It cannot be determined from the information given.*
+
+35. At a certain temperature, the reaction below has Kp = 3.75.  Initially, all four gases are in a rigid container, each with a partial pressure of 0.60 bar.  What will the partial pressure of SO2(g) be once the system achieves equilibrium? SO2(g) + NO2(g)  ⇌ SO3(g) + NO(g) Kp = 3.75
+(A) 0.19 bar (B) 0.25 bar (C) 0.35 bar (D) 0.41 bar*
+
+36. Cadmium iodate, Cd(IO3)2, has Ksp = 2.5  10-8.  Iodide ion forms a complex ion CdI42- with Kf = 1.3  106.  What is the minimum amount of iodide ion that would need to be added to dissolve 0.100 mol Cd(IO3)2 in 1.00 L of solution?
+(A) 0.40 mol (B) 0.59 mol (C) 0.62 mol (D) 0.99 mol*
+
+37. What is the average oxidation state of molybdenum in the phosphomolybdate ion PMo12O403–?
+(A) +6.00* (B) +6.17 (C) +6.42 (D) +6.50
+
+38. For a voltaic cell Zn|Zn+2(1.0 M)‖Ag+ (1.0 M)|Ag, which is correct?
+(A) The zinc electrode is the anode.* (B) The concentration of Ag+ increases as the cell operates. (C) The mass of the zinc electrode increases as the cell operates. (D) Electrons flow through the external circuit from the silver electrode to the zinc electrode.
+
+39. A 1.000 g sample of a gold compound is electrolyzed exhaustively to deposit all the gold present on the cathode.  This requires 4700 s of electrolysis with a constant current of 0.130 A.  What is the compound?
+(A) LiAuCl2 (M = 274.8) (B) LiAuCl4 (M = 345.7) (C) CsAuCl2 (M = 400.8) (D) CsAuCl4 (M = 471.7)*
+
+40. Which factors contribute to inefficiencies in silicon-based photovoltaic devices in harvesting the energy of light from the sun? I. Photons with energies less than the band gap of silicon are not absorbed by the device. II. Energy is lost as heat when photons with energies greater than the band gap of silicon are absorbed by the device.
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+41. The standard reduction potential E° for the reduction of permanganate to manganese(II) in acidic solution is 1.51 V at 298 K.  What is the value of E for the half-reaction at 298 K at the given concentrations? MnO4–(aq, 0.0100 M) + 8 H+(aq, 0.200 M) + 5 e– → Mn2+(aq, 0.0200 M) + 4 H2O(l)
+(A) 1.16 V (B) 1.44 V* (C) 1.50 V (D) 1.51 V
+
+42. What is the standard reduction potential E° for the reduction of hydrogen selenate to hydrogen selenide? HSeO4–(aq) + 9 H+(aq) + 8 e– → H2Se(aq) + 4 H2O(l) E° = ??? Half-reaction E°, V HSeO4–(aq) + 3 H+(aq) + 2 e– → H2SeO3(aq) + H2O(l) 1.15 H2SeO3(aq) + 4 H+(aq) + 4 e– → Se(s) + 3 H2O(l) 0.74 Se(s) + 2 H+(aq) + 2 e– → H2Se(aq) –0.11
+(A) 0.30 V (B) 0.63 V* (C) 0.71 V (D) 1.78 V
+
+43. In what group is the atom with the following ionization energies? IE1, kJ mol-1 IE2, kJ mol-1 IE3, kJ mol-1 IE4, kJ mol-1 738 1450 7730 10500
+(A) Group 1 (B) Group 2* (C) Group 3 (D) Group 13 Page 8 Property of ACS USNCO – Not for use as USNCO National Exam after April 14, 2025
+
+44. In a ground-state gas-phase Sb atom, how many electrons have the quantum numbers n = 5, l = 1, and ml = 0?
+(A) 1* (B) 2 (C) 3 (D) 6
+
+45. Two atomic orbitals have the same number of radial nodes and the same magnetic quantum number ml. Which other quantum numbers must these orbitals have in common? I. The principal quantum number n II. The angular momentum quantum number l
+(A) I only (B) II only (C) Both I and II (D) Neither I nor II*
+
+46. The p block elements in the third row of the periodic table (Al–Cl) release more energy when an electron is added to the gas phase atoms than do their lighter congeners (B–F).  Which is the best explanation for this phenomenon?
+(A) The heavier elements have more protons in their nuclei and have a greater electrostatic attraction to the electrons. (B) The heavier elements have more neutrons in their nuclei and have a greater gravitational attraction to the electrons. (C) The 3p orbitals are larger and have less electron-* electron repulsion. (D) The 3p orbitals have more nodes and accept electrons at lower energy.
+
+47. Which elements are closest in electronegativity?
+(A) C and Al (B) O and Cl (C) N and P (D) P and As*
+
+48. By what mode does 212Po undergo radioactive decay?
+(A)  decay* (B) – decay (C) Positron emission (D) Spontaneous fission
+
+49. Which species has a square planar geometry?
+(A) – (B) SF4 (C) ZnCl42– (D) AuCl4–*
+
+50. Which isomer of CNO– is most stable?
+(A) Linear CNO– (B) Linear NCO–* (C) Linear CON– (D) Cyclic CNO–
+
+51. How many stereoisomers of octahedral Co(en)2Cl2+ are possible (en = ethylenediamine, H2NCH2CH2NH2)?
+(A) 1 (B) 2 (C) 3* (D) 4
+
+52. Which statement most accurately describes the bonding in the acetyl cation, CH3CO+?
+(A) The species has five  bonds and two π bonds.* (B) The carbon-oxygen bond has a bond order of 2. (C) The carbon bonded to oxygen has a bent geometry. (D) The most significant resonance structure has a formal positive charge on carbon.
+
+53. Which of the labeled protons in ascorbic acid is the most acidic?
+(A) A (B) B (C) C* (D) D
+
+54. Which statements about the gas-phase molecule NF are correct? I. It has two unpaired electrons in its lowest-energy state. II. It has a smaller ionization energy than atomic N.
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+55. How many stable isomers of C4H8 are there?
+(A) 3 (B) 4 (C) 5 (D) 6*
+
+56. Which compound absorbs infrared radiation strongly at 1715 cm–1?
+(A)  (B)  (C) * (D) 
+
+57. An unknown alcohol is thought to be either 2-pentanol or 3-pentanol.  Which instrumental method would most effectively distinguish between these two possibilities?
+(A) Mass spectrometry (B) Infrared spectroscopy (C) Ultraviolet spectroscopy (D) 13C NMR spectroscopy* Property of ACS USNCO – Not for use as USNCO National Exam after April 14, 2025 Page 9
+
+58. The structure of gutta percha, a naturally occurring polymer, is shown below.  Which compound is the monomeric building block of gutta percha?
+(A) 2-methyl-1-butene (B) 3-methyl-1-butene (C) 2-methyl-1,3-butadiene* (D) 3-methyl-1,2-butadiene
+
+59. In the presence of which catalysts will the two esters below hydrolyze at different rates from each other? I.  H2SO4 II.  Pig liver esterase
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II
+
+60. Which structure does not readily produce D-glucose when dissolved in acidic solution?
+(A) * (B)  (C)  (D)  END OF TEST

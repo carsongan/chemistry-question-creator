@@ -1,0 +1,181 @@
+2017 USNCO NATIONAL EXAM
+
+1. Lithium reacts with water to form lithium hydroxide. What mass of lithium is required to produce 12 g of lithium hydroxide?
+(A) 2.0 g (B) 3.5 g* (C) 7.0 g (D) 12 g
+
+2. Complete combustion of 1.00 g of the hydrocarbon pagodane gives 3.38 g carbon dioxide.  What is the empirical formula of pagodane?
+(A) CH* (B) CH2 (C) C2H5 (D) C3H8
+
+3. Electrolysis of 10.00 g of a binary metal chloride deposits 6.207 g of the pure metal.  What is the metal?
+(A) Cu (Z = 29) (B) Cd (Z = 48) (C) Ce (Z = 58) (D) Th (Z = 90)*
+
+4. Decomposition of 1.0 g of which of the following compounds into its constituent elements gives the greatest amount of N2 gas?
+(A) NO (B) NO2 (C) N2O4 (D) NH3*
+
+5. Permanganate ion oxidizes hydrogen peroxide in acidic solution according to the following equation: 2 MnO4 –(aq) + 5 H2O2(aq) + 6 H+(aq)  2 Mn2+(aq) + 5 O2(g) + 8 H2O(l) If 35.0 mL of an acidic 0.150 M KMnO4 solution is required to consume all the H2O2 in 50.0 mL of a disinfectant solution, what is the concentration of H2O2 in the disinfectant?
+(A) 0.0420 M (B) 0.105 M (C) 0.263 M* (D) 0.368 M
+
+6. A solution containing 10 g of which substance dissolved in 100 g of water will show the greatest freezing point depression compared to pure water?
+(A) Anhydrous magnesium sulfate, MgSO4 (B) Magnesium sulfate heptahydrate, MgSO4•7 H2O (C) Anhydrous sodium thiosulfate, Na2S2O3* (D) Sodium thiosulfate pentahydrate, Na2S2O3•5 H2O
+
+7. When a solution of barium hydroxide is mixed with a solution of iron(III) chloride, what is observed?
+(A) Precipitation of a colored solid* (B) Precipitation of a colorless solid (C) Evolution of a colorless gas (D) Neither precipitation nor gas evolution
+
+8. Which element is a liquid at 25 ºC and 1 atm pressure?
+(A) Fluorine (B) Chlorine (C) Bromine* (D) Iodine
+
+9. The concentration of which approximately 0.01 M solution could be most accurately determined by a visible spectrophotometer (or colorimeter)?
+(A) Mn(NO3)2 (B) Co(NO3)2* (C) Zn(NO3)2 (D) Pb(NO3)2
+
+10. A 0.1 M solution of which salt is the most acidic?
+(A) Al(NO3)3* (B) MgBr2 (C) NaHCO3 (D) NaHCO2
+
+11. A gas with P = 615 mm Hg is contained in the U-tube as shown.  If h = 65 mm, what is the atmospheric pressure Patm?
+(A) 550 mm Hg (B) 615 mm Hg (C) 680 mm Hg* (D) 760 mm Hg Page 4 Property of ACS USNCO – Not for use as USNCO National Exam after April 24, 2017
+
+12. What is the reading of the buret shown?
+(A) 30.20 mL (B) 30.25 mL (C) 30.30 mL* (D) 31.75 mL
+
+13. A beaker containing 25 mL of liquid 1-aminopentane, CH3(CH2)4NH2, is placed on a hotplate and brought to a boil.  As the 1-aminopentane boils,
+(A) the total energy of the system stays constant. (B) the hydrogen bonding between the 1-aminopentane* molecules is disrupted. (C) the ion-dipole forces between the 1-aminopentane molecules are disrupted. (D) pentane and ammonia gas are formed.
+
+14. Into both ends of a meter-long glass tube samples of gases are introduced simultaneously.  One end receives hydrogen chloride gas (HCl) while the other end receives ammonia gas (NH3).  When the gases meet in the tube, they react to form solid ammonium chloride (NH4Cl). Where in the tube does the NH4Cl form?
+(A) At the center of the tube (B) Closer to the end where the hydrogen chloride is* inserted (C) Closer to the end where the ammonia is inserted (D) Uniformly at all positions in the tube
+
+15. At its normal boiling point of –1.0 ºC, a sample of gaseous butane at 1.0 atm occupies a volume of 1.0 L. What is the pressure if the volume is decreased to 0.70 L while maintaining the temperature at –1.0 ºC?
+(A) 0.70 atm (B) 1.0 atm* (C) 1.4 atm (D) 2.0 atm
+
+16. What is the principal energetic factor in the lack of miscibility between C6H14(l) and H2O(l)?
+(A) The strength of intermolecular forces of attraction between C6H14(l) molecules (B) The strength of intermolecular forces of attraction* between H2O(l) molecules (C) The difference between the molecular weights of the molecules (D) The difference in electronegativity between carbon and hydrogen
+
+17. The melting point of silicon dioxide (1713 ºC) is higher than the melting point of silicon (1414 ºC).  What is the best explanation for this difference?
+(A) Silicon-oxygen bonds are stronger than silicon-* silicon bonds. (B) Silicon dioxide is an ionic solid while silicon is a metallic solid. (C) Silicon dioxide is polar while silicon is nonpolar. (D) Silicon dioxide forms tetragonal crystals while silicon forms cubic crystals.
+
+18. A unit cell of the cubic form of ZnS is shown below (large spheres = Zn, small spheres = S).  How many of each type of atom are present in one unit cell?
+(A) 1 Zn, 1 S (B) 2 Zn, 4 S (C) 4 Zn, 4 S* (D) 4 Zn, 14 S Property of ACS USNCO – Not for use as USNCO National Exam after April 24, 2017 Page  5
+
+19. What is ∆Hº for the reaction shown? 2 H2S(g) + 3 O2(g)  2 H2O(l) + 2 SO2(g) Compound ∆Hºf, kJ mol–1 H2S(g) –20.15 H2O(l) –285.8 SO2(g) –296.4
+(A) –19.4 kJ mol–1 (B) –374.7 kJ mol–1 (C) –562.1 kJ mol–1 (D) –1124.1 kJ mol–1*
+
+20. Upon which factors can the Gibbs free energy change for a reaction (∆Grxn) depend? I.  Temperature II. Concentration of species in solution
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+21. The natural logarithm of the vapor pressure (in bar) of HCN(s) as a function of the reciprocal of the absolute temperature is plotted below. What is the heat of sublimation of HCN?
+(A) 4.54 kJ mol–1 (B) 15.9 kJ mol–1 (C) 37.8 kJ mol–1* (D) 132 kJ mol–1
+
+22. Which has the greatest entropy at 0 ºC?
+(A) 1.0 mol H2O(s) (B) 1.0 mol H2O(l) (C) 1.0 mol H2O(g) (D) 1.0 mol H2(g) + 0.5 mol O2(g)*
+
+23. What is ∆Gºf of CH4(g) at 298 K?  (All data are given at 298 K.) Substance ∆Hºf, kJ mol–1 Sº, J mol–1 K–1 ∆Gºf, kJ mol–1 CH4(g) –74.8 186.3 H2(g) 0.0 130.7 0.0 CO2(g) –393.5 213.7 –394.4 H2O(g) –241.8 188.8 –228.6
+(A) –50.7 kJ mol–1* (B) –75.7 kJ mol–1 (C) –98.0 kJ mol–1 (D) –130.3 kJ mol–1
+
+24. A solution containing 0.060 mol NaOH dissolved in 200 g water was treated with successive aliquots of 6.0 M aqueous HCl in a well-insulated flask, and the temperature was measured after each aliquot to give the following data: The same experiment was repeated, again using 0.060 mol NaOH and 6.0 M aqueous HCl, but this time the NaOH was initially dissolved in 400 g water.  Which graph represents the data obtained in this experiment?
+(A)  (B) * (C)  (D)  Page 6 Property of ACS USNCO – Not for use as USNCO National Exam after April 24, 2017
+
+25. For the reaction A + B  products, the rate law is rate = k[A]2[B].  Which change will cause the greatest decrease in reaction rate?
+(A) Decreasing [A] by a factor of 2 (B) Decreasing [B] by a factor of 2 (C) Decreasing both [A] and [B] by a factor of 2* (D) Decreasing [B] by a factor of 4
+
+26. For a reaction with an activation energy of 65 kJ mol–1, by what percentage is the rate constant decreased if the temperature is decreased from 37 °C to 22 °C?
+(A) 13% (B) 27% (C) 51% (D) 72%*
+
+27. A plot of ln[A] as a function of time in an irreversible reaction A → products is linear, with a slope of –0.0175 s–1.  What conclusions may be drawn from these observations? I.  The reaction is first-order in A. II. The rate constant for the reaction is 0.0175 s–1.
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+28. A sample containing only the isotope 99Mo undergoes radioactive decay as shown: 99Mo β 99mTc 99Tc γ t1/2 = 65 h t1/2 = 6 h Which of the following statements about the relative activity of 99Mo and 99mTc in the sample is correct?
+(A) The activity of 99mTc exceeds that of the 99Mo after about 20 h. (B) The activity of 99mTc exceeds that of the 99Mo after about 120 h. (C) The activity of 99mTc becomes roughly equal to that* of the 99Mo after about 20 h. (D) The activity of 99mTc becomes roughly equal to that of the 99Mo after about 120 h.
+
+29. Hydrogen peroxide disproportionates to water and molecular oxygen in the presence of iodide in neutral solution according to a mechanism consisting of two elementary steps: H2O2(aq) + I –(aq)  IO–(aq) + H2O(l) reaction 1 H2O2(aq) + IO–(aq)  I –(aq) + O2(g) + H2O(l)  reaction 2 The rate constant for reaction 1 is much larger than the rate constant for reaction 2.  Which statement is correct?
+(A) As the reaction proceeds, the predominant form of* iodine in solution is IO–(aq). (B) Adding more iodide to the reaction will not increase the rate of production of O2. (C) The reaction is zeroth-order in H2O2. (D) The reaction will go more slowly at higher O2 pressures.
+
+30. Which of the following are true about the overall reaction A + B  D illustrated in the diagram? I.  The reaction displays second-order kinetics. II. The reaction has two intermediates.
+(A) I only (B) II only (C) Both I and II (D) Neither I nor II*
+
+31. What is the pH of a 0.25 M solution of NaCN?  (The pKa of HCN is 9.21.)
+(A) 4.91 (B) 8.61 (C) 11.30* (D) 13.40
+
+32. The autoionization constant of water at 60 ºC is Kw = 1.0  10–13.  Which of the following statements are correct? I.  Autoionization of water is exothermic. II. A sample of pure water at 60 ºC is slightly acidic.
+(A) I only (B) II only (C) Both I and II (D) Neither I nor II* Property of ACS USNCO – Not for use as USNCO National Exam after April 24, 2017 Page  7
+
+33. Barium carbonate, BaCO3, is stable at ambient temperatures, but decomposes to barium oxide and carbon dioxide at higher temperatures. BaCO3(s) BaO(s) + CO2(g) At a certain temperature, this system is in equilibrium in a closed system and contains appreciable amounts of all three compounds.  Which changes will lead to an increase in the pressure of CO2 present at equilibrium? I.  Adding more BaCO3(s) II. Increasing the volume of the container
+(A) I only (B) II only (C) Both I and II (D) Neither I nor II*
+
+34. If 0.10 mol solid NaOH is added to 1.00 L of a saturated solution of Ca(OH)2 (Ksp = 8.0  10–6), what percentage of the calcium hydroxide will precipitate at equilibrium?
+(A) Roughly 50% (B) Roughly 75% (C) Roughly 95%* (D) Over 99%
+
+35. The concentration of formic acid (pKa = 3.75) is being determined by titration with sodium hydroxide solution. Which indicators are suitable for this titration? I.  Bromophenol blue (pH transition range 3.0 – 4.6) II. Neutral red (pH transition range 6.8 – 8.0)
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II
+
+36. The ionization of ammonium ion is endothermic: NH4 +(aq) + H2O(l)  NH3(aq) + H3O+(aq) ∆Hº > 0 Which changes will result in the increase in [H3O+] of a 0.100 M solution of NH4Cl? I.  Diluting the solution from 1.00 L to 2.00 L II. Raising the temperature from 25 ºC to 35 ºC
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II
+
+37. Which changes to this galvanic cell increase the measured potential? Cu(s) | Cu2+(aq), 0.10 M || Ag+(aq), 1.0 M | Ag(s) I.  Increasing [Cu2+] in the Cu/Cu2+ half-cell to 0.50 M II. Adding Cl– to the Ag+/Ag half-cell until [Cl–] = 0.01 M
+(A) I only (B) II only (C) Both I and II (D) Neither I nor II*
+
+38. When the following skeleton equation is balanced with smallest whole number coefficients, what is the coefficient and location of H2O(l)?  The reaction takes place in basic solution. Cu(s) + MnO4 –(aq)  Cu(OH)2(s) + MnO2(s)
+(A) 2, on reactant side (B) 4, on reactant side* (C) 2, on product side (D) 4, on product side
+
+39. Which of the following species contains the element in the highest oxidation state?
+(A) OsO4* (B) Mn2(CO)10 (C) N5 + (D) XeF8 2–
+
+40. What is the standard reduction potential of Hg2+(aq) to Hg(l)? Half Reaction Eº, V 2 Hg2+(aq) + 2e–  Hg2 2+(aq) +0.90 Hg2 2+(aq) + 2e–  2 Hg(l) +0.80
+(A) +1.70 V (B) +0.85 V* (C) +0.10 V (D) –0.10 V
+
+41. The lead-acid storage battery consists of the following two half-cells: PbO2(s) + 4 H+(aq) + SO4 2-(aq) + 2 e–  PbSO4(s) + 2 H2O(l) Pb(s) + SO4 2-(aq)  PbSO4(s) + 2 e– Which of the following concentrations decrease as the battery is discharged? I.  [H+] II. [Pb2+]
+(A) I only* (B) II only (C) Both I and II (D) Neither I nor II
+
+42. Which graph represents the reduction potential of O2 (at 1 bar pressure and 25 ºC) as a function of pH? O2(g) + 4 H+(aq) + 4 e–  2 H2O(l) Eº = 1.23 V
+(A) * (B)  (C)  (D)  Page 8 Property of ACS USNCO – Not for use as USNCO National Exam after April 24, 2017
+
+43. In a ground-state P atom in the gas phase, how many electrons have quantum numbers n = 3, l = 1, ml = –1?
+(A) 0 (B) 1* (C) 2 (D) 3
+
+44. Rank the elements Si, P, Ge, and As in increasing order of their first ionization energies.
+(A) Si < P < Ge < As (B) As < Ge < P < Si (C) Ge < Si < As < P* (D) Ge < As < Si < P
+
+45. Which gas-phase atom or ion has the following ground state? [Ar] 3d 4s
+(A) Mn (B) Co* (C) Fe+ (D) Cu2+
+
+46. Which change in principal quantum number for an electron in a hydrogen atom would correspond to emission of the longest-wavelength photon?
+(A) n = 4  n = 1 (B) n = 5  n = 2* (C) n = 1  n = 5 (D) n = 2  n = 4
+
+47. Which pair of elements has the most similar electronegativities?
+(A) B and C (B) B and Al (C) B and Si* (D) Al and C
+
+48. The permanganate ion, MnO4 –, is purple while the pertechnetate ion, TcO4 –, is colorless.  This difference is most closely related to which difference between manganese and technetium?
+(A) Manganese(VII) is a stronger oxidant than* technetium(VII). (B) Manganese consists of a stable isotope while all isotopes of technetium are radioactive. (C) The Mn–O bond in permanganate is shorter than the Tc–O bond in pertechnetate. (D) Elemental manganese is less dense than elemental technetium.
+
+49. Which ion has the longest N–O bond?
+(A) NO3* – (B) NO2 – (C) NO2 + (D) NO+
+
+50. Which pair of species has the same shape?
+(A) CO2 and SO2 (B) CCl4 and TiCl4* (C) C2H6 and B2H6 (D) NO3 – and PO3 3–
+
+51. How many distinct C–O bond lengths are present in the oxalate ion, C2O4 2–?
+(A) 1* (B) 2 (C) 3 (D) 4
+
+52. Which statement about the molecular orbitals in a molecule is correct?
+(A) No molecular orbital may have a net overlap with* any other molecular orbital. (B) Each molecular orbital must have a different number of nodes than every other molecular orbital. (C) The number of molecular orbitals is equal to half the number of atomic orbitals of the atoms that make up the molecule. (D) The lowest-energy molecular orbitals are the most antibonding in character and the highest-energy molecular orbitals are the most bonding in character.
+
+53. NF3 has a bond angle of 102.5º, while PF3 has a bond angle of 96.3º.  What is the best explanation for the larger bond angle in NF3?
+(A) The nitrogen 2s orbital participates more in bonding* than does the phosphorus 3s orbital. (B) Nitrogen is more electronegative than phosphorus. (C) NF3 has no unpaired electrons while PF3 has two unpaired electrons. (D) NF3 is an ionic compound while PF3 forms covalent bonds.
+
+54. Allene has the structure H2C=C=CH2.  What is the best description of the geometry of allene? Geometry at central carbon    Positions of hydrogen atoms
+(A) Linear                       All in the same plane (B) Linear                 In two perpendicular planes* (C) Bent                        All in the same plane (D) Bent                  In two perpendicular planes
+
+55. Which of the following molecules is chiral?
+(A)  (B) * (C)  (D)  Property of ACS USNCO – Not for use as USNCO National Exam after April 24, 2017 Page  9 CH3CH2OH  +  CH3CH2CO2H CH3CH2CO2CH2CH3   +   H2O H+
+
+56. A chemist wishes to separate benzoic acid from 4- hydroxybenzaldehyde.  Which is the best method to achieve this separation?
+(A) Partitioning the mixture between diethyl ether and water (B) Partitioning the mixture between diethyl ether and 1* M aqueous NaHCO3 (C) Partitioning the mixture between diethyl ether and 1 M aqueous NaOH (D) Partitioning the mixture between diethyl ether and 1 M aqueous HCl
+
+57. (E)-2-butene and (Z)-2-butene (shown below) each react with bromine to form compounds with the formula C4H8Br2.  What is the relationship between the products?
+(A) Structural isomers (B) Enantiomers (C) Diastereomers* (D) Identical
+
+58. What is the role of the acid catalyst in the Fischer esterification reaction below?
+(A) Shifts the equilibrium in the right-hand direction (B) Neutralizes the base formed as a side product in the reaction (C) Converts ethanol to a more reactive nucleophile (D) Converts propanoic acid to a more reactive* electrophile
+
+59. The isoelectric point of a protein is the pH at which it is electrically neutral.  Which mutation of an amino acid NH2CHRCOOH in the protein would have the greatest effect on its isoelectric point, assuming that the mutation does not significantly affect the protein’s overall structure?
+(A) Serine (R = CH2OH)  Lysine* (R = CH2CH2CH2CH2NH2) (B) Glutamine (R = CH2CH2CONH2)  Methionine (R = CH2CH2SCH3) (C) Isoleucine (R = CH[CH3]CH2CH3)  Valine (R = CH[CH3]2) (D) Alanine (R = CH3)  Glycine (R = H)
+
+60. Hydrolysis of which disaccharide with dilute acid gives only a single type of monosaccharide as a product?
+(A) Lactose, (B) Melibiose, (C) Rutinose, (D) Sophorose,* END OF TEST Page 10 Property of ACS USNCO – Not for use as USNCO National Exam after April 24, 2017 PLEASE ANSWER THE FOLLOWING FOUR QUESTIONS THANK YOU! When you have finished answering this examination or time has been called by the Examiner, please provide responses to the following 4 items. Your answers will not affect your score on the exam but will help with a study being conducted by the U.S. National Chemistry Olympiad (USNCO) Subcommittee.

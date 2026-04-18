@@ -1,0 +1,181 @@
+2020 USNCO LOCAL SECTION EXAM
+
+1. A 2.50 L sample of butane gas (C4H10), measured at 22.0 ºC and 1.20 atm pressure, is combusted completely and the carbon dioxide gas collected at the same pressure and temperature.  What volume of CO2 is produced?
+(A) 2.50 L (B) 9.00 L (C) 10.0 L* (D) 22.5 L
+
+2. How many hydrogen atoms are in 2.50 g of pharmacolite, CaHAsO4•2H2O (M = 216.0)?
+(A) 6.97 × 1021 (B) 2.09 × 1022 (C) 2.79 × 1022 (D) 3.48 × 1022*
+
+3. Methanol is produced industrially by catalytic hydrogenation of carbon monoxide according to the following equation: CO(g) + 2 H2(g) → CH3OH(l) If the yield of the reaction is 40%, what volume of CO (measured at STP) would be needed to produce 1.0 × 106 kg CH3OH?
+(A) 2.8 × 108 L (B) 7.0 × 108 L (C) 1.7 × 109 L* (D) 2.1 × 109 L
+
+4. What volume of 18.0 M sulfuric acid must be diluted to 250.0 mL to afford a 0.55 M solution of sulfuric acid?
+(A) 3.1 mL (B) 4.5 mL (C) 7.6 mL* (D) 31 mL
+
+5. What is the concentration of H2O2 in a solution that is 30.0% by mass hydrogen peroxide and has a density of 1.11 g cm-3?
+(A) 9.79 M* (B) 12.6 M (C) 18.5 M (D) 32.6 M
+
+6. A 5.00 g mixture of potassium sulfide and potassium chloride contains 2.80 g potassium.  What percentage by mass of the mixture is potassium sulfide?
+(A) 13.8% (B) 19.2%* (C) 44.0% (D) 96.1%
+
+7. Which salt dissolves in water to give a pink solution?
+(A) Co(CH3COO)2* (B) CuSO4 (C) Fe(NO3)3 (D) ZnCl2
+
+8. A student is using a buret for a titration.  What initial buret reading should be recorded?
+(A) 6.6 mL (B) 7.4 mL (C) 6.63 mL* (D) 7.37 mL
+
+9. A strip of metallic zinc is placed in a beaker containing dilute aqueous copper(II) nitrate.  Which statement correctly describes what takes place?
+(A) No reaction takes place. (B) The mass of the metal strip decreases as the zinc is* oxidized. (C) A white precipitate of CuNO3 is formed. (D) Bubbles of NO(g) form as the nitrate ion is reduced.
+
+10. Which element does NOT have multiple allotropes?
+(A) Carbon (B) Oxygen (C) Fluorine* (D) Phosphorus
+
+11. Which reaction is not exothermic?
+(A) Dilution of concentrated hydrochloric acid in water. (B) Dilution of concentrated sulfuric acid in water. (C) Dissolution of solid sodium hydroxide in water. (D) Dissolution of solid sodium bicarbonate in water.* Page 4 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2020
+
+12. The molar mass of a volatile organic liquid is measured by weighing the mass of an empty flask of known volume, adding some of the liquid, heating the flask in a water bath until the liquid has just vaporized completely, then sealing the flask, letting it cool, and remeasuring the mass of the flask with the remaining organic compound. Which error will lead to a calculated value of the molar mass that is lower than the theoretical value?
+(A) The flask is not sealed promptly after the last of the* compound vaporizes. (B) The organic compound dimerizes to an appreciable extent in the gas phase. (C) The barometric pressure was assumed to be 1 atm but in fact was greater than 1 atm. (D) The volume of the flask used in the calculation is smaller than the true volume.
+
+13. Which gas has an effusion rate closest to half that of oxygen gas at a given temperature?
+(A) H2 (B) He (C) SO2 (D) Xe*
+
+14. Which compound has the highest normal boiling point?
+(A) 1-butanol, CH3CH2CH2CH2OH* (B) 2-butanol, CH3CH2CH(CH3)OH (C) 2-methyl-1-propanol, (CH3)2CHCH2OH (D) 2-methyl-2-propanol, (CH3)3COH
+
+15. A portion of the phase diagram of elemental sulfur is shown below.  Which statement about sulfur is correct?
+(A) Rhombic sulfur cannot be sublimed without first converting to monoclinic sulfur. (B) The conversion of rhombic sulfur to monoclinic sulfur is exothermic. (C) Rhombic sulfur is denser than monoclinic sulfur.* (D) At atmospheric pressure, monoclinic sulfur cannot be in equilibrium with liquid sulfur.
+
+16. In which are the ionic compounds listed in order of increasing magnitude of their lattice energy?
+(A) CaO < RbI < LiF < LiI (B) RbI < CaO < LiI < LiF (C) LiI < LiF < CaO < RbI (D) RbI < LiI < LiF < CaO*
+
+17. Sodium halides crystallize in the rock salt structure, which has a cubic unit cell with four formula units per unit cell.  A sodium halide has a density of 2.83 g cm-3 and a unit cell edge length of 462 pm.  Which compound is it?
+(A) NaF* (B) NaCl (C) NaBr (D) NaI
+
+18. The tetragonal unit cell of white tin is shown below. Each circle represents a tin atom, with the gray circles sitting on the four vertical faces of the unit cell.  How many tin atoms are contained in this unit cell?
+(A) 2 (B) 4* (C) 8 (D) 13
+
+19. For which reaction is ∆Hºrxn equal to ∆Hºf of CaSO3(s)?
+(A) Ca(s) + 1/8 S8(s) + 3/2 O2(g) → CaSO3(s)* (B) 8 Ca(s) + S8(s) + 12 O2(g) → 8 CaSO3(s) (C) 8 Ca(s) + S8(g) + 12 O2(g) → 8 CaSO3(s) (D) CaO(s) + SO2(g) → CaSO3(s)
+
+20. A 2.00 g sample of ice at 0.0 ºC is placed in 50.0 g of water initially at 25.0 °C in an insulated container.  What is the final temperature after the system has achieved equilibrium?  (For ice, ΔHºfusion = 6.01 kJ mol-1.)
+(A) 21.0 ºC* (B) 21.8 ºC (C) 22.5 ºC (D) 24.0 ºC
+
+21. Ethanol has a normal boiling point of 78.3 ºC and a standard heat of vaporization (ΔHºvap) of 38.6 kJ mol-1. What is the vapor pressure of ethanol at 45.0 ºC?
+(A) 0.25 atm* (B) 0.57 atm (C) 0.87 atm (D) 0.91 atm Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2020 Page 5
+
+22. If the average carbon-hydrogen bond dissociation enthalpy in ethane is 416 kJ mol-1, what is the bond dissociation enthalpy of the carbon-carbon bond in ethane? Species ∆H°f, kJ mol-1 C2H6(g) –84.7 H(g) 217.9 C(g) 718.4
+(A) 164 kJ mol-1 (B) 333 kJ mol-1* (C) 386 kJ mol-1 (D) 404 kJ mol-1
+
+23. A reaction has Keq = 20 at 298 K, and Keq increases with increasing temperature between 298 K and 350 K.  What may be concluded from these observations? I.  ∆G°rxn < 0 at 330 K II.  ∆S°rxn > 0 at 330 K
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+24. A sample of water in a movable piston is maintained at 100.0 ºC with an external pressure p.  Which statement best describes the transformation of some of the liquid water into water vapor?
+(A) It is spontaneous if p ≥ 1 atm. (B) It is reversible if p = 1 atm and spontaneous if p > 1 atm. (C) It is nonspontaneous if p ≥ 1 atm. (D) It is reversible if p = 1 atm and nonspontaneous if* p > 1 atm.
+
+25. In a study of the reaction below, the concentration of O2(g) is found to be decreasing by 0.042 M min-1. At what rate is the concentration of nitrogen dioxide gas changing? 2 NO(g) + O2(g) → 2 NO2(g)
+(A) Increasing by 0.021 M min-1 (B) Increasing by 0.042 M min-1 (C) Increasing by 0.084 M min-1* (D) It cannot be determined without knowing the rate law for the reaction.
+
+26. The rate constant for an elementary chemical reaction can be affected by which of the following? I.  Reactant concentrations II.  Product concentrations
+(A) I only (B) II only (C) Both I and II (D) Neither I nor II*
+
+27. Sulfuryl chloride (SO2Cl2) decomposes via first-order kinetics.  The half-life is 4.1 minutes at a certain temperature.  How long does it take for 30% of the SO2Cl2 in a sample to decompose at this temperature?
+(A) 0.6 min (B) 2.1 min* (C) 2.5 min (D) 7.1 min
+
+28. The rate constant of a chemical reaction increases 26% when the temperature is raised from 50 ºC to 55 ºC. What is the activation energy of this reaction?
+(A) 1.1 kJ mol-1 (B) 18 kJ mol-1 (C) 41 kJ mol-1* (D) 220 kJ mol-1
+
+29. The graph below shows the forward and reverse rates for a reaction as a function of time.  At time t, a catalyst is added to the system, and the forward reaction rate is observed to change as indicated by the solid curve. Which dashed curve best indicates how the reverse reaction rate changes?
+(A) A* (B) B (C) C (D) D
+
+30. The following mechanism is proposed for the oxidation of I– by OCl– in aqueous solution: OCl– + H2O HOCl + OH– fast, reversible HOCl + I– → HOI + Cl– slow HOI + OH– OI– + H2O fast, reversible What reaction orders for OCl–, I–, and OH– are consistent with this mechanism? Order in OCl– Order in I– Order in OH–
+(A)  1 1 1 (B)  1 1 0 (C)  1 0 0 (D) * 1 1 -1 Page 6 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2020
+
+31. The endothermic reaction shown below is at equilibrium in a sealed flask, with significant amounts of both Ca(OH)2(s) and CaO(s) present.  Which action will increase the amount of Ca(OH)2(s) at equilibrium? Ca(OH)2(s) CaO(s) + H2O(g) ∆H° > 0
+(A) Crushing the Ca(OH)2(s) into smaller pieces (B) Decreasing the temperature of the flask* (C) Adding more CaO(s) to the flask (D) Adding N2(g) to the flask
+
+32. A solution of ammonia, NH3, has pH = 11.50.  What is the ammonia concentration?  (The pKa of NH4+ is 9.24.)
+(A) 1.7 × 10-5 M (B) 3.2 × 10-3 M (C) 5.5 × 10-3 M (D) 0.58 M*
+
+33. At equilibrium, a solution contains 0.50 mol each of Cd2+(aq), SCN–(aq), and Cd(SCN)42–(aq).  What is the solution’s volume? Cd2+(aq) + 4 SCN–(aq) Cd(SCN)42-(aq) Kf = 1.0 × 103
+(A) 2.0 L (B) 2.2 L (C) 2.8 L* (D) 8.0 L
+
+34. Barium fluoride has Ksp = 1.8 × 10-7.  What is the maximum fluoride ion concentration possible in a solution with [Ba2+] = 5.0 × 10-4 M?
+(A) 3.6 × 10-4 M (B) 3.6 × 10-3 M (C) 9.5 × 10-3 M (D) 1.9 × 10-2 M*
+
+35. Trimesic acid is a triprotic acid with pK1 = 3.1, pK2 = 3.9, and pK3 = 4.7.  100.0 mL of 0.100 M trimesic acid is titrated with 0.500 M NaOH(aq) to give the graph below. What volume of NaOH(aq) has been added at the point marked V on the graph?
+(A) 5 mL (B) 10 mL (C) 20 mL (D) 30 mL*
+
+36. A solution containing Co(H2O)62+(aq), CoCl42–(aq), and Cl–(aq) at equilibrium at room temperature is initially pink.  When heated, the solution turns blue.  Then, when Ag+(aq) is added, the solution turns back to pink.  Which statements are correct? I.   Co(H2O)62+(aq) is pink. II.  Formation of CoCl42-(aq) from Co(H2O)62+(aq) and Cl–(aq) is exothermic.
+(A) I only* (B) II only (C) Both I and II (D) Neither I nor II
+
+37. What is the average oxidation state of tungsten in sodium phosphotungstate, Na3PW12O40?
+(A) +6.00* (B) +6.17 (C) +6.42 (D) +6.67
+
+38. Bromate ion and bromide ion react to form bromine in acidic solution.  When the reaction is balanced, which statement about H+(aq) is correct? H+(aq) + BrO3–(aq) + Br–(aq) → Br2(aq) + H2O(l)
+(A) Its coefficient is twice the coefficient of Br–(aq). (B) Its coefficient is twice the coefficient of Br2(aq).* (C) Its coefficient is twice the coefficient of BrO3–(aq). (D) Its coefficient is the sum of the coefficients of BrO3– (aq) and H2O(l).
+
+39. Which reactions are spontaneous under standard conditions? Half-Reaction Eº, V Cu+(aq) + e– → Cu(s) +0.52 Co2+(aq) + 2 e– → Co(s) –0.28 In3+(aq) + 3 e– → In(s) –0.34 I. 2 Cu+(aq) + Co(s) → Co2+(aq) + 2 Cu(s) II. 3 Co2+(aq) + 2 In(s) → 2 In3+(aq) + 3 Co(s)
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2020 Page 7
+
+40. An electrolytic cell consists of two copper electrodes immersed in a solution of copper(II) sulfate.  What is the result of passing 0.35 A of current through this cell for 1300 s?
+(A) The mass of the anode increases by 0.15 g. (B) The mass of the anode increases by 0.30 g. (C) The mass of the anode decreases by 0.15 g.* (D) The mass of the anode decreases by 0.30 g.
+
+41. What is the change in standard free energy at 298 K for the conversion of ozone to molecular oxygen as shown in the equation below? 2 O3(g) → 3 O2(g) ∆G° = ??? Half-Reaction Eº, V O3(g) + 2 H+(aq) + 2 e– → O2(g) + H2O(l) +2.08 O2(g) + 4 H+(aq) + 4 e– → 2 H2O(l) +1.23
+(A) –164 kJ mol-1 (B) –328 kJ mol-1* (C) –401 kJ mol-1 (D) –492 kJ mol-1
+
+42. What is the cell potential of the following galvanic cell under the stated conditions at 298 K? Zn(s) | Zn2+(aq, 1.0 × 10-4 M) || AgCl(s) | Ag(s), Cl–(aq, 0.50 M) Half-Reaction Eº, V Zn2+(aq) + 2 e– → Zn(s) –0.762 AgCl(s) + e– → Ag(s) + Cl–(aq) +0.222
+(A) +0.884 V (B) +0.984 V (C) +1.084 V (D) +1.120 V*
+
+43. For which element is the +2 oxidation state LEAST common?
+(A) Al* (B) V (C) Fe (D) Sm
+
+44. How many completely filled p orbitals are present in a ground state Cl atom?
+(A) 1 (B) 2 (C) 4 (D) 5*
+
+45. Which atom has the highest first ionization energy?
+(A) N* (B) O (C) P (D) S
+
+46. The electronegativity of gallium (1.8) is greater than that of aluminum (1.6).  Which is the best explanation for this difference?
+(A) Ga is larger than Al, so its valence electrons experience less electron-electron repulsion. (B) Ga has more protons than Al, so its valence electrons are more attracted to the nucleus. (C) Ga has a filled 3d subshell, whose electrons* incompletely screen the nucleus. (D) Ga experiences significant relativistic effects, which contract the valence orbitals.
+
+47. Which set of quantum numbers could NOT correspond to an electron in a ground-state gas phase Pd atom?
+(A) n = 2, l = 1, ml = –1, ms = 1/2 (B) n = 3, l = 3, ml = –1, ms = –1/2* (C) n = 4, l = 0, ml = 0, ms = –1/2 (D) n = 4, l = 2, ml = 2, ms = 1/2
+
+48. A certain nuclide undergoes beta decay to form 70Ge.  If the same nuclide undergoes electron capture instead, what daughter nuclide forms?
+(A) 70Zn* (B) 70Ga (C) 70Ge (D) 70As
+
+49. Which molecule is planar?
+(A) CF4 (B) COF2* (C) SF4 (D) SOF2
+
+50. Which molecule has no unpaired electrons?
+(A) NO (B) O2 (C) SO2* (D) ClO2
+
+51. Phosphorous acid, H3PO3, is a diprotic acid in aqueous solution (pK1 = 2.0, pK2 = 6.6).  Which Lewis structure best represents HPO32-?
+(A)  (B)  (C) * (D)  Page 8 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2020
+
+52. One Lewis structure of squarate ion, C4O42-, is shown below.  Which statement best describes the bond distances in the squarate ion?
+(A) All carbon-carbon bond distances are the same, and* all carbon-oxygen bond distances are the same. (B) There are two distinct carbon-carbon bond distances, but all carbon-oxygen bond distances are the same. (C) There are two distinct carbon-carbon bond distances, and two distinct carbon-oxygen bond distances. (D) There are three distinct carbon-carbon bond distances, and two distinct carbon-oxygen bond distances.
+
+53. The bond distance in CO is 112.8 pm, while the bond distance in NO is 115 pm.  Which is the best explanation for the shorter bond in CO?
+(A) Carbon has one fewer valence electron than* nitrogen. (B) Carbon is less electronegative than nitrogen. (C) Carbon has a smaller atomic radius than nitrogen. (D) Carbon can form up to four bonds, while nitrogen can form only three.
+
+54. How many stereoisomers does the square planar complex Pt(NH3)2(Br)(Cl) have?
+(A) One (B) Two* (C) Three (D) Four
+
+55. Which compound is an ester?
+(A) * (B)  (C)  (D) 
+
+56. A pure substance is found to rotate the plane of plane- polarized light.  Which compound is it?
+(A)  (B)  (C)  (D) *
+
+57. Which structure best represents the sulfur-containing species produced in the reaction of (CH3)2S with CH3I?
+(A)  (B) * (C)  (D) 
+
+58. How many distinct compounds have the formula C5H12?
+(A) One (B) Two (C) Three* (D) Four
+
+59. Which compound reacts the fastest in electrophilic aromatic substitution reactions (such as with Br2 in the presence of FeBr3)?
+(A)  (B)  (C) * (D) 
+
+60. Which statement about unsaturated fats is NOT correct?
+(A) Unsaturated fats contain carbon-carbon double bonds. (B) Unsaturated fats generally have higher melting* points than saturated fats with the same number of carbon atoms. (C) Unsaturated fats can be converted to saturated fats by treatment with H2 in the presence of a metal catalyst. (D) Unsaturated fats must contain oxygen. END OF TEST

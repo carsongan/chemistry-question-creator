@@ -1,0 +1,181 @@
+2026 USNCO LOCAL SECTION EXAM
+
+1. How many atoms are there in 0.300 mol of potassium nitrate, KNO3 (M = 101.11)?
+(A) 1.79  1021 (B) 1.81  1023 (C) 5.42  1023 (D) 9.03  1023*
+
+2. A student isolates 22.0 g of ethyl bromide, C2H5Br (M = 108.96), from the reaction of 34.0 g of ethyl alcohol (M = 46.07) with 59.0 g of phosphorus tribromide (M = 270.67) according to the balanced reaction below.  What is the percent yield of the reaction? 3 C2H5OH(l) + PBr3(l) → 3 C2H5Br(l) + H3PO3(s)
+(A) 27.4% (B) 30.9%* (C) 64.7% (D) 92.6%
+
+3. A 25.00 mL sample of aqueous HCl is titrated with 0.150 M NaOH, which requires adding 18.75 mL of the NaOH solution to reach the equivalence point.  What is the concentration of chloride ion in the final solution?
+(A) 0.0643 M* (B) 0.0750 M (C) 0.112 M (D) 0.200 M
+
+4. A colorless liquid hydrocarbon contains carbon and hydrogen in a 6.0 : 1 ratio by mass.  Which is its molecular formula?
+(A) CH (B) CH2 (C) C5H10* (D) C6H6
+
+5. Mixing equal volumes of 0.15 M Ba(NO3)2 and 0.20 M NaF causes the precipitation of insoluble barium fluoride. In which are the concentrations of ions in the supernatant listed in increasing order?
+(A) [Ba2+] < [F–] < [NO3–] < [Na+] (B) [Ba2+] < [F–] < [Na+] < [NO3–] (C) [F–] < [Ba2+] < [NO3–] < [Na+] (D) [F–] < [Ba2+] < [Na+] < [NO3–]*
+
+6. A solution of which compound, at a concentration of 25 g L–1, has the lowest freezing point?
+(A) NaBrO3 (B) KBrO3 (C) Na2SeO4* (D) K2SeO4
+
+7. A 0.01 M solution of a metal salt forms white precipitates when mixed with equal volumes of 0.01 M Na2CO3 and 0.01 M Na2SO4, but no precipitate with 0.01 M NaOH. What is the metal salt?
+(A) MgCl2 (B) ZnCl2 (C) AgNO3 (D) BaCl2*
+
+8. A new balance is tested with replicate measurements of a standard 50.00 g mass, and gives readings of 49.31 g, 49.31 g, 49.29 g, and 49.30 g.  Which description best characterizes the new balance?
+(A) Low accuracy and low precision (B) Low accuracy and high precision* (C) High accuracy and low precision (D) High accuracy and high precision
+
+9. Oxalate ion, C2O42–, can be quantitated by titration with potassium permanganate in acidic solution. Which is used to identify the endpoint?
+(A) A persistent pink color from permanganate* (B) A persistent pink color from Mn2+ (C) A persistent pink color from added phenolphthalein (D) Bubbles of CO2 are no longer observed
+
+10. The number of moles of a weak monoprotic acid is determined by titrating with standardized NaOH solution to a phenolphthalein endpoint.  The procedure calls for the acid to be dissolved in 50 mL of distilled water. What error would be introduced by using 75 mL of distilled water instead?
+(A) The number of moles would increase significantly. (B) The number of moles would decrease significantly. (C) The number of moles would not be significantly* affected. (D) The number of moles would be decreased by the change if the indicator concentration is low but increased if the indicator concentration is high. Page 4 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 16, 2026
+
+11. Solutions of which metal salt give a yellow flame test?
+(A) Na* (B) K (C) Cu (D) Ba
+
+12. The concentration of which salt would be most difficult to measure using UV-visible spectroscopy?
+(A) NaMnO4 (B) KClO4* (C) Co(NO3)2 (D) CuCl2
+
+13. A gas mixture containing 160 parts per million by volume of H2S in Ne has a total pressure of 725 mmHg. What is the partial pressure of H2S?
+(A) 0.069 mmHg (B) 0.12 mmHg* (C) 0.16 mmHg (D) 0.20 mmHg
+
+14. Which gas has the highest root-mean-square velocity at 298 K?
+(A) CO (B) CO2 (C) CH4* (D) CF4
+
+15. Which statement describes a change when a pure solid melts spontaneously?
+(A) The entropy decreases. (B) The free energy increases. (C) The vapor pressure increases. (D) The process is endothermic.*
+
+16. Which compound has the highest vapor pressure at 25 °C?
+(A) CH3CH2CH2OH (B) CH3CH2OCH3* (C) CH3CHOHCH3 (D) HOCH2CH2OH
+
+17. Sulfur has two stable solid phases, monoclinic and orthorhombic sulfur.  Which regions of the phase diagram correspond to these two solid phases?
+(A) I and II* (B) I and IV (C) II and III (D) II and IV
+
+18. The mineral perovskite has the cubic unit cell shown below, with the oxygens occupying the centers of the faces, the titanium in the center, and the calciums on the corners of the cube.  What is the formula of perovskite?
+(A) CaTiO3* (B) Ca2TiO4 (C) CaTi2O4 (D) Ca8TiO6
+
+19. What is the standard enthalpy change for the reaction of ClF with F2 to form ClF3?  (All species are in the gas phase.) 2 ClF + O2 → Cl2O + F2O ∆H° = 168 kJ mol–1 2 ClF3 + 2 O2 → Cl2O + 3 F2O ∆H° = 350 kJ mol–1 2 F2 + O2 → 2 F2O ∆H° = –45 kJ mol–1 ClF + F2 → ClF3 ∆H° =  ???
+(A) –46 kJ mol–1 (B) –69 kJ mol–1 (C) –114 kJ mol–1* (D) –136 kJ mol–1
+
+20. At 25 °C, the standard free energy change for the gas- phase reaction of hydrogen and nitrogen to form NH3 is –33.0 kJ mol–1. N2(g) + 3 H2(g) → 2 NH3(g) ∆G° = –33 kJ mol–1 Under what circumstances is ∆G > 0 at 298 K?
+(A) Partial pressures of N2 and H2 = 0.1 bar, partial* pressure of NH3 = 10 bar (B) Partial pressures of N2 and H2 = 10 bar, partial pressure of NH3 = 0.1 bar (C) All partial pressures = 1  10–2 bar (D) Under no possible circumstances
+
+21. In a coal-fired power plant, coal is burned to generate heat that boils water.  2.5 kg of coal is burned to heat 500.0 kg of water at 95 °C, ultimately converting 30.0 kg to steam. Which type of coal was burned? (For liquid water near 100 °C , Cp = 4.21 kJ kg–1 K–1 and ΔH°vap = 2260 kJ kg–1.)
+(A) Lignite, ∆H°combustion = 15 – 20 kJ g–1 (B) Sub-bituminous, ∆H°combustion = 23 – 28 kJ g–1 (C) Bituminous, ∆H°combustion = 26 – 30 kJ g–1 (D) Anthracite, ∆H°combustion = 30 – 33 kJ g–1* Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 16, 2026 Page 5
+
+22. In a vacuum calorimetry experiment, high-energy plasma discharges between Ti(s) electrodes are used to electrolyze water in dilute KOH(aq).  During an experiment, the electrical input is 500. kJ and the calorimeter records 610. kJ of heat release into the surroundings. Which best explains this experimental result?
+(A) The electrodes undergo partial oxidation, an* additional reaction not accounted for in electrolysis. (B) The system’s large specific heat capacity increases the total heat registered per unit of electrical energy. (C) The overall process is endothermic, so the surroundings must release heat to maintain equilibrium. (D) The entropy increase from gas formation causes the system to do work, resulting in additional temperature rise.
+
+23. The standard enthalpy of combustion of ethyne can be estimated from the tabulated bond dissociation enthalpies (BDE) shown below to be –982 kJ mol–1.  The experimental ∆H°combustion is –1256 kJ mol–1.  Which is the best explanation for the discrepancy? Bond BDE (kJ mol–1) C≡C 839 C−H 412 O=O 498 C=O 741 O–H 463 C2H2(g) + 2.5 O2(g) → 2 CO2(g) + H2O(g) ∆H°expt = –1256 kJ mol–1
+(A) The tabulated C–H BDE does not account for the unusual strength of the bond formed to the sp- hybridized carbon in C2H2. (B) The tabulated O=O BDE does not account for the unusual weakness of the bond in dioxygen due to its paramagnetism. (C) The tabulated C=O BDE does not account for the* stabilization due to electronic delocalization in carbon dioxide. (D) The tabulated O–H BDE does not account for the stabilization due to hydrogen bonding in water.
+
+24. For which reaction is ∆S° > 0?
+(A) P4(s) → 4 P(s, red) (B) CO2(s) → CO2(g)* (C) 3 O2(g) → 2 O3(g) (D) 2 SO2(g) + O2(g) → 2 SO3(g)
+
+25. Nitrogen dioxide decomposes to nitric oxide and oxygen according to the following reaction: 2 NO2(g) → 2 NO(g) + O2(g) If ∆[NO2]/∆t is –0.0024 M s–1, what is ∆[O2]/∆t?
+(A) –0.0048 M s–1 (B) –0.0012 M s–1 (C) 0.0048 M s–1 (D) 0.0012 M s–1*
+
+26. For the reaction below, initial rate data appear in the table.  What is the rate law for the reaction? 2 A(aq) + B(aq) → C(aq) + D(aq) Experiment [A]0, M [B]0, M Initial rate, M s–1 1 0.10 0.10 0.086 2 0.20 0.10 0.342 3 0.20 0.20 0.344
+(A) Rate = k[A][B] (B) Rate = k[A]2* (C) Rate = k[A]2[B] (D) Rate = k[A][B]2
+
+27. Two reactions have the same rate constant at 300.0 K. Reaction 1 has an activation energy of 48.2 kJ/mol, while reaction 2 has an activation energy of 20.0 kJ/mol.  What is k1/k2 at 320.0 K?
+(A) 0.493 (B) 0.844 (C) 1.18 (D) 2.03*
+
+28. The reaction between A and B has the rate law Rate = k[A][B].  A reaction is conducted with [A]0 = 0.0245 M and [B]0 = 3.24  10–5 M, and the natural logarithm of the concentration of [B] is plotted as a function of time in seconds.  The plot is linear, with a slope of –3.96  10–4. What is the value of k?
+(A) 3.96  10–4 M–1 s–1 (B) 1.62  10–2 M–1 s–1* (C) 12.2 M–1 s–1 (D) 499 M–1 s–1
+
+29. In the depiction of an irreversible chemical reaction shown below, the large circles represent atoms of element A and the small circles represent atoms of element B.  At t = 0, only compound AB is present.  The rate law of the reaction is Rate = k[AB]2.  What is the value of t in the third panel?
+(A) 30 min (B) 40 min (C) 50 min (D) 60 min* Page 6 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 16, 2026
+
+30. The chlorination of ethene is proposed to occur by the following mechanism: C2H4 + Cl2  →  C2H4Cl+ + Cl– (Step 1) C2H4Cl+ + Cl–  →  C2H4Cl2 (Step 2) Which step could possibly be rate-determining, given a rate law of Rate = k[C2H4][Cl2]?
+(A) Step 1 only (B) Step 2 only (C) Either Step 1 or Step 2* (D) Neither Step 1 nor Step 2
+
+31. The reaction of nitrogen and hydrogen to form ammonia is maintained at equilibrium in a rigid container at fixed temperature: N2(g) + 3 H2(g) 2 NH3(g) Helium gas is introduced into the system, causing the total pressure to increase by a factor of two.  How will the equilibrium for the reaction shift?
+(A) It will be unaffected.* (B) It will shift to the left. (C) It will shift to the right. (D) The direction that the equilibrium will shift depends on whether the reaction is endothermic or exothermic.
+
+32. Cacodylic acid, (CH3)2AsO(OH), has a pKa of 6.25.  At what concentration of cacodylic acid would a solution of it have a pH = 4.00?
+(A) 1.0  10–4 M (B) 3.2  10–4 M (C) 5.6  10–3 M (D) 1.8  10–2 M*
+
+33. The decomposition of PCl5 is endothermic.  Which change will result in an increase in the value of Keq? PCl5(g) PCl3(g) + Cl2(g) ∆H° > 0 I.  Increasing temperature        II.  Increasing volume
+(A) I only* (B) II only (C) Both I and II (D) Neither I nor II
+
+34. What concentration of carbonate ion must be achieved to precipitate 99.99% of the silver ion from a 0.100 M solution of silver nitrate?  The Ksp of Ag2CO3 is 8.1  10–12.
+(A) 8.1  10–10 M (B) 8.1  10–7 M (C) 1.3  10–4 M (D) 8.1  10–2 M*
+
+35. What is the pH after 0.100 mol of NaOH is added to 250.0 mL of 0.300 M H3PO4?  For H3PO4, pKa1 = 2.12, pKa2 = 7.21, and pKa3 = 12.38.
+(A) 1.82 (B) 2.24 (C) 6.73 (D) 6.91*
+
+36. Zinc hydroxide is a sparingly soluble compound (Ksp = 4.5  10–17) that dissolves in strongly basic solution due to the formation of the Zn(OH)42– complex ion (Kf = 5.0  1014).  What is the minimum concentration of sodium hydroxide needed in 1.0 L of a solution which could be added to 0.10 mol Zn(OH)2 to fully dissolve it?
+(A) 2.1 M (B) 2.3 M* (C) 4.2 M (D) 4.6 M
+
+37. What is the oxidizing agent in the following reaction? Fe(CN)63– + Co(CN)53– + CN– → Fe(CN)64– + Co(CN)63–
+(A) Fe(CN)63–* (B) Co(CN)53– (C) CN– (D) Co(CN)63–
+
+38. What are the oxidation states of N in NH4NO3?
+(A) Both are –3 (B) Both are +1 (C) One is –1 and one is +1 (D) One is –3 and one is +5*
+
+39. A 0.4679 g sample of iron-containing ore is dissolved in acid and the iron reduced to the +2 oxidation state.  The solution is titrated with 0.03930 M KMnO4, requiring 26.82 mL to reach the equivalence point.  What is the percentage by mass of iron in the ore?
+(A) 12.58% (B) 29.43% (C) 62.91%* (D) 72.36%
+
+40. Ships sometimes have strips of titanium welded to their steel hulls to protect them from corrosion. Which is the best explanation for this protective action?
+(A) Ti is more easily oxidized than Fe.* (B) Ti and Fe form an alloy that stabilizes the Fe. (C) Ti2+ has a more positive reduction potential than Fe2+. (D) The Ti and Fe form a galvanic cell with Ti being reduced.
+
+41. Hypophosphorous acid (H3PO2) disproportionates in acidic solution to give phosphine (PH3) and phosphorous acid (H3PO3).  What ratio of PH3 : H3PO3 is produced?
+(A) 1 : 1 (B) 1 : 2* (C) 2 : 3 (D) 3 : 2 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 16, 2026 Page 7
+
+42. A solution containing 0.0100 mol of silver nitrate and 0.0100 mol copper(II) nitrate is electrolyzed with a current of 0.170 A for 152 minutes.  What mass of metal is deposited on the cathode?
+(A) 1.12 g (B) 1.27 g* (C) 1.38 g (D) 1.73 g
+
+43. Which species has the largest ionic radius?
+(A) F–* (B) Na+ (C) Mg2+ (D) Al3+
+
+44. Which set of quantum numbers is not possible for an electron?
+(A) n = 1, l = 1, ml = 0, ms = +1/2* (B) n = 2, l = 1, ml = 1, ms = –1/2 (C) n = 3, l = 2, ml = –2, ms = +1/2 (D) n = 4, l = 0, ml = 0, ms = +1/2
+
+45. For which gas-phase atoms are the 4s orbitals lower in energy than the 3d orbitals? I.  H                                         II. K
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II
+
+46. Which element has the largest first ionization energy?
+(A) F (B) Ne* (C) Cl (D) Ar
+
+47. Which best describes the distribution of electrons among the 3d orbitals in Fe(H2O)62+ in its most stable state?
+(A)  (B)  (C) * (D) 
+
+48. An isotope of phosphorus undergoes – decay to give which daughter nucleus?
+(A) 27Al (B) 29Si (C) 31P (D) 33S*
+
+49. In which are the species arranged in increasing order of N-O bond length?
+(A) NO+ < NO < NO3–* (B) NO+ < NO3– < NO (C) NO < NO+ < NO3– (D) NO3– < NO+ < NO
+
+50. Which statement does not accurately describe  and π bonding?
+(A)  bonds have no nodes containing the internuclear axis, while π bonds have one node containing the internuclear axis. (B)  and π bonds are of similar strength in* homodiatomic molecules containing elements of the second and third period. (C) Triple bonds in heterodiatomic molecules of the second and third period elements consist of one  and two π bonds. (D) Formaldehyde, H2CO, has three  bonds and one π bond.
+
+51. What is the bond order in superoxide ion, O2–?
+(A) 1.0 (B) 1.5* (C) 2.0 (D) 2.5
+
+52. Which is the best description of the geometry of XeOF4?
+(A) Square pyramidal with the oxygen axial* (B) Square pyramidal with the oxygen equatorial (C) Trigonal bipyramidal with the oxygen axial (D) Trigonal bipyramidal with the oxygen equatorial
+
+53. Which is the best description of the arrangement of the atoms in space in the protonated urea ion, H5CN2O+?
+(A)  (B)  (C) * (D) 
+
+54. How many stereoisomers are there of the square planar complex (en)PtClBr (en = 1,2-ethylenediamine, H2NCH2CH2NH2)?
+(A) 1* (B) 2 (C) 3 (D) 4
+
+55. Which hydrogen is most acidic?
+(A) A* (B) B (C) C (D) D Page 8 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 16, 2026
+
+56. In which compound are the carbon atoms not coplanar in the most stable conformation?
+(A)  (B) * (C)  (D) 
+
+57. What is the relationship between the two structures?
+(A) Constitutional isomers (B) Diastereomers (C) Enantiomers* (D) Identical
+
+58. What functional group is formed by the reaction of a Grignard reagent with an aldehyde?
+(A) Ester (B) Ketone (C) Secondary alcohol* (D) Tertiary alcohol
+
+59. Which compound undergoes electrophilic aromatic substitution under the mildest conditions?
+(A)  (B)  (C) * (D) 
+
+60. Which class of enzyme catalyzes the reaction of two molecules to form a larger product, usually using ATP as an energy source?
+(A) Helicase (B) Ligase* (C) Protease (D) Racemase END OF TEST

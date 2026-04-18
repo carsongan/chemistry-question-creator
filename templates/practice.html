@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+{% block title %}{{ qs.title }}{% endblock %}
+
+{% block content %}
+<div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+  <h1 class="h3 fw-bold mb-0">{{ qs.title }}</h1>
+  <span class="badge bg-secondary">{{ qs.difficulty.title() }}</span>
+  <span class="badge bg-dark">{{ qs.q_type.upper() }}</span>
+</div>
+<p class="text-muted small mb-4">
+  {{ qs.questions | length }} questions &middot;
+  Units: {{ qs.units | join(", ") }} &middot;
+  <a href="/set/{{ qs.id }}/teacher" class="text-decoration-none"><i class="bi bi-key me-1"></i>Teacher view</a> &middot;
+  <a href="/set/{{ qs.id }}/pdf" class="text-decoration-none"><i class="bi bi-file-earmark-pdf me-1"></i>Student PDF</a> &middot;
+  <a href="/set/{{ qs.id }}/pdf?answers=true" class="text-decoration-none"><i class="bi bi-file-earmark-pdf-fill me-1"></i>Answer Key PDF</a>
+</p>
+
+{% set mc_qs = qs.questions | selectattr("q_type", "equalto", "mc") | list %}
+{% set frq_qs = qs.questions | selectattr("q_type", "equalto", "frq") | list %}
+
+<!-- MC Section -->
+{% if mc_qs %}
+<h5 class="section-header">Section I: Multiple Choice</h5>
+<p class="text-muted small mb-3">Select the best answer. Click to reveal explanation after answering.</p>
+
+{% for q in mc_qs %}
+<div class="question-card mc-card mb-3" id="q{{ q.number }}">
+  <div class="q-header">
+    <span class="q-num">Q{{ q.number }}</span>
+    {% if q.unit %}<span class="q-unit">{{ q.unit }}</span>{% endif %}
+    {% if q.difficulty %}<span class="badge diff-{{ q.difficulty }}">{{ q.difficulty }}</span>{% endif %}
+  </div>
+  {% if q.image_path %}
+  <div class="q-image mb-3">
+    <img src="/{{ q.image_path }}" alt="Question diagram" class="img-fluid">
+  </div>
+  {% endif %}
+  <p class="q-stem">{{ q.stem }}</p>
+  <div class="options">
+    {% for label, text in [('A', q.option_a), ('B', q.option_b), ('C', q.option_c), ('D', q.option_d)] %}
+    {% if text %}
+    <div class="option" onclick="selectOption(this, '{{ q.number }}', '{{ label }}', '{{ q.correct }}')">
+      <span class="opt-label">{{ label }}</span>
+      <span class="opt-text">{{ text }}</span>
+    </div>
+    {% endif %}
+    {% endfor %}
+  </div>
+  {% if q.explanation %}
+  <div class="explanation d-none" id="exp{{ q.number }}">
+    <i class="bi bi-lightbulb me-1"></i>{{ q.explanation }}
+  </div>
+  {% endif %}
+</div>
+{% endfor %}
+{% endif %}
+
+<!-- FRQ Section -->
+{% if frq_qs %}
+<h5 class="section-header mt-4">Section II: Free Response</h5>
+<p class="text-muted small mb-3">Answer all parts. Click "Show Answer" to reveal the model answer.</p>
+
+{% for q in frq_qs %}
+<div class="question-card frq-card mb-4">
+  <div class="q-header">
+    <span class="q-num">FRQ {{ q.number }}</span>
+    {% if q.unit %}<span class="q-unit">{{ q.unit }}</span>{% endif %}
+    {% if q.difficulty %}<span class="badge diff-{{ q.difficulty }}">{{ q.difficulty }}</span>{% endif %}
+    {% if q.parts %}
+    <span class="text-muted small ms-auto">{{ q.parts | sum(attribute='points') }} pts</span>
+    {% endif %}
+  </div>
+  <p class="q-stem">{{ q.stem }}</p>
+
+  {% if q.parts %}
+  {% for part in q.parts %}
+  <div class="frq-part mb-3">
+    <div class="frq-part-label">
+      <span class="fw-bold">({{ part.part }})</span>
+      {% if part.points %}<span class="text-muted small">({{ part.points }} pt{{ 's' if part.points != 1 }})</span>{% endif %}
+      <span class="ms-2">{{ part.prompt }}</span>
+    </div>
+    <div class="frq-answer-box" id="ans-{{ q.number }}-{{ part.part }}">
+      <textarea class="form-control frq-textarea" placeholder="Write your answer here..." rows="3"></textarea>
+      <button class="btn btn-sm btn-outline-secondary mt-2" onclick="showFRQAnswer(this, '{{ q.number }}', '{{ part.part }}')">
+        <i class="bi bi-eye me-1"></i>Show Model Answer
+      </button>
+      <div class="model-answer d-none" id="ma-{{ q.number }}-{{ part.part }}">
+        <i class="bi bi-check-circle me-1 text-success"></i>{{ part.model_answer }}
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+  {% endif %}
+</div>
+{% endfor %}
+{% endif %}
+
+<div class="text-center mt-4 mb-2">
+  <a href="/" class="btn btn-outline-dark me-2"><i class="bi bi-plus-circle me-1"></i>New Set</a>
+  <a href="/sets" class="btn btn-outline-secondary"><i class="bi bi-collection me-1"></i>All Sets</a>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function selectOption(el, qNum, selected, correct) {
+  const card = document.getElementById('q' + qNum);
+  card.querySelectorAll('.option').forEach(o => o.classList.remove('selected', 'correct', 'wrong'));
+  el.classList.add('selected');
+  if (selected === correct) {
+    el.classList.add('correct');
+  } else {
+    el.classList.add('wrong');
+    card.querySelectorAll('.option').forEach(o => {
+      const lbl = o.querySelector('.opt-label').textContent.trim();
+      if (lbl === correct) o.classList.add('correct');
+    });
+  }
+  const exp = document.getElementById('exp' + qNum);
+  if (exp) exp.classList.remove('d-none');
+}
+
+function showFRQAnswer(btn, qNum, part) {
+  const ma = document.getElementById('ma-' + qNum + '-' + part);
+  ma.classList.toggle('d-none');
+  btn.innerHTML = ma.classList.contains('d-none')
+    ? '<i class="bi bi-eye me-1"></i>Show Model Answer'
+    : '<i class="bi bi-eye-slash me-1"></i>Hide Model Answer';
+}
+</script>
+{% endblock %}

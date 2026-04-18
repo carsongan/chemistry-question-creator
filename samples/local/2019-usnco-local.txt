@@ -1,0 +1,181 @@
+2019 USNCO LOCAL SECTION EXAM
+
+1. Which hydrocarbon is 84.1% carbon by mass?
+(A) CH4 (B) C2H6 (C) C4H10 (D) C8H18*
+
+2. Lithium hydrogen carbonate, LiHCO3, decomposes when heated to form Li2O, CO2, and H2O.  How many moles of H2O are formed when 0.50 mol LiHCO3 decomposes?
+(A) 0.25 mol* (B) 0.50 mol (C) 0.75 mol (D) 1.0 mol
+
+3. A vessel contains 66 g CO2 and 16 g O2 at a pressure of 10.0 atm.  What is the partial pressure of CO2?
+(A) 5.0 atm (B) 6.0 atm (C) 7.5 atm* (D) 8.0 atm
+
+4. First-generation automobile airbags were inflated by the decomposition of sodium azide (M = 65.02): 2 NaN3(s) → 2 Na(s) + 3 N2(g) What mass of sodium azide would be required to inflate a 16.0 L airbag to a pressure of 1.20 atm at 17 ºC?
+(A) 34.9 g* (B) 52.4 g (C) 78.6 g (D) 157 g
+
+5. Which of the following combinations will produce a 0.4 M NaCl solution?
+(A) Mixing 500 mL of 0.4 M NaOH with 500 mL of 0.4 M HCl (B) Mixing 300 mL of 1.2 M NaOH with 600 mL of* 0.6 M HCl (C) Mixing 500 mL of 0.4 M NaCl solution with 500 mL water (D) Diluting 400 mL of 0.6 M NaCl with water to a final volume of 1.0 L
+
+6. Which solute, when dissolved in 1 kg H2O, will give the solution with the highest boiling point?
+(A) 50 g ethylene glycol, HOCH2CH2OH (B) 50 g hydroxyacetic acid, HOCH2COOH (C) 50 g glycerol, HOCH2CHOHCH2OH (D) 50 g glyoxal, HCOCHO*
+
+7. A solution of which compound gives a violet flame test?
+(A) LiBr (B) NaCl (C) KNO3* (D) B(OH)3
+
+8. Addition of 1 M HBr to 0.1 M solutions of which compound results in evolution of a colorless gas?
+(A) NaHSO3* (B) NaHSO4 (C) Ce(NH4)2(NO3)6 (D) KBrO3
+
+9. Which solid is least soluble in water at 298 K?
+(A) CaF2* (B) AgF (C) Ba(OH)2 (D) CoSO4
+
+10. Which methods would be suitable for determining the concentration of an aqueous solution of KMnO4? I. Visible spectrophotometry (colorimetry) II. Redox titration
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+11. The concentration of sulfate ion in a solution is measured by precipitating the sulfate as BaSO4, filtering the precipitate on ashless filter paper, and heating the filter paper and precipitate in a tared crucible with a Bunsen burner.  Which error will result in a sulfate concentration that is higher than the actual concentration?
+(A) The empty crucible contains a few drops of water when it is tared. (B) A glass fiber filter is used instead of ashless filter* paper. (C) Some fine precipitate is not captured by the filter. (D) Some of the sulfate-containing solution spills before the BaCl2 solution is added. Page 4 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2019
+
+12. Which is the best way to dispense liquids using a volumetric pipet?
+(A) The pipet is immersed in the liquid to be dispensed, then lifted with a gloved finger on the top and the liquid allowed to drain to the mark.  The remaining contents are then allowed to drain into the desired container. (B) The pipet is immersed in the liquid to be dispensed, then lifted with a gloved finger on the top and the liquid allowed to drain to the mark.  The remaining contents are then allowed to drain into the desired container, with a pipet bulb used to gently blow out any residual droplets. (C) The tip of the pipet is submerged below the surface* of the liquid and suction is applied using a pipet bulb until the liquid rises above the level of the mark.  A gloved finger is then applied to the top of the pipet and the liquid allowed to drain to the mark. The remaining contents are then allowed to drain into the desired container. (D) The tip of the pipet is submerged below the surface of the liquid and suction is applied by mouth until the liquid rises to the level of the mark. The contents are then allowed to drain into the desired container.
+
+13. Which gas at 600 K has the same effusion rate as methane (CH4) at 150 K?
+(A) He (B) O2 (C) SO2* (D) N2O4
+
+14. Ammonia (NH3) has a higher normal boiling point (–33 ºC) than its heavier congeners PH3 (bp –88 ºC) or AsH3 (bp –63 ºC).  Which is the best explanation for this difference?
+(A) NH3 is trigonal pyramidal and polar while PH3 and AsH3 are trigonal planar and nonpolar. (B) NH3 is much more acidic than PH3 or AsH3. (C) NH3(l) experiences stronger London dispersion forces than PH3(l) or AsH3(l). (D) NH3(l) has extensive hydrogen bonding while PH3(l)* and AsH3(l) do not.
+
+15. In which are the ionic solids ranked in order of increasing melting point?
+(A) KBr < NaCl < NaF < MgO* (B) NaF < NaCl < MgO < KBr (C) KBr < NaCl < MgO < NaF (D) MgO < NaF < KBr < NaCl
+
+16. A two-dimensional slice through the lattice of a crystalline solid containing two different elements X and Y is shown schematically and to scale below.  What type of solid is it?
+(A) A metallic alloy such as FeCr (B) A molecular solid such as IBr* (C) An ionic compound such as LiCl (D) A network covalent solid such as SiC
+
+17. A portion of the phase diagram of uranium hexafluoride (UF6) is shown below. Which statements are correct? I. UF6 sublimes at atmospheric pressure. II. At 80 ºC and 1.5 atm, only UF6(g) is present at equilibrium.
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+18. One unit cell of a crystal containing elements X, Y, and Z is shown below.  What is its formula?
+(A) XYZ (B) XYZ3* (C) XY4Z2 (D) XY8Z6
+
+19. The specific heat capacity of iron is 0.461 J g–1 K–1 and that of titanium is 0.544 J g–1 K–1.  A sample consisting of a mixture of 10.0 g Fe and 10.0 g Ti at 100.0 ºC loses 200. J of heat to the environment.  What is the final temperature of the sample?
+(A) 89.9 ºC (B) 80.1 ºC* (C) 60.2 ºC (D) 39.8 ºC Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2019 Page 5
+
+20. Which sample has the greatest entropy at a given temperature?
+(A) 2 mol HBr(s) (B) 2 mol HBr(l) (C) 2 mol HBr(g)* (D) 1 mol H2(g) + 1 mol Br2(l)
+
+21. For an endothermic reaction to be spontaneous under standard conditions at constant pressure at some temperature T, which must be true?
+(A) The entropy change ∆Sº must be positive and greater* than ∆Hº/T. (B) The entropy change ∆Sº must be positive and less than ∆Hº/T. (C) The entropy change ∆Sº must be negative and greater than –∆Hº/T. (D) The entropy change ∆Sº must be negative and less than –∆Hº/T.
+
+22. For a constant-pressure process, what is the difference between the internal energy change (∆U) and the enthalpy change (∆H)?
+(A) Heat (B) Work* (C) Entropy (D) Gibbs free energy
+
+23. The standard enthalpy of reaction for the dissolution of silica in aqueous HF is 4.6 kJ mol–1.  What is the standard enthalpy of formation of SiF4(g)? SiO2(s) + 4 HF(aq) → SiF4(g) + 2 H2O(l) ∆Hºrxn = 4.6 kJ mol–1 Compound SiO2(s) HF(aq) H2O(l) SiF4(g) ∆Hºf, kJ mol–1 –910.9 –320.1 –285.8 ???
+(A) –1624.3 kJ mol–1 (B) –1615.1 kJ mol–1* (C) –949.8 kJ mol–1 (D) –940.6 kJ mol–1
+
+24. The Ksp of BaSO4 at 298 K is 1.1 × 10–10.  What is ∆Gº at 298 K for the following reaction? Ba2+(aq) + SO42–(aq) BaSO4(s)
+(A) –57 kJ mol–1* (B) –25 kJ mol–1 (C) 25 kJ mol–1 (D) 57 kJ mol–1
+
+25. The following data were collected for the reaction of A and B: [A]0 (M) [B]0 (M) Initial rate (M/s) 0.20 0.20 600 0.60 0.40 7200 0.60 0.80 28800 What is the order of the reaction with respect to A and B?
+(A) 0th order in A, 2nd order in B (B) 1st order in A, 1st order in B (C) 2nd order in A, 1st order in B (D) 1st order in A, 2nd order in B*
+
+26. A sample of 0.900 mol N2O is placed in a sealed container, where it decomposes irreversibly to N2 and O2 in a first-order reaction.  After 42.0 min, 0.640 mol N2O remains.  How long will it take for the reaction to be 90.0% complete?
+(A) 13.0 min (B) 85.4 min (C) 131 min (D) 284 min*
+
+27. The rate of a reaction is 2.3 times faster at 60 ºC than it is at 50 ºC.  By what factor will the rate increase on going from 60 ºC to 70 ºC?
+(A) By less than a factor of 2.3* (B) By a factor of 2.3 (C) By more than a factor of 2.3 (D) The rate increase cannot be determined from the information given.
+
+28. How may an enzyme inhibitor decrease the rate of a reaction catalyzed by the enzyme? I. The inhibitor may bind to the enzyme and block the active site. II. The inhibitor may shift the equilibrium of the reaction toward the starting materials.
+(A) I only* (B) II only (C) Both I and II (D) Neither I nor II
+
+29. An irreversible reaction, A + B → products, is studied under conditions where [B] >> [A].  When [B] = 0.10 M, a plot of 1/[A] vs. time is linear.  When [B] = 0.30 M, the plot of 1/[A] vs. time is indistinguishable from the first plot within experimental error.  What is the rate law for this reaction?
+(A) Rate = k[A][B] (B) Rate = k[A]2* (C) Rate = k[A]2[B] (D) Rate = k[A][B]2 Page 6 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2019
+
+30. Tert-butyl alcohol reacts with aqueous hydrochloric acid to give tert-butyl chloride. (CH3)3COH(aq) + H+(aq) + Cl–(aq) → (CH3)3CCl(aq) + H2O(l) For this reaction, Rate = k[(CH3)3COH][H+].  With which mechanism is this rate law consistent?
+(A) (CH3)3COH(aq) + H+(aq) (CH3)3C(OH2)+(aq) fast (CH3)3C(OH2)+(aq) + Cl–(aq) → (CH3)3CCl(aq) + H2O(l) slow (B) (CH3)3COH(aq) + H+(aq)* (CH3)3C(OH2)+(aq) fast (CH3)3C(OH2)+(aq) → (CH3)3C+(aq) + H2O(l) slow (CH3)3C+(aq) + Cl–(aq) → (CH3)3CCl(aq) fast (C) (CH3)3COH(aq) + Cl–(aq) → (CH3)3CCl(aq) + OH–(aq) slow OH–(aq) + H+(aq) → H2O(l) fast (D) (CH3)3COH(aq) → (CH3)3C+(aq) + OH–(aq) slow (CH3)3C+(aq) + Cl–(aq) → (CH3)3CCl(aq) fast OH–(aq) + H+(aq) → H2O(l) fast
+
+31. The diagrams below represent the progress of a reaction of A → B, with molecules of A represented by solid circles and molecules of B represented by open circles. Which statement best describes the reaction at t = 1000 s?
+(A) The reaction is at equilibrium because the* concentrations of A and B are no longer changing. (B) The reaction is not at equilibrium because not all of the A has been consumed. (C) The reaction is not at equilibrium because the concentrations of A and B are not equal. (D) The reaction is not at equilibrium because the positions of the molecules are still changing.
+
+32. What is the pH of a 0.10 M solution of NaCN?  The Ka of HCN is 4.9 × 10–10.
+(A) 2.85 (B) 5.15 (C) 8.85 (D) 11.15*
+
+33. For which of the following reactions would the yield of products at equilibrium NOT increase at a higher pressure?
+(A) N2(g) + O2(g)* 2 NO(g) (B) Ti(s) + 2 Cl2(g) TiCl4(g) (C) 2 C2H4(g) + 2 H2O(g) 2 C2H6(g) + O2(g) (D) 4 HCl(g) + O2(g) 2 H2O(l) + 2 Cl2(g)
+
+34. Chromium(III) hydroxide has Ksp = 1.6 × 10–30.  What is the molar solubility of Cr(OH)3 in a solution whose pH is maintained at 6.00?
+(A) 1.6 × 10–12 mol L–1 (B) 1.6 × 10–8 mol L–1 (C) 3.6 × 10–8 mol L–1 (D) 1.6 × 10–6 mol L–1*
+
+35. At 400 K, this reaction has Kp = 8.2 × 10–4. SO3(g) SO2(g) + 1/2 O2(g) What is Kp at 400 K for the following reaction? 2 SO3(g) 2 SO2(g) + O2(g)
+(A) 6.7 × 10–7* (B) 8.2 × 10–4 (C) 1.6 × 10–3 (D) 2.9 × 10–2
+
+36. An unknown monoprotic carboxylic acid RCOOH is mixed in a 1:1 mole ratio with its sodium salt, Na(RCOO).  A 1.000 g sample of this 1:1 mixture is dissolved in 50 mL water and titrated with 0.5000 M NaOH solution.  The pH is measured as a function of added titrant to give the following titration curve: Which statements are correct? I. The molar mass of RCOOH is within 5% of 265 g mol–1. II. The pKa of RCOOH is within 0.1 unit of 4.2.
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2019 Page 7
+
+37. When the chemical equation is balanced, what is the ratio of the coefficient of Ag(s) to the coefficient of H2O(l)? __ Ag(s) + __ NO3–(aq) + __ H+(aq) → __ Ag+(aq) + __ NO(g) + __ H2O(l)
+(A) 1 : 1 (B) 2 : 1 (C) 3 : 1 (D) 3 : 2*
+
+38. A current of 0.44 A is passed through a solution of a ruthenium nitrate salt, causing reduction of the metal ion to the metal. After 25.0 minutes, 0.345 g of Ru(s) has been deposited. What is the oxidation state of ruthenium in the nitrate salt?
+(A) +2* (B) +3 (C) +4 (D) +6
+
+39. What is the Ksp of Ca(OH)2 at 298 K? Half-Reaction Eº, V Ca2+(aq) + 2 e– → Ca(s) –2.87 V Ca(OH)2(s) + 2 e– → Ca(s) + 2 OH–(aq) –3.02 V
+(A) 1.6 × 10–6 (B) 3.1 × 10–6 (C) 8.4 × 10–6* (D) 2.9 × 10–3
+
+40. Electrolysis of water containing sulfuric acid as an electrolyte is carried out as shown and the gases produced at the electrodes collected in two identical tubes, both initially filled with the sulfuric acid solution. After electrolysis has been carried out for a certain time, which picture best represents the appearance of the tubes?
+(A)  (B) * (C)  (D) 
+
+41. What is ∆Eº for this reaction? 2 Ag(s) + Cu2+(aq) + 2 Cl–(aq) → 2 AgCl(s) + Cu(s) Half-Reaction Eº, V AgCl(s) + e– → Ag(s) + Cl–(aq) 0.222 V Cu2+(aq) + 2 e– → Cu(s) 0.337 V
+(A) –0.115 V (B) –0.107 V (C) 0.107 V (D) 0.115 V*
+
+42. The standard cell potential of the following galvanic cell is 1.562 V at 298 K. Zn(s) | Zn2+(aq) || Ag+(aq) | Ag(s) What is the cell potential of the following galvanic cell at 298 K? Zn(s) | Zn2+(aq, 1.00 × 10–3 M) || Ag+(aq, 0.150 M) | Ag(s)
+(A) 1.602 V* (B) 1.626 V (C) 1.642 V (D) 1.691 V
+
+43. Which statement regarding the relative energies of monochromatic light with λ = 800 nm and monochromatic light with λ = 400 nm is correct?
+(A) 800 nm light has half as much energy per mole of* photons as 400 nm light. (B) 800 nm light has the same energy per mole of photons as 400 nm light. (C) 800 nm light has twice as much energy per mole of photons as 400 nm light. (D) No conclusion may be drawn regarding the relative energy per mole of photons without knowing the intensity of the light.
+
+44. How many electrons in a ground-state As atom in the gas phase have quantum numbers n = 3 and l = 1?
+(A) 1 (B) 2 (C) 3 (D) 6*
+
+45. In which list are the elements in order of increasing first ionization energy?
+(A) Ca < Si < P < N* (B) N < P < Si < Ca (C) Ca < N < P < Si (D) N < Si < P < Ca
+
+46. What mode of radioactive decay does 66Cu undergo?
+(A) Alpha decay (B) Beta decay* (C) Electron capture (D) Positron emission Page 8 Property of ACS USNCO – Not for use as USNCO Local Section Exam after March 31, 2019
+
+47. Which gas-phase atoms in their ground states are diamagnetic? I. Fe II. Zn
+(A) I only (B) II only* (C) Both I and II (D) Neither I nor II
+
+48. The boiling points of the alkali metals decrease from lithium to cesium.  Which trend is most closely related to the decreasing boiling points?
+(A) Increasing atomic radius down the group* (B) Increasing atomic mass down the group (C) Decreasing electronegativity down the group (D) Decreasing electron affinity down the group
+
+49. Which statements correctly describe the geometry of the carbonate ion, CO32–? I. All three carbon-oxygen bond distances are the same. II. All three bond angles are 120º.
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+50. Which molecule has a trigonal pyramidal geometry?
+(A) PCl3* (B) BCl3 (C) IF3 (D) SO3
+
+51. The bond in F2 has a smaller bond dissociation enthalpy than the bond in Cl2.  Which is the best explanation for this difference?
+(A) Fluorine is more electronegative than chlorine. (B) Lone pair-lone pair repulsions are stronger in F2* than in Cl2. (C) The F-F bond is longer than the Cl-Cl bond. (D) Chlorine has energetically accessible d orbitals while fluorine does not.
+
+52. Which resonance structure contributes the most to the overall bonding in nitrous oxide, N2O?
+(A) * (B)  (C)  (D) 
+
+53. How many σ bonds and how many π bonds are present in allene, H2CCCH2?
+(A) One σ, one π (B) Five σ, one π (C) Six σ, two π* (D) Seven σ, two π
+
+54. Which aspect of metallic bonding best accounts for the characteristic malleability of metals?
+(A) Metals have few valence electrons. (B) Metals contain a lattice of positive ions. (C) Metals contain delocalized electrons.* (D) Metals have low electronegativity.
+
+55. Which compound can exhibit geometric isomerism?
+(A) 1-butene (B) 2-butene* (C) 1-butyne (D) 2-butyne
+
+56. Which structural features contribute to the low strain energy of cyclohexane? I. All bond angles are close to 109.5º. II. All C–H bonds on adjacent carbon atoms are staggered.
+(A) I only (B) II only (C) Both I and II* (D) Neither I nor II
+
+57. What reaction conditions most effectively convert a carboxylic acid to a methyl ester?
+(A) CH3OH, HCl* (B) CH3I, HCl (C) CH3OH, NaOH (D) CH3I, SOCl2
+
+58. What is the maximum number of monosubstitution products of the aromatic substitution reaction shown?
+(A) 1 (B) 2 (C) 3 (D) 4*
+
+59. Which compound is NOT considered aromatic?
+(A)  (B) * (C)  (D) 
+
+60. To what elements are the phosphorus atoms in DNA bonded? I. C II. H
+(A) I only (B) II only (C) Both I and II (D) Neither I nor II* END OF TEST

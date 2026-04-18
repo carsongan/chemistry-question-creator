@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% block title %}Source Exams{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-8">
+
+    <div class="d-flex align-items-center mb-4">
+      <h2 class="mb-0"><i class="bi bi-file-earmark-text me-2"></i>Source Exams</h2>
+      <span class="ms-3 text-muted small">Used as style reference when generating questions</span>
+    </div>
+
+    {% if message %}
+    <div class="alert alert-{{ message_type }} alert-dismissible fade show" role="alert">
+      {{ message }}
+      <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+    {% endif %}
+
+    <!-- Upload form -->
+    <div class="card mb-4">
+      <div class="card-body">
+        <h5 class="card-title mb-3"><i class="bi bi-upload me-2"></i>Upload a Source File</h5>
+        <form action="/upload-sample" method="post" enctype="multipart/form-data">
+          <div class="row g-2 mb-2">
+            <div class="col-md-4">
+              <select name="difficulty" class="form-select">
+                <option value="local">Local</option>
+                <option value="national">National</option>
+              </select>
+            </div>
+            <div class="col">
+              <div class="input-group">
+                <input type="file" class="form-control" name="file" accept=".pdf,.txt" required>
+                <button class="btn btn-primary" type="submit">
+                  <i class="bi bi-upload me-1"></i>Upload
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="form-text">Accepted formats: PDF, TXT. Past USNCO exam PDFs or any text with example questions work well.</div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Local files -->
+    <div class="card mb-3">
+      <div class="card-body">
+        <h5 class="card-title mb-3">
+          <i class="bi bi-folder2-open me-2"></i>Local Sources
+          <span class="badge bg-secondary ms-2">{{ samples_local|length }}</span>
+        </h5>
+        {% if samples_local %}
+        <ul class="list-group list-group-flush">
+          {% for s in samples_local %}
+          <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+            <div>
+              <i class="bi bi-file-earmark{% if s.name.endswith('.pdf') %}-pdf text-danger{% else %}-text text-secondary{% endif %} me-2"></i>
+              <span class="fw-medium">{{ s.name }}</span>
+              <span class="text-muted small ms-2">{{ s.size_kb }} KB</span>
+            </div>
+            <form action="/delete-sample/local/{{ s.name }}" method="post" onsubmit="return confirm('Delete {{ s.name }}?')">
+              <button class="btn btn-sm btn-outline-danger">
+                <i class="bi bi-trash"></i>
+              </button>
+            </form>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <p class="text-muted small mb-0">No local source files uploaded yet.</p>
+        {% endif %}
+      </div>
+    </div>
+
+    <!-- National files -->
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title mb-3">
+          <i class="bi bi-folder2-open me-2"></i>National Sources
+          <span class="badge bg-secondary ms-2">{{ samples_national|length }}</span>
+        </h5>
+        {% if samples_national %}
+        <ul class="list-group list-group-flush">
+          {% for s in samples_national %}
+          <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+            <div>
+              <i class="bi bi-file-earmark{% if s.name.endswith('.pdf') %}-pdf text-danger{% else %}-text text-secondary{% endif %} me-2"></i>
+              <span class="fw-medium">{{ s.name }}</span>
+              <span class="text-muted small ms-2">{{ s.size_kb }} KB</span>
+            </div>
+            <form action="/delete-sample/national/{{ s.name }}" method="post" onsubmit="return confirm('Delete {{ s.name }}?')">
+              <button class="btn btn-sm btn-outline-danger">
+                <i class="bi bi-trash"></i>
+              </button>
+            </form>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <p class="text-muted small mb-0">No national source files uploaded yet.</p>
+        {% endif %}
+      </div>
+    </div>
+
+  </div>
+</div>
+{% endblock %}

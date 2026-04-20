@@ -6,6 +6,7 @@ from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import inch
 from reportlab.platypus import (
     HRFlowable,
+    Image as RLImage,
     Paragraph,
     SimpleDocTemplate,
     Spacer,
@@ -83,6 +84,16 @@ def build_pdf(question_set: dict, include_answers: bool) -> Path:
             unit_tag = f'<font color="#555555"><i>({q.get("unit", "")})</i></font> ' if q.get("unit") else ""
             stem_text = f"<b>Q{q['number']}.</b> {diff_tag}{unit_tag}{q['stem']}"
             story.append(Paragraph(stem_text, _BODY))
+
+            if q.get("image_path"):
+                img_path = q["image_path"]
+                if Path(img_path).exists():
+                    from PIL import Image as PILImage
+                    with PILImage.open(img_path) as pil:
+                        img_w, img_h = pil.size
+                    max_w = 4.5 * inch
+                    story.append(RLImage(img_path, width=max_w, height=max_w * img_h / img_w))
+                    story.append(Spacer(1, 6))
 
             for label in ("a", "b", "c", "d"):
                 opt_text = q.get(f"option_{label}", "")
